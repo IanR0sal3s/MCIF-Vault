@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-29",
   "stats": {
     "total_notes": 216,
     "notes_by_uc": {
@@ -10,8 +10,8 @@
       "GERAL": 1,
       "SRC": 30
     },
-    "total_internal_links": 2076,
-    "total_cross_uc_links": 521,
+    "total_internal_links": 2079,
+    "total_cross_uc_links": 522,
     "broken_links_count": 0,
     "orphan_notes_count": 0,
     "yaml_warnings_count": 0,
@@ -86,7 +86,7 @@
         "source_uc": "AFD1",
         "target_id": "UEFI Secure Boot",
         "target_uc": "ASSI",
-        "matched_term": "Arranque do Windows"
+        "matched_term": "Secure Boot"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -114,7 +114,7 @@
         "source_uc": "AFD1",
         "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "target_uc": "COMUM",
-        "matched_term": "SHA-3"
+        "matched_term": "SHA-1"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -135,7 +135,7 @@
         "source_uc": "AFD1",
         "target_id": "UEFI Secure Boot",
         "target_uc": "ASSI",
-        "matched_term": "Arranque do Windows"
+        "matched_term": "Secure Boot"
       },
       {
         "source_id": "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
@@ -729,6 +729,12 @@
       {
         "from_id": "Fases da Investigação Forense Digital",
         "from_uc": "AFD1",
+        "to_id": "Estrutura e Hives do Windows Registry",
+        "to_uc": "ASSI"
+      },
+      {
+        "from_id": "Fases da Investigação Forense Digital",
+        "from_uc": "AFD1",
         "to_id": "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "to_uc": "ASSI"
       },
@@ -904,12 +910,6 @@
         "from_id": "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "from_uc": "AFD1",
         "to_id": "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
-        "to_uc": "ASSI"
-      },
-      {
-        "from_id": "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
-        "from_uc": "AFD1",
-        "to_id": "Conceito de Strings e Comando strings em Unix-Linux",
         "to_uc": "ASSI"
       }
     ]
@@ -1212,12 +1212,15 @@
         "afd1",
         "forense",
         "metodologia",
-        "cena-crime-digital"
+        "cena-crime-digital",
+        "first-responding",
+        "reporting"
       ],
       "aliases": [
         "Metodologia de Investigação Forense",
         "4 Fases da Investigação Digital",
-        "Digital Crime Scene Investigation Methodology"
+        "Digital Crime Scene Investigation Methodology",
+        "Matriz Operacional Forense"
       ],
       "summary": "A investigação da cena de crime digital segue quatro fases iterativas e bidirecionais: identificação da fonte, preservação do sistema, pesquisa de evidências e reconstrução de eventos com relatório.",
       "out_links": [
@@ -1225,12 +1228,15 @@
         "00 ASSI",
         "Artefactos Forenses de Dispositivos USB",
         "Capítulo 1 - Método de Investigação",
+        "Estrutura e Hives do Windows Registry",
+        "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Investigação Digital e Evidência Digital",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Pesquisa de Evidências e Reconstrução de Eventos",
-        "Preservação do Sistema e Integridade de Dados"
+        "Preservação do Sistema e Integridade de Dados",
+        "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração"
       ],
       "in_links": [
         "Artefactos Forenses de Dispositivos USB",
@@ -1248,6 +1254,7 @@
       "cross_uc_links": [
         "00 ASSI",
         "Artefactos Forenses de Dispositivos USB",
+        "Estrutura e Hives do Windows Registry",
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos"
       ]
@@ -2105,6 +2112,7 @@
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Extração de Strings no Windows - Sysinternals strings e Swiss File Knife (sfk)",
+        "Fases da Investigação Forense Digital",
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
@@ -2310,6 +2318,7 @@
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
+        "Fases da Investigação Forense Digital",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Preservação do Sistema e Integridade de Dados",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers"
@@ -4401,6 +4410,7 @@
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
+        "Fases da Investigação Forense Digital",
         "Ferramentas de Análise e Extração do Registry",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",

@@ -6,17 +6,20 @@ uc: Análise Forense Digital I
 sigla_uc: AFD1
 capitulo: 1
 bloco: 2
-fonte_aula: MCIF – Digital Forensic Analysis 1 - Investigation Method.pdf
+fonte_aula: MCIF – Digital Forensic Analysis 1 - Investigation Method.pdf; Extras Moodle (Matriz Operacional)
 tags:
   - afd1
   - forense
   - metodologia
   - cena-crime-digital
+  - first-responding
+  - reporting
 aliases:
   - Metodologia de Investigação Forense
   - 4 Fases da Investigação Digital
   - Digital Crime Scene Investigation Methodology
-atualizado: 2026-11-11
+  - Matriz Operacional Forense
+atualizado: 2026-11-29
 ---
 
 # Fases da Investigação Forense Digital
@@ -82,6 +85,30 @@ flowchart LR
 ### Fase 4 — Reconstrução de Eventos e Relatório
 
 * **Objetivo**: Tentar responder às questões sobre os eventos digitais ocorridos no sistema (testar as hipóteses formuladas), correlacionando-os com eventos físicos e elaborando o relatório pericial final.
+
+---
+
+## Matriz Operacional: *First Responding*, Análise e *Reporting* (Extras Moodle)
+
+O quadro operacional disponibilizado na pasta *Extras* do Moodle traduz as quatro fases teóricas numa **checklist prática de execução** (útil sobretudo para o projeto de análise forense digital), agrupada em três papéis/etapas:
+
+| Fase | Etapa Operacional | Checklist de Execução Prática |
+| :---: | :---: | :--- |
+| **1. Identificar a origem da prova digital** | ***First Responding*** | • **Elaboração de fluxograma de decisão** (ver [[Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração]]). |
+| **2. Preservar a prova** *(duplicação segundo processos técnico-legais)* | ***First Responding*** | • **`MemDump`** acompanhado de `pagefile.sys` e `hiberfil.sys` *(no PDF: `hiberfile.sys`)*.<br>• **Recuperação de *hives* do Windows Registry** (ver tabela abaixo e [[Estrutura e Hives do Windows Registry]]).<br>• **Pesquisa inicial** apenas caso esteja **legalmente autorizada** e recorrendo a **ferramentas *portable*** (ver [[Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite]]).<br>• **Cópia Binária Forense (*Imaging*)**: disco físico (disco integral), lógico (partições) ou de dados (pastas).<br>• **Validação (*checksum* / *hashing*)**. |
+| **3. Análise e investigação das provas** | ***Análise*** | 1. **Validação inicial** (verificar *hash* da imagem antes de iniciar a análise);<br>2. **Análise prévia do Registry**;<br>3. **Verificação de Antivírus e *Firewall* instalados**;<br>4. **Indexação e recuperação de dados apagados** com ferramenta de análise/recuperação (ex.: `Autopsy`);<br>5. **Identificação de cifragem e/ou esteganografia**;<br>6. **Identificação de dados ou ficheiros relevantes**;<br>7. **Análise de metadados** e **análise de conteúdos**;<br>8. **Produção de relatório na ferramenta** e **interpretação do relatório produzido**;<br>9. **Extração de dados ou ficheiros relevantes** para o relatório digital;<br>10. **Validação final** (*hashing* dos artefactos extraídos). |
+| **4. Apresentação de relatórios ou resultados** | ***Reporting*** | • **Relatório escrito em 3 partes compreensíveis**: **Introdução**, **Desenvolvimento** e **Conclusão**.<br>• **Relatório digital organizado** para fácil consulta (anexos, artefactos extraídos e *hashes*). |
+
+### Ficheiros de *Registry* (*Hives*) Indicados para Preservação na Fase 2
+
+| *Hive* Lógico | Caminho Físico no Windows |
+| :--- | :--- |
+| `HKEY_USERS` (perfil do utilizador) | `C:\Users\<utilizador>\NTUSER.DAT` *(em Windows XP/2003, como no PDF: `\Documents and Settings\<User Profile>\NTUSER.DAT`)* |
+| `HKEY_USERS\.DEFAULT` | `C:\Windows\System32\config\DEFAULT` |
+| `HKEY_LOCAL_MACHINE\SAM` | `C:\Windows\System32\config\SAM` |
+| `HKEY_LOCAL_MACHINE\SECURITY` | `C:\Windows\System32\config\SECURITY` |
+| `HKEY_LOCAL_MACHINE\SOFTWARE` | `C:\Windows\System32\config\SOFTWARE` |
+| `HKEY_LOCAL_MACHINE\SYSTEM` | `C:\Windows\System32\config\SYSTEM` |
 
 ---
 

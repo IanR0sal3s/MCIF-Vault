@@ -67,6 +67,12 @@ flowchart LR
 | **3. Pesquisa de Evidências** | Procurar vestígios que suportem **ou refutem** hipóteses. Locais comuns: hábitos Web (*cache*, histórico, marcadores); intrusão Linux (*rootkits*, novas contas). Critérios: **nomes/padrões**, ***keywords***, **dados temporais**, **valores de *hash*** contra base **NSRL (NIST)** (deteta ficheiros mesmo renomeados) e **rede** (cabeçalhos + *payload*). |
 | **4. Reconstrução e Relatório** | Determinar **como** os eventos ocorreram (ex.: browser vs. *malware* — refutar *Trojan defense*) e correlacionar com eventos físicos; exige conhecer diferenças entre versões do SO (Windows XP, 7, 8, 10) e apps (Firefox, Chrome). |
 
+#### Checklist Operacional (*First Responding* $\to$ Análise $\to$ *Reporting* — Extras Moodle)
+
+* ***First Responding* (Fases 1–2):** fluxograma de decisão $\to$ `MemDump` + `pagefile.sys`/`hiberfil.sys` $\to$ *hives* do Registry (`NTUSER.DAT`, `DEFAULT`, `SAM`, `SECURITY`, `SOFTWARE`, `SYSTEM`) $\to$ pesquisa apenas se legalmente autorizada e com ferramentas *portable* $\to$ *Imaging* (físico, lógico ou pastas) $\to$ validação (*hashing*).
+* ***Análise* (Fase 3):** **validação inicial** $\to$ análise prévia de Registry $\to$ verificação de AV/*Firewall* $\to$ indexação e recuperação de apagados (`Autopsy`) $\to$ deteção de cifragem/esteganografia $\to$ identificação de ficheiros relevantes, metadados e conteúdos $\to$ relatório da ferramenta + interpretação $\to$ extração para relatório digital $\to$ **validação final**.
+* ***Reporting* (Fase 4):** relatório escrito em **3 partes compreensíveis** (**Introdução**, **Desenvolvimento**, **Conclusão**) + **relatório digital organizado** para fácil consulta.
+
 #### Algoritmos de Hash Criptográfico e Assinaturas Digitais
 
 | Família / Algoritmo | Tamanho (*Digest*) | Ano | Estado / Aplicação Forense ([[Preservação do Sistema e Integridade de Dados\|Integridade]] & [[Exercícios Práticos - Integridade de Dados e Hashes\|Exercícios]]) |

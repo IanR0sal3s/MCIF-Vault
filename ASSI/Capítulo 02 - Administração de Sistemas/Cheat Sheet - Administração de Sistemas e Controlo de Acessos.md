@@ -114,7 +114,7 @@ flowchart LR
 
 ## 3. Matriz de Vulnerabilidades e Fugas
 
-| Domínio | Definição / Escala / Padrão | Casos e Referências Críticas ([[Gestão de Vulnerabilidades e Exposições - CVE, SCAP, CVSS e Top CWE\|CVE/CVSS/CWE]] & [[Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação\|SAS/Licenciamento]]) |
+| Domínio | Definição / Escala / Padrão | Casos e Referências Críticas ([[Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)\|CVE/CVSS/CWE]] & [[Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação\|SAS/Licenciamento]]) |
 | :--- | :--- | :--- |
 | **`CVE` & `SCAP`** | Lançado em **1999 pela MITRE**; formato **`CVE-YYYY-NNNNN`**; catalogado via **SCAP** por um *Assigning CNA*. | Falhas famosas: `CVE-2010-2772` (*Stuxnet*), `CVE-2020-0796` (*SMBGhost*), `CVE-2020-1472` (*Zerologon*), `CVE-2020-0601` (*CurveBall*), `CVE-2020-1938` (*GhostCat*), `CVE-2020-16898` (*Bad Neighbor*), `CVE-2020-1350` (*SIGRed*). |
 | ***Vulnerability* vs. *Exposure*** | **Vulnerability**: fraqueza explorável no código/sistema.<br>**Exposure**: erro de configuração (ex.: *cloud* aberta) que expõe dados. | **Vulnerability**: Zero-Day **SharePoint On-Premise** `CVE-2025-53770` (`CVSS 9.8` via `/_layouts/15/ToolPane.aspx` $\to$ `spinstall0.aspx`), `CVE-2025-49704`/`49706`/`53771`.<br>**Exposure**: **Apollo** (`126M` e-mails sem password) e **People Data Labs** (`1.2B` registos / `4 TB` em Elasticsearch aberto). |
