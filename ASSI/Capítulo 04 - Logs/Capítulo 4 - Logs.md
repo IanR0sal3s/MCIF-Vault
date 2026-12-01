@@ -84,4 +84,5 @@ flowchart LR
 * [[00 ASSI|Voltar ao MOC Geral de ASSI]]
 * [[Cheat Sheet - Logs no Windows e Threat Hunting|Ir para a Cheat Sheet do Capítulo 4]]
 * [[Capítulo 3 - YARA - MOTW - Strings|Recuar para o Capítulo 3 de ASSI]]
+* [[Capítulo 5 - DNS e Certificados Digitais|Avançar para o Capítulo 5 de ASSI]]
 * [[Home|Voltar ao Hub Central do MCIF]]

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "stats": {
-    "total_notes": 216,
+    "total_notes": 225,
     "notes_by_uc": {
       "AFD1": 42,
-      "ASSI": 107,
+      "ASSI": 116,
       "COD1": 29,
       "COMUM": 7,
       "GERAL": 1,
       "SRC": 30
     },
-    "total_internal_links": 2079,
-    "total_cross_uc_links": 522,
+    "total_internal_links": 2146,
+    "total_cross_uc_links": 539,
     "broken_links_count": 0,
     "orphan_notes_count": 0,
     "yaml_warnings_count": 0,
@@ -30,7 +30,7 @@
         "source_uc": "AFD1",
         "target_id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
         "target_uc": "ASSI",
-        "matched_term": "AmCache"
+        "matched_term": "Amcache.hve"
       },
       {
         "source_id": "Pesquisa de Evidências e Reconstrução de Eventos",
@@ -318,6 +318,16 @@
         ]
       },
       {
+        "note_a": "Cheat Sheet - DNS e Certificados Digitais",
+        "uc_a": "ASSI",
+        "note_b": "WHOIS, DNS, Networking Footprinting e Engenharia Social",
+        "uc_b": "COD1",
+        "shared_tags": [
+          "dns",
+          "whois"
+        ]
+      },
+      {
         "note_a": "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
         "uc_a": "AFD1",
         "note_b": "Cheat Sheet - Registry e Forense",
@@ -446,6 +456,15 @@
         ]
       },
       {
+        "note_a": "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Enumeração de Serviços e Portos",
+        "uc_b": "COD1",
+        "shared_tags": [
+          "dns"
+        ]
+      },
+      {
         "note_a": "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
         "uc_a": "AFD1",
         "note_b": "Artefactos Forenses de Dispositivos USB",
@@ -502,6 +521,15 @@
       {
         "note_a": "Assinaturas Digitais, PKI e GnuPG",
         "uc_a": "COMUM",
+        "note_b": "Cheat Sheet - DNS e Certificados Digitais",
+        "uc_b": "ASSI",
+        "shared_tags": [
+          "pki"
+        ]
+      },
+      {
+        "note_a": "Assinaturas Digitais, PKI e GnuPG",
+        "uc_a": "COMUM",
         "note_b": "Cifras de Blocos vs. Stream - Feistel, DES, 3DES, AES e RC4",
         "uc_b": "SRC",
         "shared_tags": [
@@ -524,6 +552,42 @@
         "uc_b": "SRC",
         "shared_tags": [
           "criptografia"
+        ]
+      },
+      {
+        "note_a": "Ataques ao DNS e Abuso por Malware",
+        "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Enumeração de Serviços e Portos",
+        "uc_b": "COD1",
+        "shared_tags": [
+          "dns"
+        ]
+      },
+      {
+        "note_a": "Ataques ao DNS e Abuso por Malware",
+        "uc_a": "ASSI",
+        "note_b": "Enumeração SMTP, DNS, FTP, IPsec e VoIP (SIP)",
+        "uc_b": "COD1",
+        "shared_tags": [
+          "dns"
+        ]
+      },
+      {
+        "note_a": "Ataques ao DNS e Abuso por Malware",
+        "uc_a": "ASSI",
+        "note_b": "Governação da Internet - IXPs, Infraestrutura Submarina, DNS e RFCs",
+        "uc_b": "SRC",
+        "shared_tags": [
+          "dns"
+        ]
+      },
+      {
+        "note_a": "Ataques ao DNS e Abuso por Malware",
+        "uc_a": "ASSI",
+        "note_b": "WHOIS, DNS, Networking Footprinting e Engenharia Social",
+        "uc_b": "COD1",
+        "shared_tags": [
+          "dns"
         ]
       },
       {
@@ -605,69 +669,6 @@
         "uc_b": "COMUM",
         "shared_tags": [
           "criptografia"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Enumeração de Serviços e Portos",
-        "uc_a": "COD1",
-        "note_b": "Governação da Internet - IXPs, Infraestrutura Submarina, DNS e RFCs",
-        "uc_b": "SRC",
-        "shared_tags": [
-          "dns"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
-        "uc_a": "AFD1",
-        "note_b": "Cheat Sheet - Playbook de Pentesting e Footprinting Organizacional",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "metodologia"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
-        "uc_a": "AFD1",
-        "note_b": "Cheat Sheet - Registry e Forense",
-        "uc_b": "ASSI",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
-        "uc_a": "AFD1",
-        "note_b": "Cheat Sheet - YARA, MOTW e Extração de Strings",
-        "uc_b": "ASSI",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
-        "uc_a": "AFD1",
-        "note_b": "Cheat Sheet - YARA, MOTW e Extração de Strings",
-        "uc_b": "ASSI",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
-        "uc_a": "AFD1",
-        "note_b": "Recuperação de Clipboard e Sincronização na Timeline",
-        "uc_b": "ASSI",
-        "shared_tags": [
-          "base64"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Playbook de Pentesting e Footprinting Organizacional",
-        "uc_a": "COD1",
-        "note_b": "Fases da Investigação Forense Digital",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "metodologia"
         ]
       }
     ],
@@ -1514,6 +1515,7 @@
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Estrutura e Hives do Windows Registry",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
@@ -2996,6 +2998,7 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Jump Lists - Arquitetura, AppIDs e Carving",
         "Números em Vírgula Flutuante (IEEE 754)",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
         "Windows Search"
       ],
       "cross_uc_links": [
@@ -3071,6 +3074,7 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Organização de Estruturas de Dados em Binário",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
         "Tipos de Dados e Associação de Ficheiros no Registry",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
@@ -3200,6 +3204,7 @@
         "Artefacto Forense UserAssist",
         "Capítulo 3 - Organização de Dados",
         "Caso de Estudo Coldcard (1800 BTC) - Falha de Entropia e Reconstrução de Seeds",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
@@ -3569,12 +3574,15 @@
       ],
       "summary": "Unidade curricular do Mestrado em Cibersegurança e Informática Forense (MCIF) da Escola Superior de Tecnologia e Gestão (ESTG) do Politécnico de Leiria.",
       "out_links": [
+        "Assinaturas Digitais, PKI e GnuPG",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Capítulo 2 - Administração de Sistemas",
         "Capítulo 3 - YARA - MOTW - Strings",
         "Capítulo 4 - Logs",
+        "Capítulo 5 - DNS e Certificados Digitais",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
+        "Cheat Sheet - DNS e Certificados Digitais",
         "Cheat Sheet - Logs no Windows e Threat Hunting",
         "Cheat Sheet - Registry e Forense",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
@@ -3601,6 +3609,7 @@
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
         "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
         "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
         "Artefacto Forense ShellBags",
         "Artefacto Forense UserAssist",
@@ -3609,6 +3618,7 @@
         "Artefactos Forenses de Execução e Persistência no Registry",
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Ataques Físicos em Viagens - Evil Maid (FlowCloud) e Burner Phones",
+        "Ataques ao DNS e Abuso por Malware",
         "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
         "Business Email Compromise (BEC) e Fraudes Executivas com Deepfake de Áudio e Vídeo",
         "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
@@ -3617,8 +3627,11 @@
         "Capítulo 2 - Administração de Sistemas",
         "Capítulo 3 - YARA - MOTW - Strings",
         "Capítulo 4 - Logs",
+        "Capítulo 5 - DNS e Certificados Digitais",
         "Caso de Estudo Coldcard (1800 BTC) - Falha de Entropia e Reconstrução de Seeds",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Certificação de Sanitização, Audit Trail e Guia NCSC para Dispositivos Usados",
+        "Cheat Sheet - DNS e Certificados Digitais",
         "Cheat Sheet - Logs no Windows e Threat Hunting",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
@@ -3645,6 +3658,7 @@
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
         "Fases da Investigação Forense Digital",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
@@ -3692,6 +3706,7 @@
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
         "Serviço BITS",
         "Serviço Delivery Optimization",
         "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
@@ -3700,6 +3715,7 @@
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
         "Tipos de Dados e Associação de Ficheiros no Registry",
@@ -3707,6 +3723,7 @@
         "UWP - Artefactos Forenses e Estrutura de Dados",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
         "Windows Search",
@@ -3715,7 +3732,9 @@
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr",
         "svchost.exe"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [
+        "Assinaturas Digitais, PKI e GnuPG"
+      ]
     },
     {
       "id": "PKfail - Vulnerabilidade do UEFI Secure Boot",
@@ -3751,6 +3770,7 @@
         "Assinaturas Digitais, PKI e GnuPG",
         "Ataques Físicos em Viagens - Evil Maid (FlowCloud) e Burner Phones",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)",
         "Preservação do Sistema e Integridade de Dados",
@@ -4053,6 +4073,7 @@
         "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Comando forfiles",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
         "Monitorização Avançada com Sysmon (Sysinternals)",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
         "Processos e linha de comandos no Windows",
@@ -4406,6 +4427,7 @@
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Cheat Sheet - Registry e Forense",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
@@ -7172,6 +7194,7 @@
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
       "cross_uc_links": []
@@ -7586,6 +7609,7 @@
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
       ],
       "in_links": [
+        "Ataques ao DNS e Abuso por Malware",
         "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
         "Capítulo 2 - Administração de Sistemas",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
@@ -9044,6 +9068,7 @@
       ],
       "in_links": [
         "Análise Forense de USB e Crashes nos Logs EVTX",
+        "Ataques ao DNS e Abuso por Malware",
         "Capítulo 4 - Logs",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)"
       ],
@@ -9286,6 +9311,7 @@
         "Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)",
         "Análise Forense de USB e Crashes nos Logs EVTX",
         "Capítulo 3 - YARA - MOTW - Strings",
+        "Capítulo 5 - DNS e Certificados Digitais",
         "Cheat Sheet - Logs no Windows e Threat Hunting",
         "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
@@ -9302,6 +9328,7 @@
         "Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)",
         "Análise Forense de USB e Crashes nos Logs EVTX",
         "Capítulo 3 - YARA - MOTW - Strings",
+        "Capítulo 5 - DNS e Certificados Digitais",
         "Cheat Sheet - Logs no Windows e Threat Hunting",
         "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
@@ -9347,6 +9374,412 @@
         "00 ASSI",
         "Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)",
         "Capítulo 4 - Logs"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+      "title": "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/01 - Fundamentos e CLI DNS/Arquitetura DNS, Root Servers, Registos e Domínio Invertido.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 1,
+      "tipo": "conceito",
+      "tags": [
+        "assi",
+        "dns",
+        "arquitetura",
+        "root-servers",
+        "anycast",
+        "resource-records",
+        "soa",
+        "txt",
+        "caa",
+        "reverse-dns"
+      ],
+      "aliases": [
+        "Arquitetura DNS",
+        "Servidores Root DNS",
+        "Registos de Recursos DNS",
+        "Domínio Invertido DNS"
+      ],
+      "summary": "O Domain Name System (DNS) (`RFC 920`, `RFC 1034`, `RFC 1035`; criado em 1983, 1.ª implementação em 1984) é uma base de dados distribuída e hierárquica (substituindo o ficheiro `hosts.txt` da ARPANET) que traduz...",
+      "out_links": [
+        "00 ASSI",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Enumeração SMTP, DNS, FTP, IPsec e VoIP (SIP)",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "Governação da Internet - IXPs, Infraestrutura Submarina, DNS e RFCs",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ],
+      "in_links": [
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS"
+      ],
+      "cross_uc_links": [
+        "Enumeração SMTP, DNS, FTP, IPsec e VoIP (SIP)",
+        "Governação da Internet - IXPs, Infraestrutura Submarina, DNS e RFCs",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ]
+    },
+    {
+      "id": "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+      "title": "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/01 - Fundamentos e CLI DNS/Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 1,
+      "tipo": "procedimento",
+      "tags": [
+        "assi",
+        "dns",
+        "nslookup",
+        "host",
+        "dig",
+        "hosts",
+        "dnscache"
+      ],
+      "aliases": [
+        "nslookup",
+        "Ficheiro hosts",
+        "Cache DNS Windows",
+        "host e dig Linux"
+      ],
+      "summary": "A interação prática com o DNS faz-se via utilitários CLI (`nslookup` em Windows/Unix; `host` e `dig` em Linux), enquanto a resolução local depende prioritariamente do ficheiro `hosts` e do serviço de cache `dnscache`...",
+      "out_links": [
+        "00 ASSI",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
+        "Serviços Windows",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ],
+      "in_links": [
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais"
+      ],
+      "cross_uc_links": [
+        "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ]
+    },
+    {
+      "id": "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+      "title": "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/02 - TLDs, WHOIS-RDAP e Squatting/TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 2,
+      "tipo": "conceito",
+      "tags": [
+        "assi",
+        "dns",
+        "tld",
+        "idn",
+        "punycode",
+        "homografico",
+        "phishing",
+        "zip-tld"
+      ],
+      "aliases": [
+        "Top Level Domains",
+        "Punycode e IDN",
+        "Ataques Homográficos IDN",
+        "Perigos do TLD .zip"
+      ],
+      "summary": "Os Top-Level Domains (TLDs) são o último segmento do FQDN. Desde o alargamento de 2014 (~1 500 TLDs; lista diária da IANA em `https://data.iana.org/TLD/tlds-alpha-by-domain.txt`, criação a pedido ~`\\$185 000`), a...",
+      "out_links": [
+        "00 ASSI",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ],
+      "in_links": [
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
+      ],
+      "cross_uc_links": [
+        "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ]
+    },
+    {
+      "id": "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
+      "title": "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/02 - TLDs, WHOIS-RDAP e Squatting/WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist).md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 2,
+      "tipo": "conceito",
+      "tags": [
+        "assi",
+        "dns",
+        "whois",
+        "rdap",
+        "cybersquatting",
+        "typosquatting",
+        "bitsquatting",
+        "dnstwist"
+      ],
+      "aliases": [
+        "WHOIS vs RDAP",
+        "Domain Squatting",
+        "Typosquatting e Bitsquatting",
+        "dnstwist"
+      ],
+      "summary": "Os protocolos WHOIS e RDAP consultam os dados de registo de domínios, IPs e sistemas autónomos, enquanto o estudo de cybersquatting, typosquatting e bitsquatting (com `dnstwist`) permite identificar proativamente...",
+      "out_links": [
+        "00 ASSI",
+        "Ataques ao DNS e Abuso por Malware",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Sistemas de Numeração e Conversão entre Bases",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ],
+      "in_links": [
+        "Ataques ao DNS e Abuso por Malware",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais"
+      ],
+      "cross_uc_links": [
+        "Sistemas de Numeração e Conversão entre Bases",
+        "WHOIS, DNS, Networking Footprinting e Engenharia Social"
+      ]
+    },
+    {
+      "id": "Ataques ao DNS e Abuso por Malware",
+      "title": "Ataques ao DNS e Abuso por Malware",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/03 - Segurança e Abuso de DNS/Ataques ao DNS e Abuso por Malware.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 3,
+      "tipo": "conceito",
+      "tags": [
+        "assi",
+        "dns",
+        "cache-poisoning",
+        "ddos",
+        "nxdomain",
+        "dns-hijacking",
+        "dga",
+        "dns-tunneling",
+        "cache-probing",
+        "cve/cve-2025-40780"
+      ],
+      "aliases": [
+        "Ataques ao DNS",
+        "DNS Cache Poisoning",
+        "Exfiltração via DNS",
+        "DGA e Sunburst",
+        "DNS Cache Probing"
+      ],
+      "summary": "Como o DNS opera por omissão sobre UDP sem autenticação nem cifração e não pode ser bloqueado numa rede com acesso à Internet, é simultaneamente alvo de ataques de infraestrutura (Cache Poisoning, DDoS amplificado,...",
+      "out_links": [
+        "00 ASSI",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
+      ],
+      "in_links": [
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+      "title": "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/03 - Segurança e Abuso de DNS/Segurança e Privacidade no DNS (DNSSEC, DoT e DoH).md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 3,
+      "tipo": "conceito",
+      "tags": [
+        "assi",
+        "dns",
+        "dnssec",
+        "dot",
+        "doh",
+        "privacidade",
+        "tls",
+        "https"
+      ],
+      "aliases": [
+        "DNSSEC",
+        "DoT e DoH",
+        "DNS over TLS",
+        "DNS over HTTPS"
+      ],
+      "summary": "O DNS tradicional sobre UDP é transmitido em texto claro (expondo metadados de navegação) e sem assinatura (vulnerável a spoofing e MITM). O DNSSEC acrescenta autenticidade/integridade por assinatura digital,...",
+      "out_links": [
+        "00 ASSI",
+        "Assinaturas Digitais, PKI e GnuPG",
+        "Ataques ao DNS e Abuso por Malware",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
+        "SSH (Secure Shell), Port Forwarding e TLS 1.3"
+      ],
+      "in_links": [
+        "Ataques ao DNS e Abuso por Malware",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency"
+      ],
+      "cross_uc_links": [
+        "Assinaturas Digitais, PKI e GnuPG",
+        "SSH (Secure Shell), Port Forwarding e TLS 1.3"
+      ]
+    },
+    {
+      "id": "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
+      "title": "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/04 - Certificados Digitais/Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": 4,
+      "tipo": "conceito",
+      "tags": [
+        "assi",
+        "certificados-digitais",
+        "x509",
+        "certificate-store",
+        "sigcheck",
+        "certutil",
+        "ocsp",
+        "crl",
+        "bloom-filter",
+        "crlite",
+        "certificate-transparency",
+        "crt-sh"
+      ],
+      "aliases": [
+        "Windows Certificate Store",
+        "Revogação de Certificados",
+        "OCSP e OCSP Stapling",
+        "Filtros de Bloom e CRLite",
+        "Certificate Log Transparency"
+      ],
+      "summary": "Assentando na infraestrutura PKI / X.509 detalhada em Assinaturas Digitais, PKI e GnuPG (campos X.509, assinatura pela CA via hash cifrada com chave privada e hierarquia Root CA → Intermediate CA), a administração...",
+      "out_links": [
+        "00 ASSI",
+        "Assinaturas Digitais, PKI e GnuPG",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Cheat Sheet - DNS e Certificados Digitais",
+        "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
+        "Estrutura e Hives do Windows Registry",
+        "PKfail - Vulnerabilidade do UEFI Secure Boot",
+        "SSH (Secure Shell), Port Forwarding e TLS 1.3",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)"
+      ],
+      "in_links": [
+        "Assinaturas Digitais, PKI e GnuPG",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)"
+      ],
+      "cross_uc_links": [
+        "Assinaturas Digitais, PKI e GnuPG",
+        "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
+        "SSH (Secure Shell), Port Forwarding e TLS 1.3"
+      ]
+    },
+    {
+      "id": "Capítulo 5 - DNS e Certificados Digitais",
+      "title": "Capítulo 5 - DNS e Certificados Digitais",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/Capítulo 5 - DNS e Certificados Digitais.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": null,
+      "tipo": "indice",
+      "tags": [
+        "moc",
+        "assi",
+        "dns",
+        "certificados-digitais",
+        "pki",
+        "whois",
+        "rdap",
+        "dnssec",
+        "ocsp",
+        "crlite"
+      ],
+      "aliases": [
+        "Capítulo 5 ASSI",
+        "MOC Capítulo 5 ASSI",
+        "DNS e Certificados Digitais ASSI"
+      ],
+      "summary": "Mapa de estudo do Capítulo 5 de ASSI (Prof. Patrício Domingues), cobrindo 188 diapositivos (Parte 1 — DNS: 144 slides; Parte 2 — Certificados Digitais: 44 slides) e as Fichas Práticas 20, 21 e 22, sintetizados em 7...",
+      "out_links": [
+        "00 ASSI",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Assinaturas Digitais, PKI e GnuPG",
+        "Ataques ao DNS e Abuso por Malware",
+        "Capítulo 4 - Logs",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
+        "Cheat Sheet - DNS e Certificados Digitais",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "Home",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Ataques ao DNS e Abuso por Malware",
+        "Capítulo 4 - Logs",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
+        "Cheat Sheet - DNS e Certificados Digitais",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
+      ],
+      "cross_uc_links": [
+        "Assinaturas Digitais, PKI e GnuPG"
+      ]
+    },
+    {
+      "id": "Cheat Sheet - DNS e Certificados Digitais",
+      "title": "Cheat Sheet - DNS e Certificados Digitais",
+      "path": "ASSI/Capítulo 05 - DNS e Certificados Digitais/Cheat Sheet - DNS e Certificados Digitais.md",
+      "uc": "ASSI",
+      "capitulo": 5,
+      "bloco": null,
+      "tipo": "cheatsheet",
+      "tags": [
+        "assi",
+        "cheatsheet",
+        "dns",
+        "certificados-digitais",
+        "pki",
+        "whois",
+        "rdap",
+        "dnssec",
+        "ocsp",
+        "crlite"
+      ],
+      "aliases": [
+        "Cheat Sheet Capítulo 5 ASSI",
+        "Cheat Sheet DNS e Certificados Digitais"
+      ],
+      "summary": "Guia de consulta rápida do Capítulo 5 - DNS e Certificados Digitais (188 slides + Fichas 20–22).",
+      "out_links": [
+        "00 ASSI",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Home"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency"
       ],
       "cross_uc_links": []
     },
@@ -9797,11 +10230,15 @@
         "Scanning de Redes - Conceitos, Flags TCP e Descoberta ICMP"
       ],
       "in_links": [
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
         "Capítulo 3 - Rastreamento e Reconhecimento",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
         "Footprinting - Conceitos, Objetivos e Motores de Pesquisa (Google Hacking)",
         "Footprinting Pentest e Contramedidas (Metodologia Prática)",
         "OSINT - Plataformas (GitHub, Trello), Redes Sociais, Website e E-mail",
-        "Scanning de Redes - Conceitos, Flags TCP e Descoberta ICMP"
+        "Scanning de Redes - Conceitos, Flags TCP e Descoberta ICMP",
+        "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
+        "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
       ],
       "cross_uc_links": []
     },
@@ -10239,6 +10676,7 @@
         "Redes Privadas Virtuais (VPN) - IPSec e OpenVPN"
       ],
       "in_links": [
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
         "Capítulo 5 - Enumeração",
         "Conceitos de Enumeração e Enumeração NetBIOS, SMB e LDAP",
         "Contramedidas de Enumeração e Metodologia Pentest",
@@ -10672,6 +11110,7 @@
       "out_links": [
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Criptografia Assimétrica - Princípios, Diffie-Hellman, ECC e Algoritmo RSA",
         "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
         "PKfail - Vulnerabilidade do UEFI Secure Boot",
@@ -10681,18 +11120,23 @@
         "UEFI Secure Boot"
       ],
       "in_links": [
+        "00 ASSI",
         "00 Comum",
         "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
         "Capítulo 2 - Criptografia Aplicada",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "Preservação do Sistema e Integridade de Dados",
         "Redes Privadas Virtuais (VPN) - IPSec e OpenVPN",
         "SSH (Secure Shell), Port Forwarding e TLS 1.3",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
         "Zero Trust Architecture (NIST SP 800-207) - Fundamentos, Componentes Lógicos e Planos"
       ],
       "cross_uc_links": [
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Criptografia Assimétrica - Princípios, Diffie-Hellman, ECC e Algoritmo RSA",
         "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
         "PKfail - Vulnerabilidade do UEFI Secure Boot",
@@ -11005,7 +11449,9 @@
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Capítulo 3 - Organização de Dados",
         "Capítulo 3 - YARA - MOTW - Strings",
-        "Capítulo 4 - Logs"
+        "Capítulo 4 - Logs",
+        "Capítulo 5 - DNS e Certificados Digitais",
+        "Cheat Sheet - DNS e Certificados Digitais"
       ],
       "cross_uc_links": []
     },
@@ -11106,6 +11552,7 @@
         "Serviços e Mecanismos de Segurança (ITU-T X.800)"
       ],
       "in_links": [
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
         "Capítulo 1 - Fundamentos de Redes e Segurança",
         "Modelo TCP-IP, Encapsulamento e Visibilidade de Tráfego HTTPS",
         "Serviços e Mecanismos de Segurança (ITU-T X.800)"
@@ -11542,8 +11989,10 @@
       "in_links": [
         "Assinaturas Digitais, PKI e GnuPG",
         "Capítulo 2 - Criptografia Aplicada",
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Criptografia Assimétrica - Princípios, Diffie-Hellman, ECC e Algoritmo RSA",
-        "Redes Privadas Virtuais (VPN) - IPSec e OpenVPN"
+        "Redes Privadas Virtuais (VPN) - IPSec e OpenVPN",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)"
       ],
       "cross_uc_links": [
         "Assinaturas Digitais, PKI e GnuPG"

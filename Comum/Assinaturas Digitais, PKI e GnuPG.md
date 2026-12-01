@@ -22,7 +22,7 @@ aliases:
   - Autoridade de Certificação
   - OpenSSL CA
   - GnuPG
-atualizado: 2026-11-18
+atualizado: 2026-11-30
 ---
 
 # Assinaturas Digitais, PKI e GnuPG
@@ -123,6 +123,7 @@ rngd -r /dev/urandom
 
 * **Cadeia de Confiança no Arranque (`UEFI Secure Boot`)**: O arranque seguro valida cada módulo (`bootmgr.efi`, `winload.efi`, `ntoskrnl.exe`) através de uma hierarquia de certificados (`PK` — *Platform Key*, `KEK` — *Key Exchange Key*, `db` — base de assinaturas permitidas, e `dbx` — lista de revogação) ([[UEFI Secure Boot]]). A exposição da chave privada de topo compromete toda a cadeia, como aconteceu no caso [[PKfail - Vulnerabilidade do UEFI Secure Boot]].
 * **Verificação de Código e Gestão de Ciclo de Vida**: Em resposta a incidentes e administração de sistemas, verifica-se a assinatura digital de executáveis e ferramentas com `sigcheck`, enquanto a gestão de ativos obriga a monitorizar prazos de validade de certificados para evitar falhas críticas de visibilidade e segurança (como o incidente da **Equifax** por certificado expirado). Ver [[Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)]].
+* **Certificate Stores, Revogação e Transparência (Cap. 5)**: Aprofunda a auditoria de *Certificate Stores* do Windows (`certmgr`, `certlm`, `sigcheck -t/-tu/-tv`, `certutil`), mecanismos de revogação (`OCSP`, `OCSP Stapling`, `CRL`, Filtros de Bloom / `CRLite`) e *Certificate Log Transparency* (`crt.sh`) em [[Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency]].
 
 ---
 
@@ -161,3 +162,4 @@ rngd -r /dev/urandom
 - [[UEFI Secure Boot]]
 - [[PKfail - Vulnerabilidade do UEFI Secure Boot]]
 - [[Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)]]
+- [[Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency]]

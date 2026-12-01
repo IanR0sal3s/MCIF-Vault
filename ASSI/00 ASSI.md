@@ -11,7 +11,7 @@ aliases:
   - ASSI
   - 00 ASSI
   - Administração Segura de Sistemas Informáticos
-atualizado: 2026-11-22
+atualizado: 2026-11-30
 ---
 
 # Administração Segura de Sistemas Informáticos (ASSI)
@@ -31,6 +31,7 @@ Unidade curricular do **Mestrado em Cibersegurança e Informática Forense (MCIF
 | **[[Capítulo 2 - Administração de Sistemas]]** | **Administração de Sistemas (*System and Data Management & Access Control*)**<br/>• **Parte A (*System and Data Management*)**: Decommissioning, destruição de papel (`P-1`–`P-7`), *Evil Maid*/*Burner Phones*, sanitização de HDDs e SSDs/NVMe, gestão de ativos, segurança USB (`VeraCrypt`, `BadUSB`, `ValiDrive` — Ficha 11), Hardening, `YellowKey`, CVE/CVSS/CWE, licenciamento e fugas `SAS Tokens` (62 slides)<br/>• **Parte B (*Access Control*)**: Engenharia social (*phishing*, *smishing*, `SMS Blaster`, *quishing*, BEC/*deepfake*), diretrizes NIST `SP 800-63-4`, `bcrypt` (`Okta`), `FortiBleed`, entropia (`Coldcard`), higiene e `KeePassXC` (Ficha 10), `SS7`/`SIM-Jacking`, `TOTP`, `Passkeys` (Ficha 11), *salting*, *key stretching* e `hashcat` (119 slides) | Concluído (181 slides mapeados, 25 notas atómicas + 1 Cheat Sheet + 1 Questionário) |
 | **[[Capítulo 3 - YARA - MOTW - Strings]]** | **YARA, LOKI, Alternate Data Streams (ADS), Mark of the Web (MOTW) e Utilitários de Extração de Strings**<br/>• **Bloco 01**: Pesquisa de Padrões, Malware e IOCs (`YARA`, `yarac`, `YARA-X` / `yr`, `LOKI` Python e `Loki-RS` em Rust — 35 slides, Ficha 14)<br/>• **Bloco 02**: Fluxos Alternativos NTFS (`ADS`), caso `WastedLocker`, `Mark of the Web (MOTW)` / `Zone.Identifier`, exceções (`7-Zip`, `certutil`) e `SmartScreen` (25 slides, Ficha 15)<br/>• **Bloco 03**: Extração e Pesquisa de Strings (`strings` Unix/Linux, Sysinternals `strings.exe`, `sfk strings` e `bstrings` de Eric Zimmerman — 16 slides) | Concluído (76 slides mapeados, 13 notas atómicas + 1 Cheat Sheet + 1 Questionário) |
 | **[[Capítulo 4 - Logs]]** | **Logs no Windows, Threat Hunting e Logs Ad-Hoc**<br/>• **Parte 1 (EVTX & Threat Hunting)**: Retenção legal, `.evt` vs. `.evtx`, Event IDs críticos, `WEVTUtil`, `psloglist`, `Get-WinEvent`, `evtx_dump`+`jq`, Ficha 16 (`FullEventLogView`, `EvtxECmd`), casos USB/PowerShell/Task Scheduler/Crashes, regras `SIGMA`, `APT-Hunter`, `Chainsaw`, `Hayabusa` e `Sysmon` (93 slides, Fichas 16 e 17)<br/>• **Parte 2 (Logs Ad-Hoc)**: Memory dumps (`.dmp`), `WER` e caso **Storm-0558**, `ETL` / Delivery Optimization (`ExternalIPAddress`), OneDrive (`.odl`/SQLite/`OneDriveExplorer`) e privacidade em veículos (34 slides, Ficha 18) | Concluído (127 slides mapeados, 10 notas essenciais + 1 Cheat Sheet) |
+| **[[Capítulo 5 - DNS e Certificados Digitais]]** | **Domain Name System (DNS) e Certificados Digitais (PKI)**<br/>• **Parte 1 (DNS)**: Arquitetura, 13 *root servers*/Anycast, registos (`SOA`, `NS`, `A`/`AAAA`, `PTR`, `CNAME`, `MX`, `TXT`/`hashlookup`, `CAA`), `nslookup`/`host`/`dig`, `hosts`/`dnscache`, TLDs/Punycode/`.zip`, WHOIS vs. RDAP, squatting (`dnstwist`), ataques DNS (`CVE-2025-40780`, DGA `Sunburst`, túneis/`ViperSoftX`, `polyfill.io`, Cache Probing `Pegasus`), DNSSEC, DoT e DoH (144 slides, Fichas 20 e 21)<br/>• **Parte 2 (Certificados Digitais)**: Ponte com [[Assinaturas Digitais, PKI e GnuPG]] (`Comum/`), *Certificate Stores* (`certmgr`, `certlm`, `sigcheck -tv`, `certutil`, `CertInfo`), revogação (`OCSP`/Stapling, `CRL`, Filtros de Bloom/`CRLite`) e *Certificate Transparency* (`crt.sh`) (44 slides, Ficha 22) | Concluído (188 slides mapeados, 7 notas essenciais + 1 Cheat Sheet) |
 
 ### 📑 Folhas de Consulta Rápida (Cheat Sheets de Apoio)
 
@@ -39,6 +40,7 @@ Unidade curricular do **Mestrado em Cibersegurança e Informática Forense (MCIF
 * **[[Cheat Sheet - Administração de Sistemas e Controlo de Acessos]]**: Guia de bolso do Capítulo 2 para sanitização (HDD/SSD/NVMe), segurança USB, Hardening/`YellowKey`, CVE/CVSS/CWE, NIST, Entropia, `TOTP`/`Passkeys`, `hashcat` e os 31 casos de estudo.
 * **[[Cheat Sheet - YARA, MOTW e Extração de Strings]]**: Guia de bolso do Capítulo 3 para sintaxe YARA/`yr`, scanners LOKI/`Loki-RS`, ADS em CMD/PowerShell, `WastedLocker`, `Zone.Identifier`, exceções `7-Zip`/`certutil` e comparativo `strings`/`sfk`/`bstrings`.
 * **[[Cheat Sheet - Logs no Windows e Threat Hunting]]**: Guia de bolso do Capítulo 4 para prazos de retenção, caminhos forenses, Event IDs críticos, comandos CLI/Threat Hunting (`wevtutil`, `psloglist`, `jq`, `Chainsaw`, `Hayabusa`, `Sysmon`, `tracerpt`) e armadilhas de exame.
+* **[[Cheat Sheet - DNS e Certificados Digitais]]**: Guia de bolso do Capítulo 5 para limites/portos DNS, registos (`SOA`, `MX`, `TXT`, `CAA`), comandos (`nslookup`, `host`, `dig`, `dnstwist`, `sigcheck`, `certutil`), ataques DNS, `OCSP`/`CRLite` e *Certificate Transparency*.
 
 ### 🧪 Fichas Práticas e Questionários de Consolidação
 
@@ -67,7 +69,10 @@ Unidade curricular do **Mestrado em Cibersegurança e Informática Forense (MCIF
 * **Apresentações de Apoio (Capítulo 4)**:
   * Parte 1: `EI_ASSI_1S2026-27_cap04_v01_LOGs_parte01_v1---ULO.pdf` (93 slides — Fichas 16 e 17).
   * Parte 2: `EI_ASSI_1S2026-27_cap04_v01_LOGs_parte02_v1.pdf` (34 slides — Ficha 18).
-* **Fichas Laboratoriais Mapeadas**: Fichas 1 a 10 integradas no Capítulo 1; Fichas 10 e 11 integradas no Capítulo 2; Fichas 14 e 15 referenciadas no Capítulo 3; Fichas 16, 17 e 18 integradas no Capítulo 4.
+* **Apresentações de Apoio (Capítulo 5)**:
+  * Parte 1: `01_MCIF_ASSI_1S2026-27_cap05_DNS_v2.pdf` (144 slides — Fichas 20 e 21).
+  * Parte 2: `02_MCIF_ASSI_1S2026-27_cap05_Certificados_digitais_v2.pdf` (44 slides — Ficha 22).
+* **Fichas Laboratoriais Mapeadas**: Fichas 1 a 10 integradas no Capítulo 1; Fichas 10 e 11 integradas no Capítulo 2; Fichas 14 e 15 referenciadas no Capítulo 3; Fichas 16, 17 e 18 integradas no Capítulo 4; Fichas 20, 21 e 22 integradas no Capítulo 5.
 
 ---
 
