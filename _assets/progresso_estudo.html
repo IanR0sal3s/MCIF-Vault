@@ -77,21 +77,21 @@
     .chk-btn { padding: 5px 12px; font-size: 12px; border-radius: 99px; background: var(--card); border: 1px solid var(--border); color: var(--text); }
     .chk-btn.done { background: #0284c7; color: #fff; border-color: #0284c7; }
     .support-summary { margin-top: 6px; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
-    .rel-badge { display: inline-block; margin-left: 8px; padding: 1px 7px; font-size: 11px; font-weight: 700; border-radius: 99px; vertical-align: middle; border: 1px solid transparent; }
-    .rel-5 { background: rgba(239, 68, 68, 0.14); color: #b91c1c; border-color: rgba(239, 68, 68, 0.38); }
-    .rel-4 { background: rgba(245, 158, 11, 0.16); color: #b45309; border-color: rgba(245, 158, 11, 0.42); }
-    .rel-3 { background: rgba(59, 130, 246, 0.14); color: #1d4ed8; border-color: rgba(59, 130, 246, 0.36); }
-    .rel-2 { background: rgba(100, 116, 139, 0.14); color: #475569; border-color: rgba(100, 116, 139, 0.32); }
-    .rel-1 { background: rgba(148, 163, 184, 0.12); color: #64748b; border-color: rgba(148, 163, 184, 0.28); }
+    .rel-badge { display: inline-block; margin-left: 7px; padding: 1px 6px; font-size: 11px; font-weight: 600; border-radius: 99px; vertical-align: middle; border: 1px solid transparent; letter-spacing: 0.01em; }
+    .rel-5 { background: rgba(239, 68, 68, 0.10); color: #b91c1c; border-color: rgba(239, 68, 68, 0.28); }
+    .rel-4 { background: rgba(245, 158, 11, 0.11); color: #b45309; border-color: rgba(245, 158, 11, 0.30); }
+    .rel-3 { background: rgba(59, 130, 246, 0.09); color: #1d4ed8; border-color: rgba(59, 130, 246, 0.24); }
+    .rel-2 { background: rgba(100, 116, 139, 0.09); color: #64748b; border-color: rgba(100, 116, 139, 0.22); }
+    .rel-1 { background: rgba(148, 163, 184, 0.08); color: #64748b; border-color: rgba(148, 163, 184, 0.20); }
     @media (prefers-color-scheme: dark) {
-      .rel-5 { color: #fca5a5; }
-      .rel-4 { color: #fcd34d; }
-      .rel-3 { color: #93c5fd; }
-      .rel-2 { color: #cbd5e1; }
-      .rel-1 { color: #94a3b8; }
+      .rel-5 { color: #f87171; }
+      .rel-4 { color: #fbbf24; }
+      .rel-3 { color: #60a5fa; }
+      .rel-2 { color: #94a3b8; }
+      .rel-1 { color: #64748b; }
     }
-    .rel-meta { margin-top: 4px; color: #b45309; }
-    @media (prefers-color-scheme: dark) { .rel-meta { color: #fcd34d; } }
+    .rel-star { color: #d97706; }
+    @media (prefers-color-scheme: dark) { .rel-star { color: #fbbf24; opacity: 0.85; } }
   </style>
 </head>
 <body>
@@ -163,12 +163,12 @@
     const VISITED_KEY = 'mcif_study_visited_v1';
     const VAULT_NAME = 'MCIF-Vault';
     const SUPPORT_TYPES = new Set(['exercicio', 'cheatsheet']);
-    const REL_LABELS = {
-      5: '★ 5 · Crítica',
-      4: '★ 4 · Alta',
-      3: '★ 3 · Média',
-      2: '★ 2 · Baixa',
-      1: '★ 1 · Residual'
+    const REL_TITLES = {
+      5: 'Relevância 5/5 · Crítica (recorrente em provas anteriores)',
+      4: 'Relevância 4/5 · Alta (evidência direta em prova)',
+      3: 'Relevância 3/5 · Média (apoio / educated guess)',
+      2: 'Relevância 2/5 · Baixa',
+      1: 'Relevância 1/5 · Residual'
     };
     const rawNotes = (window.MCIF_VAULT || []).filter(n => n.tipo !== 'indice' && n.uc !== 'GERAL');
     function isSupportMaterial(n) {
@@ -446,7 +446,7 @@
         const s = getState(n.path);
         const rel = getNoteRelevance(n, contextUc);
         const relBadge = rel !== null
-          ? `<span class="rel-badge rel-${rel}" title="Relevância para exame baseada nas provas anteriores">${REL_LABELS[rel] || ('★ ' + rel)}</span>`
+          ? `<span class="rel-badge rel-${rel}" title="${REL_TITLES[rel] || ('Relevância ' + rel + '/5')}">★${rel}</span>`
           : '';
         return `<div class="note-row">
           <div style="flex:1;min-width:240px">
@@ -541,23 +541,24 @@
           const st = calcStats(chNotes);
           const ess = calcEssentialStats(chNotes, getContextUc(ch.pathArr));
           const pj = JSON.stringify(ch.pathArr).replace(/"/g, '&quot;');
-          const essLine = ess.total > 0
-            ? `<div class="meta rel-meta">★ Essenciais (4–5): <strong>${ess.done}/${ess.total}</strong> dominadas${ess.todo ? ` · ${ess.todo} por estudar` : ''}</div>`
+          const essPart = ess.total > 0
+            ? `<span title="Notas essenciais para exame (níveis 4–5): ${ess.done}/${ess.total} dominadas${ess.todo ? `, ${ess.todo} por estudar` : ''}"><span class="rel-star">★</span> ${ess.done}/${ess.total} essenciais</span>`
             : '';
-          const supLine = st.supportTotal > 0 ? `<div class="meta" style="margin-top:3px">Apoio / prática: ${st.supportDone}/${st.supportTotal} vistos</div>` : '';
+          const supPart = st.supportTotal > 0 ? `Apoio: ${st.supportDone}/${st.supportTotal}` : '';
+          const subParts = [essPart, supPart].filter(Boolean);
+          const subLine = subParts.length ? `<div class="meta" style="margin-top:4px">${subParts.join(' · ')}</div>` : '';
           if (st.pct === null) {
             html += `<div class="folder-card" onclick="navigateTo(${pj})">
               <div class="folder-name">📁 ${ch.name}</div>
               <div class="meta" style="margin-top:6px">Material de apoio / prática (não conta para o %)</div>
-              ${supLine}
+              ${subLine}
             </div>`;
           } else {
             html += `<div class="folder-card" onclick="navigateTo(${pj})">
               <div class="folder-name">📁 ${ch.name}</div>
               <div class="bar"><div style="width:${st.pct}%"></div></div>
               <div class="meta"><strong>${st.pct}%</strong> · ${st.done}/${st.total} dominadas · ${st.mid} médias</div>
-              ${essLine}
-              ${supLine}
+              ${subLine}
             </div>`;
           }
         }
