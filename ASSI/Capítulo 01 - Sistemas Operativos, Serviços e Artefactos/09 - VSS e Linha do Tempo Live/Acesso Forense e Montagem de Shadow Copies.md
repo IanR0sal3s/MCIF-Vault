@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 1
 bloco: 9
+relevancia_exame: 2
 fonte_aula: 02_ArtefactosWindows---2026-27_ULO_v2.pdf
 tags:
   - assi

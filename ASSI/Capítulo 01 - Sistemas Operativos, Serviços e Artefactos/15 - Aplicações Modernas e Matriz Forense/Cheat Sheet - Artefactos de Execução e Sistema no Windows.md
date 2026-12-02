@@ -33,6 +33,10 @@ atualizado: 2026-10-07
 > [!TIP] Finalidade desta Folha de Consulta Rápida
 > Este documento condensa a totalidade dos caminhos físicos, formatos binários, assinaturas mágicas (*magic bytes*), linhas de tempo de gravação, sintaxes CLI e armadilhas periciais lecionadas nos 158 diapositivos da segunda metade do Capítulo 1 (*"Artefactos Windows OS"*). Serve de guia de bolso rápido para resolução de exames práticos, incidentes de DFIR e laboratórios.
 
+> [!IMPORTANT] Foco Prioritário para Exame (Provas 2023–24 e 2024–25)
+> * **Incidência Crítica (Nível 5)**: **Prefetch** (`C:\Windows\Prefetch`, limite de **1024** ficheiros `.pf` no W10/11, `PECmd`), **Jump Lists** (associadas à sessão do utilizador — já saiu em Grupo II) e **SRUM** (`SRUDB.dat`, base ESE, *App history*).
+> * **Incidência Alta (Nível 4)**: **VSS** (`vssadmin`, pontos de restauro), **Application Compatibility Infrastructure** (**ShimCache** e **AmCache** — distinguir artefactos de sistema vs. utilizador) e **Activity Timeline** (`ActivitiesCache.db`, SQLite3).
+
 ---
 
 ## 1. Matriz Mestre de Artefactos de Execução, Presença e Atividade

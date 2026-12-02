@@ -1,6 +1,7 @@
 ---
 title: Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)
 tipo: conceito
+relevancia_exame_assi: 5
 mestrado: Cibersegurança e Informática Forense
 uc: Transversal (AFD1 e ASSI)
 sigla_uc: COMUM

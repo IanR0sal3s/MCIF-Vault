@@ -5,6 +5,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 1
 bloco: 1
+relevancia_exame: 1
 tipo: conceito
 tags:
   - assi

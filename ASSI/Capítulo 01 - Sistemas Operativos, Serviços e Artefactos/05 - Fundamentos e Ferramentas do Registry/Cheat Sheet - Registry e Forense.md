@@ -31,6 +31,10 @@ atualizado: 2026-10-16
 > [!TIP] Finalidade desta Folha de Consulta Rápida
 > Este documento condensa todos os caminhos físicos e lógicos, estruturas binárias, marcadores temporais, ferramentas e armadilhas periciais abordados nas notas temáticas dos blocos do Registry (pastas `05` a `08`). Serve de guia de bolso para revisão rápida, resolução de desafios práticos e triagem em laboratório.
 
+> [!IMPORTANT] Foco Prioritário para Exame (Provas 2023–24 e 2024–25)
+> * **Incidência Crítica (Nível 5)**: Conceito de base de dados hierárquica e fragmentação física em *hives* (Secção 1 — já saiu em Grupo II); redirecionamento `WOW6432Node` (32 vs. 64 bits); utilitários `regedit.exe` e `reg.exe` (`reg export`); distinção entre formatos temporais **UNIX Epoch** e **Windows FILETIME64**.
+> * **Incidência Alta (Nível 4)**: Associação de ficheiros (`assoc` / `ftype`), `UserAssist` (codificação **ROT13**), `ShellBags` (artefacto do Explorer) e `BAM` (execução indexada por SID no Registry).
+
 ---
 
 ## 1. Mapeamento Físico vs. Lógico dos Hives

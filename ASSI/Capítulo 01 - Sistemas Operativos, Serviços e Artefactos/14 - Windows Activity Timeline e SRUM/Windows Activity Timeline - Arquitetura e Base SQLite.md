@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 1
 bloco: 14
+relevancia_exame: 4
 fonte_aula: Artefactos Windows OS (Prof. Patrício Domingues)
 tags:
   - assi
