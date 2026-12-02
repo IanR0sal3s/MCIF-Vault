@@ -33,6 +33,10 @@ Guia de consulta rápida do Capítulo 3 de ASSI, condensando regras e modificado
 > [!TIP] Finalidade desta Folha de Consulta Rápida
 > Este documento sintetiza os **76 diapositivos** do Capítulo 3 (`35` de *YARA & LOKI* + `25` de *MOTW / ADS* + `16` de *"strings" utilities*), as referências laboratoriais das **Fichas 14 e 15** e todas as **13 notas atómicas** dos Blocos `01` a `03`. Serve de guia de bolso para revisão rápida, exame e triagem forense.
 
+> [!IMPORTANT] Foco Prioritário para Exame (Provas 2023–24 e 2024–25)
+> * **Incidência Crítica (Nível 5)**: **YARA** (função, leitura de regras `meta`/`strings`/`condition`, vantagem de padrões hexadecimais vs. texto — já saiu em Grupo II), **LOKI** (scanner de IOCs com regras YARA), **MOTW** (`Zone.Identifier`) e **Exceção do 7-Zip** (não propaga MOTW por omissão — já saiu em Grupo II).
+> * **Incidência Alta (Nível 4)**: **YARA compilado** (`yarac` — execução mais rápida) e **NTFS Alternate Data Streams (ADS)** (fluxos ocultos sem alterar o conteúdo principal).
+
 ---
 
 ## 1. Bloco 01 — YARA, YARA-X (`yr`) e LOKI

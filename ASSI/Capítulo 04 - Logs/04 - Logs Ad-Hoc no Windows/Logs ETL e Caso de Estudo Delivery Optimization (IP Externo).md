@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 4
 bloco: 4
+relevancia_exame: 2
 fonte_aula: EI_ASSI_1S2026-27_cap04_v01_LOGs_parte02_v1.pdf
 tags:
   - assi

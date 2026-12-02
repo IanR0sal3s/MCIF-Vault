@@ -1,6 +1,7 @@
 ---
 title: Assinaturas Digitais, PKI e GnuPG
 tipo: procedimento
+relevancia_exame_assi: 3
 mestrado: Cibersegurança e Informática Forense
 sigla_uc: COMUM
 ucs_relacionadas:

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "stats": {
     "total_notes": 225,
     "notes_by_uc": {
@@ -30,7 +30,7 @@
         "source_uc": "AFD1",
         "target_id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
         "target_uc": "ASSI",
-        "matched_term": "Amcache.hve"
+        "matched_term": "AmCache"
       },
       {
         "source_id": "Pesquisa de Evidências e Reconstrução de Eventos",
@@ -114,7 +114,7 @@
         "source_uc": "AFD1",
         "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "target_uc": "COMUM",
-        "matched_term": "SHA-1"
+        "matched_term": "SHA-3"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -3783,7 +3783,8 @@
       "cross_uc_links": [
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "UEFI Secure Boot",
@@ -3829,7 +3830,8 @@
         "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
         "Preservação do Sistema e Integridade de Dados",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Comando forfiles",
@@ -3862,7 +3864,8 @@
         "Processos e linha de comandos no Windows",
         "Serviços Windows"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 1
     },
     {
       "id": "Processos e linha de comandos no Windows",
@@ -3913,7 +3916,8 @@
       "cross_uc_links": [
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Investigação Forense Digital - Análise Live vs Post-Mortem"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Ficha Prática e Questionário - Serviços e Windows Search",
@@ -3994,7 +3998,8 @@
         "Windows Search",
         "svchost.exe"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Serviço Delivery Optimization",
@@ -4035,7 +4040,8 @@
         "Windows Search",
         "svchost.exe"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Serviços Windows",
@@ -4082,7 +4088,8 @@
         "Windows Search",
         "svchost.exe"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 3
     },
     {
       "id": "Windows Search",
@@ -4142,7 +4149,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Sistemas de Numeração e Conversão entre Bases",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "svchost.exe",
@@ -4183,7 +4191,8 @@
         "Serviço Delivery Optimization",
         "Serviços Windows"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Aplicações UWP (Universal Windows Platform) - Visão Geral",
@@ -4221,7 +4230,8 @@
         "Registry em Aplicações Modernas (MSIX e Helium)",
         "UWP - Artefactos Forenses e Estrutura de Dados"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "UWP - Artefactos Forenses e Estrutura de Dados",
@@ -4270,7 +4280,8 @@
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
@@ -4319,7 +4330,8 @@
       "cross_uc_links": [
         "Endianness e Ordem de Armazenamento",
         "Sistemas de Numeração e Conversão entre Bases"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Cheat Sheet - Registry e Forense",
@@ -4448,7 +4460,8 @@
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Investigação Forense Digital - Análise Live vs Post-Mortem"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Ferramentas de Análise e Extração do Registry",
@@ -4508,7 +4521,8 @@
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Investigação Forense Digital - Análise Live vs Post-Mortem"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Ficha Prática e Questionário - Windows Registry e Artefactos Forenses",
@@ -4590,7 +4604,8 @@
       "cross_uc_links": [
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Endianness e Ordem de Armazenamento"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Registry em Aplicações Modernas (MSIX e Helium)",
@@ -4637,7 +4652,8 @@
       ],
       "cross_uc_links": [
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Salvaguarda e Monitorização do Registry",
@@ -4687,7 +4703,8 @@
       "cross_uc_links": [
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Artefacto Forense ShellBags",
@@ -4738,7 +4755,8 @@
       "cross_uc_links": [
         "Investigação Digital e Evidência Digital",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Artefacto Forense UserAssist",
@@ -4808,7 +4826,8 @@
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Artefactos Forenses de Execução e Persistência no Registry",
@@ -4861,7 +4880,8 @@
       ],
       "cross_uc_links": [
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
@@ -4920,7 +4940,8 @@
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Endianness e Ordem de Armazenamento",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Artefactos Forenses de Dispositivos USB",
@@ -4982,7 +5003,8 @@
         "Fases da Investigação Forense Digital",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Acesso Forense e Montagem de Shadow Copies",
@@ -5038,7 +5060,8 @@
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Princípios e Rota do Manuseamento de Evidência Digital"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Gestão e Manipulação de VSS (CLI, PowerShell e Permissões)",
@@ -5079,7 +5102,8 @@
         "LastActivityView e Reconstituição Temporal Live",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "LastActivityView e Reconstituição Temporal Live",
@@ -5128,7 +5152,8 @@
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Princípios e Rota do Manuseamento de Evidência Digital"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
@@ -5180,7 +5205,8 @@
       "cross_uc_links": [
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Análise Forense e Criação a Pedido do Prefetch",
@@ -5236,7 +5262,8 @@
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Preservação do Sistema e Integridade de Dados",
         "Princípios e Rota do Manuseamento de Evidência Digital"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Estrutura Interna e Algoritmo de Hashing do Prefetch",
@@ -5290,7 +5317,8 @@
         "Preservação do Sistema e Integridade de Dados",
         "Sistemas de Numeração e Conversão entre Bases",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
@@ -5344,7 +5372,8 @@
         "Taxonomia dos Artefactos de Execução no Windows",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Taxonomia dos Artefactos de Execução no Windows",
@@ -5410,7 +5439,8 @@
         "Código de Ética na Investigação Forense Digital (ISFCE)",
         "Investigação Digital e Evidência Digital",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
@@ -5471,7 +5501,8 @@
         "Preservação do Sistema e Integridade de Dados",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Application Compatibility e ShimCache (AppCompatCache)",
@@ -5534,7 +5565,8 @@
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Extração da AmCache e Comparação Forense com a ShimCache",
@@ -5608,7 +5640,8 @@
         "Investigação Digital e Evidência Digital",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
@@ -5705,7 +5738,8 @@
         "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Abuso e Vetores de Ataque com Ficheiros LNK",
@@ -5760,7 +5794,8 @@
       "cross_uc_links": [
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
@@ -5828,7 +5863,8 @@
         "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
         "Organização de Estruturas de Dados em Binário",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Jump Lists - Arquitetura, AppIDs e Carving",
@@ -5894,7 +5930,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Sistemas de Numeração e Conversão entre Bases"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
@@ -5956,7 +5993,8 @@
         "Código de Ética na Investigação Forense Digital (ISFCE)",
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Análise Forense do SRUM e Ferramentas Nativas (powercfg)",
@@ -6010,7 +6048,8 @@
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Princípios e Rota do Manuseamento de Evidência Digital"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Recuperação de Clipboard e Sincronização na Timeline",
@@ -6059,7 +6098,8 @@
       "cross_uc_links": [
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
@@ -6126,7 +6166,8 @@
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Windows Activity Timeline - Arquitetura e Base SQLite",
@@ -6187,7 +6228,8 @@
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Artefacto Forense do Bloco de Notas (Notepad Windows 11)",
@@ -6248,7 +6290,8 @@
         "Endianness e Ordem de Armazenamento",
         "Organização de Estruturas de Dados em Binário",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
@@ -6364,7 +6407,8 @@
         "Endianness e Ordem de Armazenamento",
         "Organização de Estruturas de Dados em Binário",
         "Sistemas de Numeração e Conversão entre Bases"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "Ficha Prática e Questionário - Shell, Atividade e Matriz Forense",
@@ -6483,7 +6527,8 @@
         "Investigação Digital e Evidência Digital",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
@@ -6682,7 +6727,8 @@
       "cross_uc_links": [
         "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "Certificação de Sanitização, Audit Trail e Guia NCSC para Dispositivos Usados",
@@ -6731,7 +6777,8 @@
         "Investigação Digital e Evidência Digital",
         "Princípios e Rota do Manuseamento de Evidência Digital",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
@@ -6781,7 +6828,8 @@
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
@@ -6837,7 +6885,8 @@
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
@@ -6893,7 +6942,8 @@
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
@@ -6939,7 +6989,8 @@
       "cross_uc_links": [
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)",
@@ -6995,7 +7046,8 @@
       ],
       "cross_uc_links": [
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
@@ -7047,7 +7099,8 @@
       ],
       "cross_uc_links": [
         "Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
@@ -7102,7 +7155,8 @@
       "cross_uc_links": [
         "Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Business Email Compromise (BEC) e Fraudes Executivas com Deepfake de Áudio e Vídeo",
@@ -7146,7 +7200,8 @@
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
@@ -7197,7 +7252,8 @@
         "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 3
     },
     {
       "id": "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
@@ -7244,7 +7300,8 @@
         "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Caso de Estudo Coldcard (1800 BTC) - Falha de Entropia e Reconstrução de Seeds",
@@ -7286,7 +7343,8 @@
       ],
       "cross_uc_links": [
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
@@ -7329,7 +7387,8 @@
         "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 1
     },
     {
       "id": "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
@@ -7375,7 +7434,8 @@
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
@@ -7423,7 +7483,8 @@
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
@@ -7470,7 +7531,8 @@
       ],
       "cross_uc_links": [
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
@@ -7514,7 +7576,8 @@
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
@@ -7564,7 +7627,8 @@
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 3
     },
     {
       "id": "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
@@ -7623,7 +7687,8 @@
       "cross_uc_links": [
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
@@ -7680,7 +7745,8 @@
       "cross_uc_links": [
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
@@ -7732,7 +7798,8 @@
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
@@ -7782,7 +7849,8 @@
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Capítulo 2 - Administração de Sistemas",
@@ -8054,7 +8122,8 @@
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
@@ -8110,7 +8179,8 @@
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
@@ -8164,7 +8234,8 @@
         "00 AFD1",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
@@ -8224,7 +8295,8 @@
         "Endianness e Ordem de Armazenamento",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
@@ -8278,7 +8350,8 @@
         "00 AFD1",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr",
@@ -8325,7 +8398,8 @@
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Alternate Data Streams (ADS) no NTFS - Arquitetura, Manipulação em CMD e PowerShell",
@@ -8379,7 +8453,8 @@
         "00 AFD1",
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
@@ -8430,7 +8505,8 @@
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Pesquisa de Evidências e Reconstrução de Eventos"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
@@ -8476,7 +8552,8 @@
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
@@ -8527,7 +8604,8 @@
       ],
       "cross_uc_links": [
         "Pesquisa de Evidências e Reconstrução de Eventos"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Conceito de Strings e Comando strings em Unix-Linux",
@@ -8581,7 +8659,8 @@
         "00 AFD1",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Sistemas de Numeração e Conversão entre Bases"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
@@ -8638,7 +8717,8 @@
       "cross_uc_links": [
         "00 AFD1",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Extração de Strings no Windows - Sysinternals strings e Swiss File Knife (sfk)",
@@ -8689,7 +8769,8 @@
       "cross_uc_links": [
         "00 AFD1",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Capítulo 3 - YARA - MOTW - Strings",
@@ -8912,7 +8993,8 @@
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 3
     },
     {
       "id": "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
@@ -8952,7 +9034,8 @@
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
@@ -8989,7 +9072,8 @@
         "Capítulo 4 - Logs",
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Análise Forense de USB e Crashes nos Logs EVTX",
@@ -9030,7 +9114,8 @@
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 3
     },
     {
       "id": "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
@@ -9072,7 +9157,8 @@
         "Capítulo 4 - Logs",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Monitorização Avançada com Sysmon (Sysinternals)",
@@ -9113,7 +9199,8 @@
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
@@ -9155,7 +9242,8 @@
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Monitorização Avançada com Sysmon (Sysinternals)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)",
@@ -9193,7 +9281,8 @@
         "Capítulo 4 - Logs",
         "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
@@ -9233,7 +9322,8 @@
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
         "Serviço Delivery Optimization"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 2
     },
     {
       "id": "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
@@ -9278,7 +9368,8 @@
         "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
         "Monitorização Avançada com Sysmon (Sysinternals)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Capítulo 4 - Logs",
@@ -9420,7 +9511,8 @@
         "Enumeração SMTP, DNS, FTP, IPsec e VoIP (SIP)",
         "Governação da Internet - IXPs, Infraestrutura Submarina, DNS e RFCs",
         "WHOIS, DNS, Networking Footprinting e Engenharia Social"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
@@ -9463,7 +9555,8 @@
       "cross_uc_links": [
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "WHOIS, DNS, Networking Footprinting e Engenharia Social"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
@@ -9507,7 +9600,8 @@
       "cross_uc_links": [
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "WHOIS, DNS, Networking Footprinting e Engenharia Social"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
@@ -9550,7 +9644,8 @@
       "cross_uc_links": [
         "Sistemas de Numeração e Conversão entre Bases",
         "WHOIS, DNS, Networking Footprinting e Engenharia Social"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Ataques ao DNS e Abuso por Malware",
@@ -9593,7 +9688,8 @@
         "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
         "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
@@ -9636,7 +9732,8 @@
       "cross_uc_links": [
         "Assinaturas Digitais, PKI e GnuPG",
         "SSH (Secure Shell), Port Forwarding e TLS 1.3"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
@@ -9688,7 +9785,8 @@
         "Assinaturas Digitais, PKI e GnuPG",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "SSH (Secure Shell), Port Forwarding e TLS 1.3"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Capítulo 5 - DNS e Certificados Digitais",
@@ -11079,7 +11177,10 @@
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)"
-      ]
+      ],
+      "relevancia_por_uc": {
+        "ASSI": 4
+      }
     },
     {
       "id": "Assinaturas Digitais, PKI e GnuPG",
@@ -11144,7 +11245,10 @@
         "Redes Privadas Virtuais (VPN) - IPSec e OpenVPN",
         "SSH (Secure Shell), Port Forwarding e TLS 1.3",
         "UEFI Secure Boot"
-      ]
+      ],
+      "relevancia_por_uc": {
+        "ASSI": 3
+      }
     },
     {
       "id": "Conceitos Fundamentais de Segurança (CIA, Ameaça, Vulnerabilidade e Ataque)",
@@ -11328,7 +11432,10 @@
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
-      ]
+      ],
+      "relevancia_por_uc": {
+        "ASSI": 3
+      }
     },
     {
       "id": "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
@@ -11414,7 +11521,10 @@
         "UWP - Artefactos Forenses e Estrutura de Dados",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Search"
-      ]
+      ],
+      "relevancia_por_uc": {
+        "ASSI": 5
+      }
     },
     {
       "id": "Home",

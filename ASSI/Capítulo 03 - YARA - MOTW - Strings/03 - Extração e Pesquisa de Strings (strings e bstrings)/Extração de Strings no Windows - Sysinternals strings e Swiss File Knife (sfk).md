@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 3
 bloco: 3
+relevancia_exame: 3
 fonte_aula: '"strings" utilities (Prof. Patrício Domingues)'
 tags:
   - assi

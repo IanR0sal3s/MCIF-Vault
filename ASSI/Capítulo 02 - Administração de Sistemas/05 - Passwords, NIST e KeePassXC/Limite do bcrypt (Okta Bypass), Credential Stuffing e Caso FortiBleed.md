@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 2
 bloco: 5
+relevancia_exame: 2
 fonte_aula: System Administration - Access Control.pdf
 fontes:
   - "https://x.com/bcrypt/status/1852575080989257893"

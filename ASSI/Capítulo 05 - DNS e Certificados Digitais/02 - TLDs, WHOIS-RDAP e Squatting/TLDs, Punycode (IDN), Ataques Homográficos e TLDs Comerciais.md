@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 5
 bloco: 2
+relevancia_exame: 2
 fonte_aula: 01_MCIF_ASSI_1S2026-27_cap05_DNS_v2.pdf; Ficha 21
 tags:
   - assi

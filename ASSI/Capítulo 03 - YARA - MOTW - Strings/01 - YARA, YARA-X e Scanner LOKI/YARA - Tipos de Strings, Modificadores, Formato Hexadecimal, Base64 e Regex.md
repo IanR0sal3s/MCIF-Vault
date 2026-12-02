@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 3
 bloco: 1
+relevancia_exame: 5
 fonte_aula: YARA & LOKI (Prof. Patrício Domingues)
 tags:
   - assi

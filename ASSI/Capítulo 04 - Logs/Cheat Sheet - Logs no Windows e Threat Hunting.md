@@ -27,6 +27,10 @@ atualizado: 2026-11-21
 
 Guia de consulta rápida do [[Capítulo 4 - Logs]] · Simulador interativo: [assi_logs_forense.html](../../_assets/assi_logs_forense.html).
 
+> [!IMPORTANT] Foco Prioritário para Exame (Provas 2023–24 e 2024–25)
+> * **Incidência Crítica (Nível 5)**: **Windows Event Log / EVTX** e **Event Viewer** (4 provas); **CLI nativa e Sysinternals** (`wevtutil` e `psloglist -i <ID> <log>` — 5 perguntas em 4 provas); **Regras SIGMA** (e `Timeline Explorer` — 4 provas); **Windows Error Reporting (WER)** (saiu em **2 Grupos II** consecutivos: utilidade de diagnóstico e razão pela qual malware tenta evitar crashes/WER).
+> * **Incidência Alta (Nível 4)**: **Sysmon** (registos detalhados em EVTX para deteção de comportamento malicioso) e **Task Scheduler** (`schtasks`).
+
 ---
 
 ## 1. Prazos de Retenção Legal / Normativa

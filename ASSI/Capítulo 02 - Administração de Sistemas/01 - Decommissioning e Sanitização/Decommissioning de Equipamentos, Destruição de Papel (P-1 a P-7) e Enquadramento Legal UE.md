@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 2
 bloco: 1
+relevancia_exame: 4
 fonte_aula: System Administration - System and Data Management.pdf
 tags:
   - assi

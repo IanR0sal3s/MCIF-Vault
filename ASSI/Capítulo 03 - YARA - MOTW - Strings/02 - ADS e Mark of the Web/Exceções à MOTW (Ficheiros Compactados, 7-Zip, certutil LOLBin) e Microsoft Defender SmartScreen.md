@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 3
 bloco: 2
+relevancia_exame: 5
 fonte_aula: Microsoft's Mark Of The Web (MOTW) (Prof. Patrício Domingues)
 tags:
   - assi

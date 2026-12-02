@@ -27,6 +27,9 @@ atualizado: 2026-11-30
 
 Guia de consulta rápida do [[Capítulo 5 - DNS e Certificados Digitais]] (188 slides + Fichas 20–22).
 
+> [!IMPORTANT] Foco Prioritário para Exame (Época Normal — Provas 2023–24)
+> * **Incidência Crítica (Nível 5)**: **Arquitetura DNS** (servidor principal vs. secundário vs. cache, 13 *root servers* `a..m.root-servers.net`, registos `NS`, `MX`, `CAA` — já saiu em Grupo II); **Clientes CLI** (`nslookup -type=...`, `dig +short`); **DoH e DoT** (segurança, MITM, sobrecarga face a UDP); **Abuso de DNS** (serviço não bloqueável e **exfiltração de dados via DNS** — já saiu em Grupo II).
+
 ---
 
 ## 1. Limites, Portos e Protocolos

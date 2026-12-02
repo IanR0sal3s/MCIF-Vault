@@ -1,6 +1,7 @@
 ---
 title: Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)
 tipo: conceito
+relevancia_exame_assi: 3
 mestrado: Cibersegurança e Informática Forense
 uc: Transversal (ASSI e COD1)
 sigla_uc: COMUM

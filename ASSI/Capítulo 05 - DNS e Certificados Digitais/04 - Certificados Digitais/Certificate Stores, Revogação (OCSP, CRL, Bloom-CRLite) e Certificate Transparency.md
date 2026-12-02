@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 5
 bloco: 4
+relevancia_exame: 3
 fonte_aula: 02_MCIF_ASSI_1S2026-27_cap05_Certificados_digitais_v2.pdf; Ficha 22
 tags:
   - assi

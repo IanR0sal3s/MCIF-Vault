@@ -33,6 +33,10 @@ Guia de consulta rápida do Capítulo 2 de ASSI, condensando matrizes de sanitiz
 > [!TIP] Finalidade desta Folha de Consulta Rápida
 > Este documento sintetiza os 181 diapositivos do Capítulo 2 (`62` de *System and Data Management* + `119` de *Access Control*), as **Fichas Laboratoriais 11, 12 e 13** e todas as notas atómicas dos Blocos `01` a `06`. Serve de guia de bolso para revisão rápida, preparação de exame e resposta a incidentes.
 
+> [!IMPORTANT] Foco Prioritário para Exame (Provas 2023–24 e 2024–25)
+> * **Incidência Crítica (Nível 5)**: **TOTP** (segredo partilhado, sincronização temporal, códigos de recuperação), **Passkeys / CTAP2** (chaves criptográficas), **Armazenamento de Passwords** (hashing computacionalmente ineficiente + *salt*, **Argon2**, **PBKDF2**) e **Entropia** (`ent` — interpretação de valores próximos de `8` vs. `4–5` bits/byte e fórmula $E = L \cdot \log_2(R)$).
+> * **Incidência Alta (Nível 4)**: **Decommissioning** (proteção de dados sensíveis, destruição de papel/shredders, **SSD Secure Erase**), **Smishing** / **Quishing**, **Gestores de Passwords** e **SIM-Jacking**.
+
 ---
 
 ## 1. Matriz de Sanitização e Destruição

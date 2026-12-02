@@ -6,6 +6,7 @@ uc: Administração Segura de Sistemas Informáticos
 sigla_uc: ASSI
 capitulo: 2
 bloco: 5
+relevancia_exame: 2
 fonte_aula: System Administration - Access Control.pdf
 fontes:
   - "https://github.com/Xyl2k/TSA-Travel-Sentry-master-keys"
