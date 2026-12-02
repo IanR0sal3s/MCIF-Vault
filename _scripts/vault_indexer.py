@@ -232,6 +232,34 @@ def scan_vault(vault_root: Path) -> dict[str, Any]:
             bloco = yaml_data.get("bloco")
             title = str(yaml_data.get("title", note_id))
 
+            # Relevância opcional para exame (1..5), global na UC ou por UC em notas de Comum/
+            relevancia_exame: int | None = None
+            relevancia_por_uc: dict[str, int] = {}
+            if "relevancia_exame" in yaml_data:
+                raw_rel = yaml_data["relevancia_exame"]
+                if isinstance(raw_rel, int) and 1 <= raw_rel <= 5:
+                    relevancia_exame = raw_rel
+                else:
+                    yaml_warnings.append(
+                        {
+                            "path": rel_path,
+                            "issue": f"relevancia_exame inválida ({raw_rel!r}); esperado inteiro de 1 a 5",
+                        }
+                    )
+            for k, raw_val in yaml_data.items():
+                m_rel_uc = re.match(r"^relevancia_exame_([a-z0-9]+)$", k, re.IGNORECASE)
+                if m_rel_uc:
+                    uc_key = m_rel_uc.group(1).upper()
+                    if isinstance(raw_val, int) and 1 <= raw_val <= 5:
+                        relevancia_por_uc[uc_key] = raw_val
+                    else:
+                        yaml_warnings.append(
+                            {
+                                "path": rel_path,
+                                "issue": f"{k} inválida ({raw_val!r}); esperado inteiro de 1 a 5",
+                            }
+                        )
+
             # Validação de YAML Frontmatter
             if not yaml_data:
                 yaml_warnings.append({"path": rel_path, "issue": "Sem cabeçalho YAML frontmatter"})
@@ -250,7 +278,7 @@ def scan_vault(vault_root: Path) -> dict[str, Any]:
             summary = extract_first_paragraph(content)
             raw_links = extract_wikilinks(content)
 
-            notes[note_id] = {
+            note_entry: dict[str, Any] = {
                 "id": note_id,
                 "title": title,
                 "path": rel_path,
@@ -267,6 +295,11 @@ def scan_vault(vault_root: Path) -> dict[str, Any]:
                 "cross_uc_links": [],
                 "_searchable_text": strip_for_text_search(content),
             }
+            if relevancia_exame is not None:
+                note_entry["relevancia_exame"] = relevancia_exame
+            if relevancia_por_uc:
+                note_entry["relevancia_por_uc"] = relevancia_por_uc
+            notes[note_id] = note_entry
 
             alias_to_id[note_id.lower()] = note_id
             alias_to_id[title.lower()] = note_id
@@ -533,10 +566,18 @@ def render_markdown_index(index_data: dict[str, Any]) -> str:
                 x["path"],
             ),
         )
+        uc_has_rel = any(
+            n.get("relevancia_exame") is not None or uc in n.get("relevancia_por_uc", {})
+            for n in uc_notes
+        )
         lines.append(f"### Unidade Curricular: `{uc}` ({len(uc_notes)} notas)")
         lines.append("")
-        lines.append("| Cap.Bloco | Nota (`ID` de Wikilink) | Tipo | Tags & Aliases | Resumo Central e Pontes Inter-UCs |")
-        lines.append("| :---: | :--- | :---: | :--- | :--- |")
+        if uc_has_rel:
+            lines.append("| Cap.Bloco | Nota (`ID` de Wikilink) | Tipo | Rel. | Tags & Aliases | Resumo Central e Pontes Inter-UCs |")
+            lines.append("| :---: | :--- | :---: | :---: | :--- | :--- |")
+        else:
+            lines.append("| Cap.Bloco | Nota (`ID` de Wikilink) | Tipo | Tags & Aliases | Resumo Central e Pontes Inter-UCs |")
+            lines.append("| :---: | :--- | :---: | :--- | :--- |")
         for n in uc_notes:
             cap_str = str(n["capitulo"]) if n["capitulo"] is not None else "-"
             bloco_str = f".{n['bloco']}" if n["bloco"] is not None else ""
@@ -551,9 +592,16 @@ def render_markdown_index(index_data: dict[str, Any]) -> str:
                     cross_list += f" (+{len(n['cross_uc_links']) - 5})"
                 cross_str = f"<br/>**Pontes Inter-UCs ({len(n['cross_uc_links'])})**: {cross_list}"
             summary_col = (n["summary"] or "—").replace("|", "\\|") + cross_str
-            lines.append(
-                f"| {loc} | **`{n['id']}`**<br/><small>`{n['path']}`</small> | `{n['tipo']}` | {meta_col} | {summary_col} |"
-            )
+            if uc_has_rel:
+                rel_val = n.get("relevancia_por_uc", {}).get(uc, n.get("relevancia_exame"))
+                rel_col = f"`★{rel_val}`" if rel_val is not None else "—"
+                lines.append(
+                    f"| {loc} | **`{n['id']}`**<br/><small>`{n['path']}`</small> | `{n['tipo']}` | {rel_col} | {meta_col} | {summary_col} |"
+                )
+            else:
+                lines.append(
+                    f"| {loc} | **`{n['id']}`**<br/><small>`{n['path']}`</small> | `{n['tipo']}` | {meta_col} | {summary_col} |"
+                )
         lines.append("")
 
     lines.extend(
@@ -747,8 +795,12 @@ def main() -> int:
                 "cross_uc_links": n["cross_uc_links"],
                 "path": n["path"],
             }
+            if "relevancia_exame" in n:
+                compact["relevancia_exame"] = n["relevancia_exame"]
+            if "relevancia_por_uc" in n:
+                compact["relevancia_por_uc"] = n["relevancia_por_uc"]
             n_places = placements.get(n["id"], [])
-            compact_notes.append({
+            js_entry: dict[str, Any] = {
                 "id": n["id"],
                 "title": n["title"],
                 "uc": n["uc"],
@@ -759,7 +811,12 @@ def main() -> int:
                 "order_map": order_map.get(n["id"], {}),
                 "placements": n_places,
                 "shared_ucs": sorted({p.split("/")[0] for p in n_places}),
-            })
+            }
+            if "relevancia_exame" in n:
+                js_entry["relevancia_exame"] = n["relevancia_exame"]
+            if "relevancia_por_uc" in n:
+                js_entry["relevancia_por_uc"] = n["relevancia_por_uc"]
+            compact_notes.append(js_entry)
             fp.write(json.dumps(compact, ensure_ascii=False) + "\n")
 
     js_path.write_text(

@@ -77,6 +77,21 @@
     .chk-btn { padding: 5px 12px; font-size: 12px; border-radius: 99px; background: var(--card); border: 1px solid var(--border); color: var(--text); }
     .chk-btn.done { background: #0284c7; color: #fff; border-color: #0284c7; }
     .support-summary { margin-top: 6px; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+    .rel-badge { display: inline-block; margin-left: 8px; padding: 1px 7px; font-size: 11px; font-weight: 700; border-radius: 99px; vertical-align: middle; border: 1px solid transparent; }
+    .rel-5 { background: rgba(239, 68, 68, 0.14); color: #b91c1c; border-color: rgba(239, 68, 68, 0.38); }
+    .rel-4 { background: rgba(245, 158, 11, 0.16); color: #b45309; border-color: rgba(245, 158, 11, 0.42); }
+    .rel-3 { background: rgba(59, 130, 246, 0.14); color: #1d4ed8; border-color: rgba(59, 130, 246, 0.36); }
+    .rel-2 { background: rgba(100, 116, 139, 0.14); color: #475569; border-color: rgba(100, 116, 139, 0.32); }
+    .rel-1 { background: rgba(148, 163, 184, 0.12); color: #64748b; border-color: rgba(148, 163, 184, 0.28); }
+    @media (prefers-color-scheme: dark) {
+      .rel-5 { color: #fca5a5; }
+      .rel-4 { color: #fcd34d; }
+      .rel-3 { color: #93c5fd; }
+      .rel-2 { color: #cbd5e1; }
+      .rel-1 { color: #94a3b8; }
+    }
+    .rel-meta { margin-top: 4px; color: #b45309; }
+    @media (prefers-color-scheme: dark) { .rel-meta { color: #fcd34d; } }
   </style>
 </head>
 <body>
@@ -97,6 +112,18 @@
             <option value="SUPPORT_ALL">Apoio / Questionários (todos)</option>
             <option value="SUPPORT_TODO">Apoio / Questionários (por fazer)</option>
             <option value="SUPPORT_DONE">Apoio / Questionários (vistos)</option>
+          </select>
+          <select id="relFilter" onchange="renderAll()" style="display:none" title="Filtrar por relevância para exame">
+            <option value="ALL">Todas as relevâncias</option>
+            <option value="ESSENTIAL">★ Essenciais (4–5)</option>
+            <option value="5">★ 5 · Crítica</option>
+            <option value="4">★ 4 · Alta</option>
+            <option value="3">★ 3 · Média</option>
+            <option value="12">★ 1–2 · Baixa / Residual</option>
+          </select>
+          <select id="sortOrder" onchange="renderAll()" style="display:none" title="Ordenação das notas">
+            <option value="MOC">Ordem do MOC</option>
+            <option value="REL">Relevância (5 → 1)</option>
           </select>
           <button onclick="exportProgress()">Exportar JSON</button>
           <button onclick="document.getElementById('impFile').click()">Importar JSON</button>
@@ -136,6 +163,13 @@
     const VISITED_KEY = 'mcif_study_visited_v1';
     const VAULT_NAME = 'MCIF-Vault';
     const SUPPORT_TYPES = new Set(['exercicio', 'cheatsheet']);
+    const REL_LABELS = {
+      5: '★ 5 · Crítica',
+      4: '★ 4 · Alta',
+      3: '★ 3 · Média',
+      2: '★ 2 · Baixa',
+      1: '★ 1 · Residual'
+    };
     const rawNotes = (window.MCIF_VAULT || []).filter(n => n.tipo !== 'indice' && n.uc !== 'GERAL');
     function isSupportMaterial(n) {
       return SUPPORT_TYPES.has((n.tipo || '').toLowerCase());
@@ -144,6 +178,34 @@
       const t = (n.tipo || '').toLowerCase();
       if (t === 'exercicio') return 'Questionário / Prática';
       return 'Cheat Sheet';
+    }
+    function getContextUc(pathArr) {
+      return (pathArr && pathArr.length > 0) ? pathArr[0].toUpperCase() : null;
+    }
+    function getNoteRelevance(n, contextUc) {
+      if (isSupportMaterial(n)) return null;
+      if (contextUc && n.relevancia_por_uc && n.relevancia_por_uc[contextUc] !== undefined) {
+        return n.relevancia_por_uc[contextUc];
+      }
+      if (n.relevancia_exame !== undefined && n.relevancia_exame !== null) {
+        if (!contextUc || contextUc === (n.uc || '').toUpperCase()) {
+          return n.relevancia_exame;
+        }
+      }
+      return null;
+    }
+    function calcEssentialStats(list, contextUc) {
+      let total = 0, done = 0, todo = 0;
+      for (const n of list) {
+        const rel = getNoteRelevance(n, contextUc);
+        if (rel !== null && rel >= 4) {
+          total++;
+          const s = getState(n.path);
+          if (s === 2) done++;
+          else if (s === 0) todo++;
+        }
+      }
+      return { total, done, todo };
     }
     const FOLDER_MIGRATIONS = [
       ['ASSI/Capítulo 02 - Administração de Sistemas/01 - Decommissioning, Sanitização e Destruição de Dados/', 'ASSI/Capítulo 02 - Administração de Sistemas/01 - Decommissioning e Sanitização/'],
@@ -360,7 +422,7 @@
         </div>` + renderTreeNode(vaultTree);
     }
 
-    function renderNoteRows(list) {
+    function renderNoteRows(list, contextUc = null) {
       return `<div class="note-list">` + list.map(n => {
         const obsUrl = `obsidian://open?vault=${encodeURIComponent(VAULT_NAME)}&file=${encodeURIComponent(n.path)}`;
         const sharedUcs = (n.shared_ucs && n.shared_ucs.length) ? n.shared_ucs.join(', ') : '';
@@ -382,10 +444,14 @@
           </div>`;
         }
         const s = getState(n.path);
+        const rel = getNoteRelevance(n, contextUc);
+        const relBadge = rel !== null
+          ? `<span class="rel-badge rel-${rel}" title="Relevância para exame baseada nas provas anteriores">${REL_LABELS[rel] || ('★ ' + rel)}</span>`
+          : '';
         return `<div class="note-row">
           <div style="flex:1;min-width:240px">
-            <div style="font-weight:600">${n.title}${sharedBadge}</div>
-            <div class="meta">${n.uc}${n.cap ? ' · Cap. ' + n.cap : ''} · ${n.tipo || 'nota'} · <a class="obs-link" href="${obsUrl}">Abrir no Obsidian</a></div>
+            <div style="font-weight:600">${n.title}${relBadge}${sharedBadge}</div>
+            <div class="meta">${n.uc}${n.cap ? ' · Cap. ' + n.cap : ''}${n.bloco ? '.B' + String(n.bloco).padStart(2, '0') : ''} · ${n.tipo || 'nota'} · <a class="obs-link" href="${obsUrl}">Abrir no Obsidian</a></div>
           </div>
           <div class="pill-group">
             <button class="st-btn ${s===0?'s0':''}" onclick="setState('${n.path.replace(/'/g,"\\'")}', 0)">Por estudar</button>
@@ -399,6 +465,8 @@
     function renderMain() {
       const q = document.getElementById('searchBox').value.trim().toLowerCase();
       const stF = document.getElementById('statusFilter').value;
+      const relSelect = document.getElementById('relFilter');
+      const sortSelect = document.getElementById('sortOrder');
 
       // Breadcrumb
       let crumbHtml = `<span class="link" onclick="navigateTo([])">Início (UCs)</span>`;
@@ -412,21 +480,52 @@
 
       const main = document.getElementById('mainContent');
 
-      // Se houver pesquisa ou filtro de estado ativo, mostrar resultados dentro do nó atual
       const curNode = getNodeAt(currentPath);
-      if (q || stF !== 'ALL') {
-        const scope = collectNotes(curNode);
-        const found = scope.filter(n => {
+      const contextUc = getContextUc(currentPath);
+      const scope = collectNotes(curNode);
+      const hasRel = scope.some(n => getNoteRelevance(n, contextUc) !== null);
+
+      relSelect.style.display = hasRel ? '' : 'none';
+      sortSelect.style.display = hasRel ? '' : 'none';
+      if (!hasRel) {
+        relSelect.value = 'ALL';
+        sortSelect.value = 'MOC';
+      }
+      const relF = relSelect.value;
+      const sortO = sortSelect.value;
+
+      // Se houver pesquisa, filtro de estado/relevância ou ordenação por relevância ativa
+      if (q || stF !== 'ALL' || relF !== 'ALL' || sortO === 'REL') {
+        let found = scope.filter(n => {
           const sup = isSupportMaterial(n);
           if (stF === 'SUPPORT_ALL' && !sup) return false;
           if (stF === 'SUPPORT_TODO' && (!sup || isVisited(n.path))) return false;
           if (stF === 'SUPPORT_DONE' && (!sup || !isVisited(n.path))) return false;
           if (['0', '1', '2'].includes(stF) && (sup || String(getState(n.path)) !== stF)) return false;
+          if (relF !== 'ALL') {
+            const rel = getNoteRelevance(n, contextUc);
+            if (rel === null) return false;
+            if (relF === 'ESSENTIAL' && rel < 4) return false;
+            if (relF === '12' && rel > 2) return false;
+            if (['5', '4', '3'].includes(relF) && String(rel) !== relF) return false;
+          }
           if (q && !n.title.toLowerCase().includes(q) && !n.path.toLowerCase().includes(q)) return false;
           return true;
         });
+        if (sortO === 'REL') {
+          found = [...found].sort((a, b) => {
+            const ra = getNoteRelevance(a, contextUc) ?? -1;
+            const rb = getNoteRelevance(b, contextUc) ?? -1;
+            if (rb !== ra) return rb - ra;
+            const ca = a.cap ?? 999, cb = b.cap ?? 999;
+            if (ca !== cb) return ca - cb;
+            const ba = a.bloco ?? 999, bb = b.bloco ?? 999;
+            if (ba !== bb) return ba - bb;
+            return a.title.localeCompare(b.title);
+          });
+        }
         main.innerHTML = found.length
-          ? `<div class="meta">${found.length} item(ns) encontrado(s) neste âmbito</div>` + renderNoteRows(found)
+          ? `<div class="meta">${found.length} item(ns) encontrado(s) neste âmbito${sortO === 'REL' ? ' · ordenado por relevância (5 → 1)' : ''}</div>` + renderNoteRows(found, contextUc)
           : `<div class="meta" style="padding:20px;text-align:center">Nenhum item corresponde ao filtro atual.</div>`;
         return;
       }
@@ -438,8 +537,13 @@
         const label = currentPath.length === 0 ? 'Unidades Curriculares' : currentPath.length === 1 ? 'Capítulos' : 'Módulos / Subpastas';
         html += `<div class="sec-label">${label}</div><div class="folder-grid">`;
         for (const ch of children) {
-          const st = calcStats(collectNotes(ch));
+          const chNotes = collectNotes(ch);
+          const st = calcStats(chNotes);
+          const ess = calcEssentialStats(chNotes, getContextUc(ch.pathArr));
           const pj = JSON.stringify(ch.pathArr).replace(/"/g, '&quot;');
+          const essLine = ess.total > 0
+            ? `<div class="meta rel-meta">★ Essenciais (4–5): <strong>${ess.done}/${ess.total}</strong> dominadas${ess.todo ? ` · ${ess.todo} por estudar` : ''}</div>`
+            : '';
           const supLine = st.supportTotal > 0 ? `<div class="meta" style="margin-top:3px">Apoio / prática: ${st.supportDone}/${st.supportTotal} vistos</div>` : '';
           if (st.pct === null) {
             html += `<div class="folder-card" onclick="navigateTo(${pj})">
@@ -452,6 +556,7 @@
               <div class="folder-name">📁 ${ch.name}</div>
               <div class="bar"><div style="width:${st.pct}%"></div></div>
               <div class="meta"><strong>${st.pct}%</strong> · ${st.done}/${st.total} dominadas · ${st.mid} médias</div>
+              ${essLine}
               ${supLine}
             </div>`;
           }
@@ -463,10 +568,10 @@
       const directStudy = curNode.notes.filter(n => !isSupportMaterial(n));
       const directSupport = curNode.notes.filter(isSupportMaterial);
       if (directStudy.length > 0) {
-        html += `<div class="sec-label">Notas de Estudo (${directStudy.length})</div>` + renderNoteRows(directStudy);
+        html += `<div class="sec-label">Notas de Estudo (${directStudy.length})</div>` + renderNoteRows(directStudy, contextUc);
       }
       if (directSupport.length > 0) {
-        html += `<div class="sec-label">Questionários, Fichas e Cheat Sheets (${directSupport.length}) <span class="sec-hint">— registo de passagem, não conta para o %</span></div>` + renderNoteRows(directSupport);
+        html += `<div class="sec-label">Questionários, Fichas e Cheat Sheets (${directSupport.length}) <span class="sec-hint">— registo de passagem, não conta para o %</span></div>` + renderNoteRows(directSupport, contextUc);
       }
 
       main.innerHTML = html || '<div class="meta">Pasta vazia.</div>';
