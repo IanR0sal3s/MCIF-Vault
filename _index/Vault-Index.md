@@ -3,7 +3,7 @@ title: Índice Semântico e Mapa de Contexto do Vault
 tipo: indice
 tags:
   - indice-sistema
-atualizado: 2026-12-02
+atualizado: 2026-12-05
 ---
 
 # Índice Semântico e Mapa de Contexto do Vault (MCIF)
@@ -18,15 +18,15 @@ atualizado: 2026-12-02
 
 | Métrica | Valor |
 | :--- | :---: |
-| **Total de Notas Mapeadas** | `225` |
+| **Total de Notas Mapeadas** | `230` |
 | Notas em **AFD1** | `42` |
-| Notas em **ASSI** | `116` |
+| Notas em **ASSI** | `121` |
 | Notas em **COD1** | `29` |
 | Notas em **COMUM** | `7` |
 | Notas em **GERAL** | `1` |
 | Notas em **SRC** | `30` |
-| **Total de Ligações Internas (Wikilinks Únicos)** | `2146` |
-| **Ligações Cruzadas entre UCs Diferentes** | `539` |
+| **Total de Ligações Internas (Wikilinks Únicos)** | `2256` |
+| **Ligações Cruzadas entre UCs Diferentes** | `543` |
 | **Links Quebrados (*Broken Links*)** | `0` |
 | **Notas Órfãs (Sem Ligações de Entrada)** | `0` |
 | **Avisos de YAML Frontmatter** | `0` |
@@ -83,11 +83,16 @@ atualizado: 2026-12-02
 | `4.1` | **`Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)`**<br/><small>`AFD1/Capítulo 04 - Dispositivos de Armazenamento/01 - Tecnologia HDD e Geometria/Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO).md`</small> | `nota` | `#afd1`, `#forense`, `#ata`, `#sata`, `#hpa`, `#dco` | Capítulo: Capítulo 4 - Dispositivos de Armazenamento |
 | `4.2` | **`Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD`**<br/><small>`AFD1/Capítulo 04 - Dispositivos de Armazenamento/02 - Tecnologia SSD e Memória NAND/Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD.md`</small> | `nota` | `#afd1`, `#forense`, `#ssd`, `#usb`, `#m2`, `#nvme` | Capítulo: Capítulo 4 - Dispositivos de Armazenamento<br/>**Pontes Inter-UCs (1)**: `Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)` |
 
-### Unidade Curricular: `ASSI` (116 notas)
+### Unidade Curricular: `ASSI` (121 notas)
 
 | Cap.Bloco | Nota (`ID` de Wikilink) | Tipo | Rel. | Tags & Aliases | Resumo Central e Pontes Inter-UCs |
 | :---: | :--- | :---: | :---: | :--- | :--- |
 | `-` | **`00 ASSI`**<br/><small>`ASSI/00 ASSI.md`</small> | `indice` | — | `#moc`, `#assi`<br/>Aliases: *ASSI*, *00 ASSI*, *Administração Segura de Sistemas Informáticos* | Unidade curricular do Mestrado em Cibersegurança e Informática Forense (MCIF) da Escola Superior de Tecnologia e Gestão (ESTG) do Politécnico de Leiria.<br/>**Pontes Inter-UCs (1)**: `Assinaturas Digitais, PKI e GnuPG` |
+| `-` | **`Correção - Exame Normal 2024.01.12 (D+PL)`**<br/><small>`ASSI/Exames Anteriores/Correção - Exame Normal 2024.01.12 (D+PL).md`</small> | `exercicio` | — | `#assi`, `#exame`, `#correcao`, `#revisao`<br/>Aliases: *Exame Normal ASSI 2024.01.12*, *Exame ASSI 2023-24 Época Normal* | Resolução comentada do Exame Normal (Enunciado C, 2023/24 — D+PL) com ligações diretas às notas do vault onde cada resposta é fundamentada.<br/>**Pontes Inter-UCs (1)**: `Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)` |
+| `-` | **`Correção - Prova Teórica 2023.11.22 (Diurno)`**<br/><small>`ASSI/Exames Anteriores/Correção - Prova Teórica 2023.11.22 (Diurno).md`</small> | `exercicio` | — | `#assi`, `#exame`, `#correcao`, `#revisao`<br/>Aliases: *Prova Teórica ASSI 2023.11.22*, *Exame ASSI 2023-24 Diurno* | Resolução comentada da 1.ª Prova Escrita (Enunciado A, 2023/24 — Regime Diurno) com ligações diretas às notas do vault onde cada resposta é fundamentada.<br/>**Pontes Inter-UCs (1)**: `Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)` |
+| `-` | **`Correção - Prova Teórica 2023.12.15 (Pós-Laboral)`**<br/><small>`ASSI/Exames Anteriores/Correção - Prova Teórica 2023.12.15 (Pós-Laboral).md`</small> | `exercicio` | — | `#assi`, `#exame`, `#correcao`, `#revisao`<br/>Aliases: *Prova Teórica ASSI 2023.12.15*, *Exame ASSI 2023-24 Pós-Laboral* | Resolução comentada da 1.ª Prova Escrita (Enunciado B, 2023/24 — Regime Pós-Laboral) com ligações diretas às notas do vault onde cada resposta é fundamentada. |
+| `-` | **`Correção - Prova Teórica 2024.11.25 (Diurno)`**<br/><small>`ASSI/Exames Anteriores/Correção - Prova Teórica 2024.11.25 (Diurno).md`</small> | `exercicio` | — | `#assi`, `#exame`, `#correcao`, `#revisao`<br/>Aliases: *Prova Teórica ASSI 2024.11.25*, *Exame ASSI 2024-25 Diurno* | Resolução comentada da 1.ª Prova Escrita (Enunciado A, 2024/25 — Regime Diurno) com ligações diretas às notas do vault onde cada resposta é fundamentada. 100% da prova cobre os Capítulos 1 a 4 (âmbito exato da 1.ª...<br/>**Pontes Inter-UCs (1)**: `Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)` |
+| `-` | **`Correção - Prova Teórica 2024.12.14 (Pós-Laboral)`**<br/><small>`ASSI/Exames Anteriores/Correção - Prova Teórica 2024.12.14 (Pós-Laboral).md`</small> | `exercicio` | — | `#assi`, `#exame`, `#correcao`, `#revisao`<br/>Aliases: *Prova Teórica ASSI 2024.12.14*, *Exame ASSI 2024-25 Pós-Laboral* | Resolução comentada da 1.ª Prova Escrita (Enunciado B, 2024/25 — Regime Pós-Laboral) com ligações diretas às notas do vault onde cada resposta é fundamentada. 100% da prova cobre os Capítulos 1 a 4 (âmbito exato da...<br/>**Pontes Inter-UCs (1)**: `Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)` |
 | `1` | **`Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses`**<br/><small>`ASSI/Capítulo 01 - Sistemas Operativos, Serviços e Artefactos/Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses.md`</small> | `indice` | — | `#moc`, `#assi`, `#windows`, `#forense`<br/>Aliases: *Capítulo 1 ASSI*, *MOC Capítulo 1* | Índice temático e encadeamento pedagógico do programa completo do Capítulo 1 (Sistemas Operativos, Serviços e Artefactos Forenses no Windows, lecionado pelo Prof. Patrício Domingues).<br/>**Pontes Inter-UCs (4)**: `Capítulo 1 - Método de Investigação`, `Capítulo 2 - Arranque e Aquisição Forense`, `Capítulo 3 - Organização de Dados`, `Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)` |
 | `1.1` | **`PKfail - Vulnerabilidade do UEFI Secure Boot`**<br/><small>`ASSI/Capítulo 01 - Sistemas Operativos, Serviços e Artefactos/01 - Arranque e UEFI/PKfail - Vulnerabilidade do UEFI Secure Boot.md`</small> | `conceito` | `★1` | `#assi`, `#cve/cve-2016-5247`, `#uefi`, `#secure-boot`, `#bootkit`, `#sigcheck`<br/>Aliases: *PKfail*, *CVE-2016-5247*, *PKfail - Cadeia de Ataque e Deteção Forense* | A vulnerabilidade PKfail (`CVE-2016-5247`) resulta de vários fabricantes terem utilizado em produção, como Platform Key (PK), uma chave privada de teste incluída no código exemplo da American Megatrends (AMI) —...<br/>**Pontes Inter-UCs (2)**: `Exercícios Práticos - Integridade de Dados e Hashes`, `Preservação do Sistema e Integridade de Dados` |
 | `1.1` | **`UEFI Secure Boot`**<br/><small>`ASSI/Capítulo 01 - Sistemas Operativos, Serviços e Artefactos/01 - Arranque e UEFI/UEFI Secure Boot.md`</small> | `conceito` | `★3` | `#assi`, `#uefi`, `#secure-boot`, `#cryptography`, `#firmware`<br/>Aliases: *Secure Boot*, *Arranque do Windows*, *UEFI Key Hierarchy*, *UEFI Secure Boot - Chaves e Hierarquia* | No arranque do Windows com UEFI Secure Boot, os vários módulos de arranque são validados criptograficamente por assinatura digital antes da execução, impedindo o carregamento de código ou bootloaders não autorizados.<br/>**Pontes Inter-UCs (3)**: `Arranque Forense e Processo de Boot (BIOS e Código Máquina)`, `Preservação do Sistema e Integridade de Dados`, `Processo de Arranque UEFI, Secure Boot e Fluxo do Windows` |
@@ -299,7 +304,7 @@ atualizado: 2026-12-02
 
 | Nota de Origem | UC | Conceito / Alias Detetado no Texto | Nota de Destino Sugerida | UC |
 | :--- | :---: | :---: | :--- | :---: |
-| `Investigação Forense Digital - Análise Live vs Post-Mortem` | `AFD1` | `AmCache` | `AmCache - Arquitetura, Hives e Evolução para SQLite` | `ASSI` |
+| `Investigação Forense Digital - Análise Live vs Post-Mortem` | `AFD1` | `Amcache.hve` | `AmCache - Arquitetura, Hives e Evolução para SQLite` | `ASSI` |
 | `Pesquisa de Evidências e Reconstrução de Eventos` | `AFD1` | `SHA-1` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` |
 | `Preservação do Sistema e Integridade de Dados` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |
 | `Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |
@@ -307,14 +312,14 @@ atualizado: 2026-12-02
 | `Princípios e Rota do Manuseamento de Evidência Digital` | `AFD1` | `AmcacheParser` | `Extração da AmCache e Comparação Forense com a ShimCache` | `ASSI` |
 | `Princípios e Rota do Manuseamento de Evidência Digital` | `AFD1` | `LECmd` | `Ficheiros LNK (Shell Links) - Metadados e Formato Binário` | `ASSI` |
 | `Princípios e Rota do Manuseamento de Evidência Digital` | `AFD1` | `JLECmd` | `Jump Lists - Arquitetura, AppIDs e Carving` | `ASSI` |
-| `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `Secure Boot` | `UEFI Secure Boot` | `ASSI` |
+| `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `Arranque do Windows` | `UEFI Secure Boot` | `ASSI` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `RegRipper` | `Ferramentas de Análise e Extração do Registry` | `ASSI` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `Prefetch` | `Serviço Prefetch e SysMain - Arquitetura e Funcionamento` | `ASSI` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `GnuPG` | `Assinaturas Digitais, PKI e GnuPG` | `COMUM` |
-| `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `SHA-3` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` |
+| `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `SHA-1` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |
 | `Processo de Arranque UEFI, Secure Boot e Fluxo do Windows` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |
-| `Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB` | `AFD1` | `Secure Boot` | `UEFI Secure Boot` | `ASSI` |
+| `Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB` | `AFD1` | `Arranque do Windows` | `UEFI Secure Boot` | `ASSI` |
 | `Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite` | `AFD1` | `Windows Registry` | `Estrutura e Hives do Windows Registry` | `ASSI` |
 | `Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite` | `AFD1` | `Prefetch` | `Serviço Prefetch e SysMain - Arquitetura e Funcionamento` | `ASSI` |
 | `Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |

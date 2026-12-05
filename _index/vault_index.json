@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-05",
   "stats": {
-    "total_notes": 225,
+    "total_notes": 230,
     "notes_by_uc": {
       "AFD1": 42,
-      "ASSI": 116,
+      "ASSI": 121,
       "COD1": 29,
       "COMUM": 7,
       "GERAL": 1,
       "SRC": 30
     },
-    "total_internal_links": 2146,
-    "total_cross_uc_links": 539,
+    "total_internal_links": 2256,
+    "total_cross_uc_links": 543,
     "broken_links_count": 0,
     "orphan_notes_count": 0,
     "yaml_warnings_count": 0,
@@ -30,7 +30,7 @@
         "source_uc": "AFD1",
         "target_id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
         "target_uc": "ASSI",
-        "matched_term": "AmCache"
+        "matched_term": "Amcache.hve"
       },
       {
         "source_id": "Pesquisa de Evidências e Reconstrução de Eventos",
@@ -86,7 +86,7 @@
         "source_uc": "AFD1",
         "target_id": "UEFI Secure Boot",
         "target_uc": "ASSI",
-        "matched_term": "Secure Boot"
+        "matched_term": "Arranque do Windows"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -114,7 +114,7 @@
         "source_uc": "AFD1",
         "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "target_uc": "COMUM",
-        "matched_term": "SHA-3"
+        "matched_term": "SHA-1"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -135,7 +135,7 @@
         "source_uc": "AFD1",
         "target_id": "UEFI Secure Boot",
         "target_uc": "ASSI",
-        "matched_term": "Secure Boot"
+        "matched_term": "Arranque do Windows"
       },
       {
         "source_id": "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
@@ -3586,6 +3586,11 @@
         "Cheat Sheet - Logs no Windows e Threat Hunting",
         "Cheat Sheet - Registry e Forense",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
         "Ficha Prática e Questionário - Serviços e Windows Search",
         "Ficha Prática e Questionário - Shell, Atividade e Matriz Forense",
@@ -3639,6 +3644,11 @@
         "Comando forfiles",
         "Conceito de Strings e Comando strings em Unix-Linux",
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
         "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
@@ -3905,6 +3915,7 @@
         "Aplicações UWP (Universal Windows Platform) - Visão Geral",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Comando forfiles",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Extração de Strings no Windows - Sysinternals strings e Swiss File Knife (sfk)",
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
@@ -4133,6 +4144,11 @@
         "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ficha Prática e Questionário - Serviços e Windows Search",
@@ -4184,6 +4200,7 @@
       ],
       "in_links": [
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
         "Processos e linha de comandos no Windows",
@@ -4224,6 +4241,7 @@
       ],
       "in_links": [
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Ficha Prática e Questionário - Serviços e Windows Search",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Processos e linha de comandos no Windows",
@@ -4320,6 +4338,8 @@
       "in_links": [
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Endianness e Ordem de Armazenamento",
         "Estrutura e Hives do Windows Registry",
         "Ferramentas de Análise e Extração do Registry",
@@ -4441,6 +4461,7 @@
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Cheat Sheet - Registry e Forense",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
@@ -4509,6 +4530,9 @@
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Estrutura e Hives do Windows Registry",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
@@ -4596,6 +4620,7 @@
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Endianness e Ordem de Armazenamento",
         "Estrutura e Hives do Windows Registry",
         "Ferramentas de Análise e Extração do Registry",
@@ -4697,6 +4722,7 @@
         "Artefactos Forenses de Execução e Persistência no Registry",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Monitorização Avançada com Sysmon (Sysinternals)"
       ],
@@ -4748,6 +4774,7 @@
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Estrutura e Hives do Windows Registry",
         "Investigação Digital e Evidência Digital",
         "Pesquisa de Evidências e Reconstrução de Eventos"
@@ -4804,6 +4831,7 @@
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Endianness e Ordem de Armazenamento",
@@ -4871,6 +4899,7 @@
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Registry e Forense",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
         "Ferramentas de Análise e Extração do Registry",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
@@ -5098,6 +5127,7 @@
       "in_links": [
         "Acesso Forense e Montagem de Shadow Copies",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "LastActivityView e Reconstituição Temporal Live",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento"
@@ -5194,6 +5224,7 @@
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
@@ -5251,6 +5282,7 @@
       "in_links": [
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Estrutura Interna e Algoritmo de Hashing do Prefetch",
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
@@ -5358,6 +5390,8 @@
         "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Estrutura Interna e Algoritmo de Hashing do Prefetch",
         "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
@@ -5423,6 +5457,7 @@
         "Application Compatibility e ShimCache (AppCompatCache)",
         "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
         "Estrutura Interna e Algoritmo de Hashing do Prefetch",
         "Extração da AmCache e Comparação Forense com a ShimCache",
@@ -5484,6 +5519,7 @@
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
@@ -5548,6 +5584,7 @@
         "Análise Forense e Criação a Pedido do Prefetch",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Extração da AmCache e Comparação Forense com a ShimCache",
@@ -5734,6 +5771,7 @@
         "Análise Forense e Criação a Pedido do Prefetch",
         "Application Compatibility e ShimCache (AppCompatCache)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos"
@@ -5912,6 +5950,9 @@
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ficha Prática e Questionário - Execução e Compatibilidade (Prefetch, ShimCache e AmCache)",
@@ -6150,6 +6191,9 @@
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Ficha Prática e Questionário - Shell, Atividade e Matriz Forense",
@@ -6215,6 +6259,7 @@
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Ficha Prática e Questionário - Shell, Atividade e Matriz Forense",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
@@ -6822,6 +6867,8 @@
         "Capítulo 2 - Administração de Sistemas",
         "Certificação de Sanitização, Audit Trail e Guia NCSC para Dispositivos Usados",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
       ],
@@ -7296,6 +7343,8 @@
         "Business Email Compromise (BEC) e Fraudes Executivas com Deepfake de Áudio e Vídeo",
         "Capítulo 2 - Administração de Sistemas",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos"
@@ -7429,6 +7478,9 @@
         "Capítulo 2 - Administração de Sistemas",
         "Caso de Estudo Coldcard (1800 BTC) - Falha de Entropia e Reconstrução de Seeds",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
@@ -7480,6 +7532,7 @@
         "Caso de Estudo Coldcard (1800 BTC) - Falha de Entropia e Reconstrução de Seeds",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
       ],
@@ -7677,6 +7730,9 @@
         "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
         "Capítulo 2 - Administração de Sistemas",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
@@ -7736,6 +7792,9 @@
         "Business Email Compromise (BEC) e Fraudes Executivas com Deepfake de Áudio e Vídeo",
         "Capítulo 2 - Administração de Sistemas",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
@@ -7847,6 +7906,7 @@
         "Capítulo 2 - Administração de Sistemas",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
       "cross_uc_links": [],
@@ -8113,6 +8173,7 @@
       "in_links": [
         "Capítulo 3 - YARA - MOTW - Strings",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Endianness e Ordem de Armazenamento",
         "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
@@ -8220,6 +8281,8 @@
       "in_links": [
         "Capítulo 3 - YARA - MOTW - Strings",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
@@ -8277,6 +8340,8 @@
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Capítulo 3 - YARA - MOTW - Strings",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Endianness e Ordem de Armazenamento",
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
@@ -8340,6 +8405,8 @@
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "Questionário de Consolidação - YARA, MOTW e Strings",
@@ -8441,6 +8508,7 @@
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Capítulo 3 - YARA - MOTW - Strings",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
@@ -8500,6 +8568,7 @@
         "Capítulo 3 - YARA - MOTW - Strings",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
         "Conceito de Strings e Comando strings em Unix-Linux",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
@@ -8595,6 +8664,8 @@
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Capítulo 3 - YARA - MOTW - Strings",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
@@ -9030,6 +9101,10 @@
       ],
       "in_links": [
         "Capítulo 4 - Logs",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
@@ -9070,6 +9145,10 @@
       ],
       "in_links": [
         "Capítulo 4 - Logs",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)"
       ],
       "cross_uc_links": [],
@@ -9155,6 +9234,7 @@
         "Análise Forense de USB e Crashes nos Logs EVTX",
         "Ataques ao DNS e Abuso por Malware",
         "Capítulo 4 - Logs",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)"
       ],
       "cross_uc_links": [],
@@ -9194,6 +9274,7 @@
       ],
       "in_links": [
         "Capítulo 4 - Logs",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
         "Salvaguarda e Monitorização do Registry",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
@@ -9239,6 +9320,10 @@
       "in_links": [
         "Análise Forense de USB e Crashes nos Logs EVTX",
         "Capítulo 4 - Logs",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Monitorização Avançada com Sysmon (Sysinternals)"
       ],
@@ -9365,6 +9450,8 @@
       "in_links": [
         "Análise Forense de USB e Crashes nos Logs EVTX",
         "Capítulo 4 - Logs",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
         "Monitorização Avançada com Sysmon (Sysinternals)"
       ],
@@ -9505,6 +9592,9 @@
       ],
       "in_links": [
         "Capítulo 5 - DNS e Certificados Digitais",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS"
       ],
       "cross_uc_links": [
@@ -9550,6 +9640,8 @@
       "in_links": [
         "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
         "Capítulo 5 - DNS e Certificados Digitais",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais"
       ],
       "cross_uc_links": [
@@ -9685,6 +9777,8 @@
       ],
       "in_links": [
         "Capítulo 5 - DNS e Certificados Digitais",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
         "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)"
       ],
@@ -9727,7 +9821,9 @@
       "in_links": [
         "Ataques ao DNS e Abuso por Malware",
         "Capítulo 5 - DNS e Certificados Digitais",
-        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency"
+        "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)"
       ],
       "cross_uc_links": [
         "Assinaturas Digitais, PKI e GnuPG",
@@ -9880,6 +9976,259 @@
         "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency"
       ],
       "cross_uc_links": []
+    },
+    {
+      "id": "Correção - Exame Normal 2024.01.12 (D+PL)",
+      "title": "Correção - Exame Normal 2024.01.12 (D+PL)",
+      "path": "ASSI/Exames Anteriores/Correção - Exame Normal 2024.01.12 (D+PL).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "correcao",
+        "revisao"
+      ],
+      "aliases": [
+        "Exame Normal ASSI 2024.01.12",
+        "Exame ASSI 2023-24 Época Normal"
+      ],
+      "summary": "Resolução comentada do Exame Normal (Enunciado C, 2023/24 — D+PL) com ligações diretas às notas do vault onde cada resposta é fundamentada.",
+      "out_links": [
+        "00 ASSI",
+        "AmCache - Arquitetura, Hives e Evolução para SQLite",
+        "Application Compatibility e ShimCache (AppCompatCache)",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Ataques ao DNS e Abuso por Malware",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
+        "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "Ferramentas de Análise e Extração do Registry",
+        "Jump Lists - Arquitetura, AppIDs e Carving",
+        "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
+        "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
+        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "Tipos de Dados e Associação de Ficheiros no Registry",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Search"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)"
+      ],
+      "cross_uc_links": [
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ]
+    },
+    {
+      "id": "Correção - Prova Teórica 2023.11.22 (Diurno)",
+      "title": "Correção - Prova Teórica 2023.11.22 (Diurno)",
+      "path": "ASSI/Exames Anteriores/Correção - Prova Teórica 2023.11.22 (Diurno).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "correcao",
+        "revisao"
+      ],
+      "aliases": [
+        "Prova Teórica ASSI 2023.11.22",
+        "Exame ASSI 2023-24 Diurno"
+      ],
+      "summary": "Resolução comentada da 1.ª Prova Escrita (Enunciado A, 2023/24 — Regime Diurno) com ligações diretas às notas do vault onde cada resposta é fundamentada.",
+      "out_links": [
+        "00 ASSI",
+        "Aplicações UWP (Universal Windows Platform) - Visão Geral",
+        "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Artefacto Forense ShellBags",
+        "Artefactos Forenses de Execução e Persistência no Registry",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
+        "Estrutura e Hives do Windows Registry",
+        "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Ferramentas de Análise e Extração do Registry",
+        "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+        "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "Windows Activity Timeline - Arquitetura e Base SQLite",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Search"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)"
+      ],
+      "cross_uc_links": [
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ]
+    },
+    {
+      "id": "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+      "title": "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+      "path": "ASSI/Exames Anteriores/Correção - Prova Teórica 2023.12.15 (Pós-Laboral).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "correcao",
+        "revisao"
+      ],
+      "aliases": [
+        "Prova Teórica ASSI 2023.12.15",
+        "Exame ASSI 2023-24 Pós-Laboral"
+      ],
+      "summary": "Resolução comentada da 1.ª Prova Escrita (Enunciado B, 2023/24 — Regime Pós-Laboral) com ligações diretas às notas do vault onde cada resposta é fundamentada.",
+      "out_links": [
+        "00 ASSI",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
+        "Arquitetura DNS, Root Servers, Registos e Domínio Invertido",
+        "Ataques ao DNS e Abuso por Malware",
+        "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
+        "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
+        "Ferramentas Cliente DNS, Ficheiro hosts e Cache DNS",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Ferramentas de Análise e Extração do Registry",
+        "Gestão e Manipulação de VSS (CLI, PowerShell e Permissões)",
+        "Jump Lists - Arquitetura, AppIDs e Carving",
+        "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)",
+        "Taxonomia dos Artefactos de Execução no Windows",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
+        "Windows Search",
+        "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
+        "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Correção - Prova Teórica 2024.11.25 (Diurno)",
+      "title": "Correção - Prova Teórica 2024.11.25 (Diurno)",
+      "path": "ASSI/Exames Anteriores/Correção - Prova Teórica 2024.11.25 (Diurno).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "correcao",
+        "revisao"
+      ],
+      "aliases": [
+        "Prova Teórica ASSI 2024.11.25",
+        "Exame ASSI 2024-25 Diurno"
+      ],
+      "summary": "Resolução comentada da 1.ª Prova Escrita (Enunciado A, 2024/25 — Regime Diurno) com ligações diretas às notas do vault onde cada resposta é fundamentada. 100% da prova cobre os Capítulos 1 a 4 (âmbito exato da 1.ª...",
+      "out_links": [
+        "00 ASSI",
+        "Alternate Data Streams (ADS) no NTFS - Arquitetura, Manipulação em CMD e PowerShell",
+        "Análise Forense e Criação a Pedido do Prefetch",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Artefacto Forense UserAssist",
+        "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
+        "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
+        "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
+        "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
+        "Monitorização Avançada com Sysmon (Sysinternals)",
+        "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
+        "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Search",
+        "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)"
+      ],
+      "cross_uc_links": [
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ]
+    },
+    {
+      "id": "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
+      "title": "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
+      "path": "ASSI/Exames Anteriores/Correção - Prova Teórica 2024.12.14 (Pós-Laboral).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "correcao",
+        "revisao"
+      ],
+      "aliases": [
+        "Prova Teórica ASSI 2024.12.14",
+        "Exame ASSI 2024-25 Pós-Laboral"
+      ],
+      "summary": "Resolução comentada da 1.ª Prova Escrita (Enunciado B, 2024/25 — Regime Pós-Laboral) com ligações diretas às notas do vault onde cada resposta é fundamentada. 100% da prova cobre os Capítulos 1 a 4 (âmbito exato da...",
+      "out_links": [
+        "00 ASSI",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
+        "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Jump Lists - Arquitetura, AppIDs e Carving",
+        "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
+        "Processos e linha de comandos no Windows",
+        "Salvaguarda e Monitorização do Registry",
+        "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Search",
+        "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
+        "svchost.exe"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)"
+      ],
+      "cross_uc_links": [
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
+      ]
     },
     {
       "id": "00 COD1",
@@ -11158,6 +11507,7 @@
         "Capítulo 4 - Dispositivos de Armazenamento",
         "Certificação de Sanitização, Audit Trail e Guia NCSC para Dispositivos Usados",
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
         "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
@@ -11493,6 +11843,9 @@
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
         "Cheat Sheet - Registry e Forense",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
+        "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Endianness e Ordem de Armazenamento",
         "Estrutura Interna e Algoritmo de Hashing do Prefetch",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
