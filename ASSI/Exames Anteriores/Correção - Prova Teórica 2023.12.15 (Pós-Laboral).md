@@ -35,77 +35,92 @@ Resolução comentada da **1.ª Prova Escrita (Enunciado B, 2023/24 — Regime P
 ## Grupo I — Escolha Múltipla (15 valores)
 
 ### 1. Boas práticas de armazenamento de credenciais num serviço web
-> [!success]- Ver Resposta — **c)**
+> [!success]- Ver Resposta
+> **Opção correta**: **c)**
 > **Resposta**: Empregar uma função de *hashing* robusta e **computacionalmente ineficiente** (*key stretching*, ex.: Argon2, bcrypt, PBKDF2) acrescida de ***salt***, armazenando o resultado do *hash* (nunca cifragem reversível).
 > * **Nota de referência**: [[Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass]]
 
 ### 2. Ficheiros `Windows.edb`, `Windows.db`, `Windows-gather.db` e `Windows-usn.db`
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: Estão associados ao serviço de indexação de ficheiros **Windows Search (`WSearch`)**.
 > * **Nota de referência**: [[Windows Search]]
 
 ### 3. Utilitário `reg` no Windows
-> [!success]- Ver Resposta — **d) Todas as outras**
+> [!success]- Ver Resposta
+> **Opção correta**: **d) Todas as outras**
 > **Resposta**: Permite obter valores de chaves (`reg query`), é um utilitário CLI executado em consola (`cmd.exe`) e permite exportar chaves e valores em formato `.reg` (`reg export`).
 > * **Nota de referência**: [[Ferramentas de Análise e Extração do Registry]]
 
 ### 4. Termo `WOW6432NODE`
-> [!success]- Ver Resposta — **b)**
+> [!success]- Ver Resposta
+> **Opção correta**: **b)**
 > **Resposta**: Está associado ao **Windows Registry** (redirecionamento de aplicações 32 bits em sistemas 64 bits).
 > * **Nota de referência**: [[Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)]]
 
 ### 5. Windows Shadow Copy Service
-> [!success]- Ver Resposta — **d) Todas as outras**
+> [!success]- Ver Resposta
+> **Opção correta**: **d) Todas as outras**
 > **Resposta**: É também conhecido por **VSS** (a), pode ser gerido via **`vssadmin`** (b) e é usado para criar **pontos de restauro** / snapshots do sistema (c).
 > * **Notas de referência**: [[Volume Shadow Service (VSS) - Arquitetura e Funcionamento]] · [[Gestão e Manipulação de VSS (CLI, PowerShell e Permissões)]]
 
 ### 6. Protocolo TOTP (*Time-based One-Time Password*)
-> [!success]- Ver Resposta — **d) Todas as outras opções**
+> [!success]- Ver Resposta
+> **Opção correta**: **d) Todas as outras opções**
 > **Resposta**: Servidor e cliente partilham uma chave secreta (a), o relógio deve estar sincronizado (b) e recomenda-se guardar códigos de recuperação caso se perca o dispositivo (c).
 > * **Nota de referência**: [[Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)]]
 
 ### 7. Entropia calculada com `ent`: `4.546874 bits per byte`
-> [!success]- Ver Resposta — **d) Nenhuma das outras**
+> [!success]- Ver Resposta
+> **Opção correta**: **d) Nenhuma das outras**
 > **Resposta**: `4.55 bits/byte` é uma entropia **média/moderada** (típica de texto simples), **não** elevada (~`7.5–8.0`), pelo que não aponta para um ficheiro compactado nem cifrado.
 > * **Nota de referência**: [[Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)]]
 
 ### 8. Utilitário LOKI
-> [!success]- Ver Resposta — **c)**
+> [!success]- Ver Resposta
+> **Opção correta**: **c)**
 > **Resposta**: Executa um conjunto de regras YARA (entre outros indicadores de comprometimento) nas diretorias configuradas. Não serve para criar nem compilar regras YARA (isso é do `yarac`).
 > * **Nota de referência**: [[Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração]]
 
 ### 9. Leitura de regra YARA (`$magic_bytes = { 4D 5A }` e `$section_text`)
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: A condição `($magic_bytes at 0 and $section_text)` exige a sequência de **bytes** `4D 5A` (`MZ`) na posição `0` (início do ficheiro) **e** a string `"This program cannot be run in DOS mode."` em qualquer posição. (As opções b e c confundem bytes hexadecimais com a string literal `"4D5A"` e ignoram `at 0`.)
 > * **Notas de referência**: [[YARA - Introdução, Estrutura de Regras, Metadados e Condições]] · [[YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex]]
 
 ### 10. Principal função da ferramenta `wevtutil`
-> [!success]- Ver Resposta — **d)**
+> [!success]- Ver Resposta
+> **Opção correta**: **d)**
 > **Resposta**: Gerir configurações e exportar/importar/listar/limpar registos de eventos do Windows (*Windows Event Log*).
 > * **Nota de referência**: [[Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)]]
 
 ### 11. Linha de comando para listar eventos ID `1001` do log `application`
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: `psloglist -i 1001 application` (`-i` filtra por Event ID).
 > * **Nota de referência**: [[Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)]]
 
 ### 12. Utilitário *Timeline Explorer*
-> [!success]- Ver Resposta — **c)**
+> [!success]- Ver Resposta
+> **Opção correta**: **c)**
 > **Resposta**: Serve para carregar, filtrar e analisar ficheiros CSV do tipo *timeline* (com marcadores temporais na 1.ª coluna), muito usado com as ferramentas de Eric Zimmerman.
 > * **Nota de referência**: [[Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa]]
 
 ### 13. O que é *SIM hijacking*
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: Quando um atacante consegue redirecionar maliciosamente as comunicações (chamadas e SMS) de um número de telemóvel para um cartão SIM sob o seu controlo.
 > * **Nota de referência**: [[Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay]]
 
 ### 14. DNS Over TLS (DoT) *(Cap. 5)*
-> [!success]- Ver Resposta — **d) Nenhuma das anteriores**
+> [!success]- Ver Resposta
+> **Opção correta**: **d) Nenhuma das anteriores**
 > **Resposta**: Oferece segurança equivalente ao DoH (ambos usam TLS, a falsa), exige **mais** recursos que DNS sobre UDP (b falsa) e usa TCP+TLS pelo que **não** está sujeito a *IP Spoofing* como o UDP (c falsa).
 > * **Nota de referência**: [[Segurança e Privacidade no DNS (DNSSEC, DoT e DoH)]]
 
 ### 15. Artefacto Windows associável a uma sessão de utilizador
-> [!success]- Ver Resposta — **c) JumpLists**
+> [!success]- Ver Resposta
+> **Opção correta**: **c) JumpLists**
 > **Resposta**: As **Jump Lists** residem no perfil de cada utilizador (`%APPDATA%`), permitindo atribuir atividade à conta. Tanto o **Prefetch** como a **ShimCache** são artefactos globais de sistema e não identificam o utilizador.
 > * **Notas de referência**: [[Jump Lists - Arquitetura, AppIDs e Carving]] · [[Taxonomia dos Artefactos de Execução no Windows]]
 

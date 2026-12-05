@@ -34,82 +34,98 @@ Resolução comentada da **1.ª Prova Escrita (Enunciado B, 2024/25 — Regime P
 ## Grupo I — Escolha Múltipla (16 valores)
 
 ### 1. Número máximo de ficheiros *prefetch* suportados no Windows 10/11
-> [!success]- Ver Resposta — **c) `1024`**
+> [!success]- Ver Resposta
+> **Opção correta**: **c) `1024`**
 > **Resposta**: A partir do Windows 8 (incluindo Windows 10 e 11), o limite subiu de `128` (Windows XP/7) para **`1024`** ficheiros `.pf`.
 > * **Nota de referência**: [[Serviço Prefetch e SysMain - Arquitetura e Funcionamento]]
 
 ### 2. Pasta onde se encontram armazenados os ficheiros *prefetch* (`.pf`)
-> [!success]- Ver Resposta — **b) `C:\Windows\Prefetch`**
+> [!success]- Ver Resposta
+> **Opção correta**: **b) `C:\Windows\Prefetch`**
 > **Resposta**: O Prefetch é um artefacto global do sistema localizado em `C:\Windows\Prefetch` (`%SYSTEMROOT%\Prefetch`), e não no perfil do utilizador (`AppData`).
 > * **Nota de referência**: [[Serviço Prefetch e SysMain - Arquitetura e Funcionamento]]
 
 ### 3. Principal função do serviço `wsearch` no Windows 11
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: **Indexar ficheiros e pastas** (e respetivos metadados/conteúdos) para permitir pesquisas rápidas.
 > * **Nota de referência**: [[Windows Search]]
 
 ### 4. Principal funcionalidade do comando nativo `tasklist`
-> [!success]- Ver Resposta — **d)**
+> [!success]- Ver Resposta
+> **Opção correta**: **d)**
 > **Resposta**: **Exibir uma lista de processos em execução** no sistema juntamente com informações detalhadas (PID, sessão, uso de memória, serviços com `/svc`).
 > * **Nota de referência**: [[Processos e linha de comandos no Windows]]
 
 ### 5. Principal função da aplicação `svchost.exe`
-> [!success]- Ver Resposta — **d)**
+> [!success]- Ver Resposta
+> **Opção correta**: **d)**
 > **Resposta**: **Servir de hospedeiro (*Service Host*) para a execução de serviços** do Windows implementados como DLLs, gerindo a sua execução.
 > * **Nota de referência**: [[svchost.exe]]
 
 ### 6. Forma mais segura de apagar permanentemente os dados de um disco SSD
-> [!success]- Ver Resposta — **c)**
+> [!success]- Ver Resposta
+> **Opção correta**: **c)**
 > **Resposta**: Utilizar a funcionalidade ***Secure Erase*** (ou *Crypto Erase* / comandos ATA/NVMe) fornecida pelo fabricante do SSD, pois o *wear leveling* e blocos de *over-provisioning* tornam ineficaz a formatação comum ou sobrescrita simples.
 > * **Nota de referência**: [[Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)]]
 
 ### 7. O que é *quishing*
-> [!success]- Ver Resposta — **c)**
+> [!success]- Ver Resposta
+> **Opção correta**: **c)**
 > **Resposta**: Um tipo de *phishing* que utiliza **códigos QR** (*QR-code phishing*) para redirecionar a vítima para páginas maliciosas contornando filtros de links em texto.
 > * **Nota de referência**: [[Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)]]
 
 ### 8. O que é a autenticação multifator TOTP
-> [!success]- Ver Resposta — **c)**
+> [!success]- Ver Resposta
+> **Opção correta**: **c)**
 > **Resposta**: Um método de autenticação que utiliza uma **senha auxiliar (código único) que muda a cada intervalo de tempo** (tipicamente 30 segundos), calculada a partir de um segredo partilhado.
 > * **Nota de referência**: [[Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)]]
 
 ### 9. O que é o `PBKDF2`
-> [!success]- Ver Resposta — **d)**
+> [!success]- Ver Resposta
+> **Opção correta**: **d)**
 > **Resposta**: Um **algoritmo de *hashing* / derivação de chaves (*key stretching*) apropriado para guardar passwords** de forma resistente a força bruta.
 > * **Nota de referência**: [[Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass]]
 
 ### 10. Conceito de *passkey*
-> [!success]- Ver Resposta — **b) Nenhuma das outras**
+> [!success]- Ver Resposta
+> **Opção correta**: **b) Nenhuma das outras**
 > **Resposta**: Uma *passkey* (assente em **FIDO2 / WebAuthn**) é uma credencial criptográfica de chave pública/privada resistente a *phishing* e multiplataforma — não é uma password partilhável (a), não é exclusiva de Android (c) nem é um IDS (d).
 > * **Nota de referência**: [[Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)]]
 
 ### 11. Função da ferramenta `LOKI`
-> [!success]- Ver Resposta — **b)**
+> [!success]- Ver Resposta
+> **Opção correta**: **b)**
 > **Resposta**: Ferramenta de **deteção de ameaças e indicadores de comprometimento (IoCs)** em sistemas informáticos (combinando regras YARA, hashes, regex de nomes de ficheiros, etc.).
 > * **Nota de referência**: [[Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração]]
 
 ### 12. O que é o *Mark Of The Web (MOTW)*
-> [!success]- Ver Resposta — **b)**
+> [!success]- Ver Resposta
+> **Opção correta**: **b)**
 > **Resposta**: Uma **marca digital adicionada aos ficheiros descarregados da Internet** (via NTFS ADS `Zone.Identifier`) para indicar a sua origem/zona de segurança.
 > * **Nota de referência**: [[Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers]]
 
 ### 13. Afirmação verdadeira sobre ficheiros `EVTX`
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: Os ficheiros `EVTX` são utilizados para **armazenar eventos do sistema** e das aplicações. São ficheiros **binários** (XML binário, não legíveis diretamente num editor de texto simples) e podem ser analisados noutras plataformas (ex.: `evtx_dump` em Linux).
 > * **Nota de referência**: [[Windows Event Log - Arquitetura, Retenção e Event IDs Críticos]]
 
 ### 14. Principal funcionalidade da ferramenta `psloglist` da Sysinternals
-> [!success]- Ver Resposta — **d)**
+> [!success]- Ver Resposta
+> **Opção correta**: **d)**
 > **Resposta**: **Listar, filtrar e visualizar entradas de registo de eventos** (*Windows Event Log*) via linha de comandos.
 > * **Nota de referência**: [[Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)]]
 
 ### 15. O que são regras `SIGMA`
-> [!success]- Ver Resposta — **d)**
+> [!success]- Ver Resposta
+> **Opção correta**: **d)**
 > **Resposta**: Regras de deteção de ameaças baseadas em linguagem própria (YAML) para **análise de logs**.
 > * **Nota de referência**: [[Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa]]
 
 ### 16. Função do comando `schtasks` no Windows
-> [!success]- Ver Resposta — **a)**
+> [!success]- Ver Resposta
+> **Opção correta**: **a)**
 > **Resposta**: Ferramenta de linha de comandos para **criar, eliminar, consultar e alterar tarefas agendadas** (*Task Scheduler*).
 > * **Notas de referência**: [[Salvaguarda e Monitorização do Registry]] · [[Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX]]
 
