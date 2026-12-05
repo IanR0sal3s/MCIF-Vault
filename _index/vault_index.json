@@ -1,17 +1,17 @@
 {
   "generated_at": "2026-12-05",
   "stats": {
-    "total_notes": 230,
+    "total_notes": 232,
     "notes_by_uc": {
       "AFD1": 42,
-      "ASSI": 121,
+      "ASSI": 123,
       "COD1": 29,
       "COMUM": 7,
       "GERAL": 1,
       "SRC": 30
     },
-    "total_internal_links": 2256,
-    "total_cross_uc_links": 543,
+    "total_internal_links": 2308,
+    "total_cross_uc_links": 545,
     "broken_links_count": 0,
     "orphan_notes_count": 0,
     "yaml_warnings_count": 0,
@@ -114,7 +114,7 @@
         "source_uc": "AFD1",
         "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "target_uc": "COMUM",
-        "matched_term": "SHA-1"
+        "matched_term": "SHA-2"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -3597,7 +3597,9 @@
         "Ficha Prática e Questionário - Windows Registry e Artefactos Forenses",
         "Home",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
-        "Questionário de Consolidação - YARA, MOTW e Strings"
+        "Questionário de Consolidação - YARA, MOTW e Strings",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "in_links": [
         "00 Comum",
@@ -3721,6 +3723,8 @@
         "Serviço Delivery Optimization",
         "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
         "Serviços Windows",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
@@ -4156,6 +4160,7 @@
         "Serviço BITS",
         "Serviço Delivery Optimization",
         "Serviços Windows",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
@@ -4471,6 +4476,7 @@
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Registry em Aplicações Modernas (MSIX e Helium)",
         "Salvaguarda e Monitorização do Registry",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Tipos de Dados e Associação de Ficheiros no Registry",
         "UWP - Artefactos Forenses e Estrutura de Dados"
@@ -4624,6 +4630,7 @@
         "Endianness e Ordem de Armazenamento",
         "Estrutura e Hives do Windows Registry",
         "Ferramentas de Análise e Extração do Registry",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
       ],
       "cross_uc_links": [
@@ -4777,7 +4784,8 @@
         "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Estrutura e Hives do Windows Registry",
         "Investigação Digital e Evidência Digital",
-        "Pesquisa de Evidências e Reconstrução de Eventos"
+        "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Investigação Digital e Evidência Digital",
@@ -4844,6 +4852,7 @@
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
@@ -5024,6 +5033,7 @@
         "LastActivityView e Reconstituição Temporal Live",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Salvaguarda e Monitorização do Registry",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -5130,6 +5140,7 @@
         "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "LastActivityView e Reconstituição Temporal Live",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento"
       ],
       "cross_uc_links": [],
@@ -5288,7 +5299,8 @@
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Preservação do Sistema e Integridade de Dados",
         "Princípios e Rota do Manuseamento de Evidência Digital",
-        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento"
+        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Exercícios Práticos - Integridade de Dados e Hashes",
@@ -5403,6 +5415,8 @@
         "LastActivityView e Reconstituição Temporal Live",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -5468,6 +5482,7 @@
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE"
       ],
       "cross_uc_links": [
@@ -5529,6 +5544,7 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
@@ -5595,6 +5611,7 @@
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -5891,6 +5908,7 @@
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
@@ -6266,6 +6284,7 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Recuperação de Clipboard e Sincronização na Timeline",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
@@ -6870,7 +6889,8 @@
         "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
-        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
@@ -6927,7 +6947,8 @@
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
-        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
+        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
@@ -7245,6 +7266,7 @@
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
       "cross_uc_links": [],
@@ -7484,7 +7506,8 @@
         "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
-        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
+        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -7627,7 +7650,8 @@
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
-        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
+        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 2
@@ -7678,7 +7702,8 @@
         "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
-        "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos"
+        "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 3
@@ -7738,7 +7763,9 @@
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
-        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
+        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Exercícios Práticos - Integridade de Dados e Hashes",
@@ -7799,6 +7826,8 @@
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
       "cross_uc_links": [
@@ -7907,6 +7936,7 @@
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
         "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
       "cross_uc_links": [],
@@ -8179,6 +8209,7 @@
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
@@ -8233,6 +8264,7 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
       ],
       "cross_uc_links": [
@@ -8290,6 +8322,7 @@
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
       ],
@@ -8350,6 +8383,7 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
@@ -8410,6 +8444,7 @@
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "Questionário de Consolidação - YARA, MOTW e Strings",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
       ],
@@ -8515,7 +8550,8 @@
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Questionário de Consolidação - YARA, MOTW e Strings",
-        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "00 AFD1",
@@ -8572,7 +8608,8 @@
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
-        "Pesquisa de Evidências e Reconstrução de Eventos"
+        "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -8671,7 +8708,8 @@
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Pesquisa de Evidências e Reconstrução de Eventos",
-        "Questionário de Consolidação - YARA, MOTW e Strings"
+        "Questionário de Consolidação - YARA, MOTW e Strings",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Pesquisa de Evidências e Reconstrução de Eventos"
@@ -8724,7 +8762,8 @@
         "Extração de Strings no Windows - Sysinternals strings e Swiss File Knife (sfk)",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
-        "Questionário de Consolidação - YARA, MOTW e Strings"
+        "Questionário de Consolidação - YARA, MOTW e Strings",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "00 AFD1",
@@ -8783,6 +8822,7 @@
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
       ],
       "cross_uc_links": [
@@ -9107,6 +9147,8 @@
         "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
       ],
       "cross_uc_links": [],
@@ -9149,7 +9191,8 @@
         "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
-        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)"
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -9277,6 +9320,7 @@
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
         "Salvaguarda e Monitorização do Registry",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa"
       ],
@@ -9325,7 +9369,9 @@
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
-        "Monitorização Avançada com Sysmon (Sysinternals)"
+        "Monitorização Avançada com Sysmon (Sysinternals)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -10175,7 +10221,8 @@
       "in_links": [
         "00 ASSI",
         "Correção - Exame Normal 2024.01.12 (D+PL)",
-        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)"
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
@@ -10224,7 +10271,116 @@
       ],
       "in_links": [
         "00 ASSI",
-        "Correção - Prova Teórica 2024.11.25 (Diurno)"
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+      ],
+      "cross_uc_links": [
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
+      ]
+    },
+    {
+      "id": "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+      "title": "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+      "path": "ASSI/Exames Anteriores/Simulado 1 - Prova Teórica ASSI (Capítulos 1-4).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 1 ASSI",
+        "Prova Modelo 1 ASSI"
+      ],
+      "summary": "Duração sugerida: 60 min · Âmbito: Capítulos 1 a 4 (1.ª Prova Teórica)",
+      "out_links": [
+        "00 ASSI",
+        "AmCache - Arquitetura, Hives e Evolução para SQLite",
+        "Application Compatibility e ShimCache (AppCompatCache)",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Artefactos Forenses de Dispositivos USB",
+        "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
+        "Business Email Compromise (BEC) e Fraudes Executivas com Deepfake de Áudio e Vídeo",
+        "Correção - Prova Teórica 2024.11.25 (Diurno)",
+        "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
+        "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Gestão e Manipulação de VSS (CLI, PowerShell e Permissões)",
+        "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
+        "Monitorização Avançada com Sysmon (Sysinternals)",
+        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Taxonomia dos Artefactos de Execução no Windows",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "Windows Activity Timeline - Arquitetura e Base SQLite",
+        "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
+        "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+      ],
+      "cross_uc_links": [
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ]
+    },
+    {
+      "id": "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+      "title": "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+      "path": "ASSI/Exames Anteriores/Simulado 2 - Prova Teórica ASSI (Capítulos 1-4).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 2 ASSI",
+        "Prova Modelo 2 ASSI"
+      ],
+      "summary": "Duração sugerida: 60 min · Âmbito: Capítulos 1 a 4 (1.ª Prova Teórica)",
+      "out_links": [
+        "00 ASSI",
+        "Alternate Data Streams (ADS) no NTFS - Arquitetura, Manipulação em CMD e PowerShell",
+        "Análise Forense e Criação a Pedido do Prefetch",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
+        "Artefacto Forense ShellBags",
+        "Artefacto Forense UserAssist",
+        "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
+        "Conceito de Strings e Comando strings em Unix-Linux",
+        "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
+        "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
+        "Estrutura e Hives do Windows Registry",
+        "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
+        "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
+        "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
+        "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
+        "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Tipos de Dados e Associação de Ficheiros no Registry",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Search"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
@@ -11513,7 +11669,8 @@
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
-        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
@@ -11853,6 +12010,7 @@
         "Organização de Estruturas de Dados em Binário",
         "Registry em Aplicações Modernas (MSIX e Helium)",
         "Salvaguarda e Monitorização do Registry",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "UWP - Artefactos Forenses e Estrutura de Dados",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Search"

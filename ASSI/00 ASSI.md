@@ -51,8 +51,10 @@ Unidade curricular do **Mestrado em Cibersegurança e Informática Forense (MCIF
 * **[[Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos]]**: Capítulo 2 — Sanitização HDD/SSD, segurança USB, Hardening/`YellowKey`, CVE/CVSS, NIST, entropia, `TOTP`/Passkeys, *salting*/*key stretching* e `hashcat`.
 * **[[Questionário de Consolidação - YARA, MOTW e Strings]]**: Capítulo 3 — Regras YARA/`YARA-X`, scanners `LOKI`/`Loki-RS`, NTFS `ADS`/`WastedLocker`, `Zone.Identifier`/exceções MOTW e `strings`/`sfk`/`bstrings`.
 
-### 📝 Provas Anteriores Corrigidas (`Exames Anteriores/`)
+### 📝 Provas Anteriores Corrigidas e Simulados (`Exames Anteriores/`)
 
+* **[[Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo A (16 MC + Prefetch vs. ShimCache e Armazenamento de Passwords).
+* **[[Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo B (16 MC + Sanitização de SSDs e ADS/MOTW).
 * **[[Correção - Prova Teórica 2024.11.25 (Diurno)]]**: 1.ª Prova Teórica 2024/25 (Diurno) — Capítulos 1 a 4 (16 MC + WER e 7-Zip/MOTW).
 * **[[Correção - Prova Teórica 2024.12.14 (Pós-Laboral)]]**: 1.ª Prova Teórica 2024/25 (Pós-Laboral) — Capítulos 1 a 4 (16 MC + Jump Lists e YARA Hex).
 * **[[Correção - Prova Teórica 2023.11.22 (Diurno)]]**: 1.ª Prova Teórica 2023/24 (Diurno) — Capítulos 1 a 5 (15 MC + Windows Registry).
