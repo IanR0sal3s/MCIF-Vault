@@ -55,6 +55,10 @@ Unidade curricular do **Mestrado em Cibersegurança e Informática Forense (MCIF
 
 * **[[Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo A (16 MC + Prefetch vs. ShimCache e Armazenamento de Passwords).
 * **[[Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo B (16 MC + Sanitização de SSDs e ADS/MOTW).
+* **[[Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo C (16 MC + Salt vs. Pepper e Investigação EVTX/PowerShell/Serviços).
+* **[[Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo D (16 MC + Correlação Forense USB/PDF e YARA vs. SIGMA).
+* **[[Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo E (16 MC + SMS/TOTP vs. Passkeys e `certutil`/MOTW/EVTX).
+* **[[Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)]]**: Prova Modelo F (16 MC + Windows Registry/Hives e Decommissioning HDD/SSD/Papel).
 * **[[Correção - Prova Teórica 2024.11.25 (Diurno)]]**: 1.ª Prova Teórica 2024/25 (Diurno) — Capítulos 1 a 4 (16 MC + WER e 7-Zip/MOTW).
 * **[[Correção - Prova Teórica 2024.12.14 (Pós-Laboral)]]**: 1.ª Prova Teórica 2024/25 (Pós-Laboral) — Capítulos 1 a 4 (16 MC + Jump Lists e YARA Hex).
 * **[[Correção - Prova Teórica 2023.11.22 (Diurno)]]**: 1.ª Prova Teórica 2023/24 (Diurno) — Capítulos 1 a 5 (15 MC + Windows Registry).

@@ -23,6 +23,7 @@ aliases:
   - YARA Regex
   - YARA Hexadecimal
 atualizado: 2026-11-11
+custom-width: 81
 ---
 
 # YARA — Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex
