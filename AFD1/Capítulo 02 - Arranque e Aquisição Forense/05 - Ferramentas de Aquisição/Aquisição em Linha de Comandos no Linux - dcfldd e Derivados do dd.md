@@ -6,6 +6,7 @@ uc: Análise Forense Digital I
 sigla_uc: AFD1
 capitulo: 2
 bloco: 5
+relevancia_exame: 4
 fonte_aula: MCIF – Digital Forensic Analysis 1 - Forensic Boot.pdf
 tags:
   - afd1

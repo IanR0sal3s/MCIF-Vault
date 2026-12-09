@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-09",
   "stats": {
-    "total_notes": 232,
+    "total_notes": 261,
     "notes_by_uc": {
-      "AFD1": 42,
-      "ASSI": 123,
+      "AFD1": 67,
+      "ASSI": 127,
       "COD1": 29,
       "COMUM": 7,
       "GERAL": 1,
       "SRC": 30
     },
-    "total_internal_links": 2308,
-    "total_cross_uc_links": 545,
+    "total_internal_links": 2604,
+    "total_cross_uc_links": 563,
     "broken_links_count": 0,
     "orphan_notes_count": 0,
     "yaml_warnings_count": 0,
@@ -30,7 +30,7 @@
         "source_uc": "AFD1",
         "target_id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
         "target_uc": "ASSI",
-        "matched_term": "Amcache.hve"
+        "matched_term": "AmCache"
       },
       {
         "source_id": "Pesquisa de Evidências e Reconstrução de Eventos",
@@ -114,7 +114,7 @@
         "source_uc": "AFD1",
         "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "target_uc": "COMUM",
-        "matched_term": "SHA-2"
+        "matched_term": "SHA-3"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -222,88 +222,88 @@
         "matched_term": "Cifra de César"
       },
       {
-        "source_id": "PKfail - Vulnerabilidade do UEFI Secure Boot",
-        "source_uc": "ASSI",
-        "target_id": "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
-        "target_uc": "SRC",
-        "matched_term": "Assinatura Digital"
+        "source_id": "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "source_uc": "AFD1",
+        "target_id": "Estrutura e Hives do Windows Registry",
+        "target_uc": "ASSI",
+        "matched_term": "Windows Registry"
       },
       {
-        "source_id": "UEFI Secure Boot",
-        "source_uc": "ASSI",
-        "target_id": "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
-        "target_uc": "SRC",
-        "matched_term": "Assinatura Digital"
+        "source_id": "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+        "source_uc": "AFD1",
+        "target_id": "Estrutura e Hives do Windows Registry",
+        "target_uc": "ASSI",
+        "matched_term": "Windows Registry"
       },
       {
-        "source_id": "Serviços Windows",
-        "source_uc": "ASSI",
-        "target_id": "Redes Privadas Virtuais (VPN) - IPSec e OpenVPN",
-        "target_uc": "SRC",
-        "matched_term": "IPSec"
+        "source_id": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "source_uc": "AFD1",
+        "target_id": "Estrutura e Hives do Windows Registry",
+        "target_uc": "ASSI",
+        "matched_term": "Windows Registry"
       },
       {
-        "source_id": "Estrutura e Hives do Windows Registry",
-        "source_uc": "ASSI",
-        "target_id": "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
-        "target_uc": "AFD1",
-        "matched_term": "FTK Imager"
+        "source_id": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "source_uc": "AFD1",
+        "target_id": "Ferramentas de Análise e Extração do Registry",
+        "target_uc": "ASSI",
+        "matched_term": "RegRipper"
       },
       {
-        "source_id": "Tipos de Dados e Associação de Ficheiros no Registry",
-        "source_uc": "ASSI",
-        "target_id": "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
-        "target_uc": "COMUM",
-        "matched_term": "SYSTEMTIME"
+        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "source_uc": "AFD1",
+        "target_id": "Tipos de Dados e Associação de Ficheiros no Registry",
+        "target_uc": "ASSI",
+        "matched_term": "File Associations"
       },
       {
-        "source_id": "Registry em Aplicações Modernas (MSIX e Helium)",
-        "source_uc": "ASSI",
-        "target_id": "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
-        "target_uc": "SRC",
-        "matched_term": "Assinatura Digital"
+        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "source_uc": "AFD1",
+        "target_id": "Artefacto Forense ShellBags",
+        "target_uc": "ASSI",
+        "matched_term": "ShellBags"
       },
       {
-        "source_id": "Artefacto Forense UserAssist",
-        "source_uc": "ASSI",
-        "target_id": "Criptografia Simétrica - Modelo Convencional, Criptanálise e Cifras Clássicas",
-        "target_uc": "SRC",
-        "matched_term": "Cifra de César"
+        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "source_uc": "AFD1",
+        "target_id": "Artefacto Forense UserAssist",
+        "target_uc": "ASSI",
+        "matched_term": "UserAssist"
       },
       {
-        "source_id": "Artefactos Forenses de Execução e Persistência no Registry",
-        "source_uc": "ASSI",
-        "target_id": "Endianness e Ordem de Armazenamento",
-        "target_uc": "AFD1",
-        "matched_term": "Little-endian"
+        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "source_uc": "AFD1",
+        "target_id": "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
+        "target_uc": "ASSI",
+        "matched_term": "Most Recently Used"
       },
       {
-        "source_id": "Análise Forense e Criação a Pedido do Prefetch",
-        "source_uc": "ASSI",
-        "target_id": "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
-        "target_uc": "SRC",
-        "matched_term": "Assinatura Digital"
+        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "source_uc": "AFD1",
+        "target_id": "Artefactos Forenses de Dispositivos USB",
+        "target_uc": "ASSI",
+        "matched_term": "USBSTOR"
       },
       {
-        "source_id": "Estrutura Interna e Algoritmo de Hashing do Prefetch",
-        "source_uc": "ASSI",
-        "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
-        "target_uc": "COMUM",
-        "matched_term": "SHA-1"
+        "source_id": "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+        "source_uc": "AFD1",
+        "target_id": "UEFI Secure Boot",
+        "target_uc": "ASSI",
+        "matched_term": "Secure Boot"
       },
       {
-        "source_id": "Taxonomia dos Artefactos de Execução no Windows",
-        "source_uc": "ASSI",
-        "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
-        "target_uc": "COMUM",
-        "matched_term": "SHA-1"
+        "source_id": "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "source_uc": "AFD1",
+        "target_id": "UEFI Secure Boot",
+        "target_uc": "ASSI",
+        "matched_term": "Secure Boot"
       },
       {
-        "source_id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
-        "source_uc": "ASSI",
-        "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
-        "target_uc": "COMUM",
-        "matched_term": "SHA-1"
+        "source_id": "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "source_uc": "AFD1",
+        "target_id": "UEFI Secure Boot",
+        "target_uc": "ASSI",
+        "matched_term": "Arranque do Windows"
       }
     ],
     "shared_tag_bridges": [
@@ -363,6 +363,15 @@
         "uc_b": "COMUM",
         "shared_tags": [
           "sha1"
+        ]
+      },
+      {
+        "note_a": "Ambiente de Hacking - Kali Linux, Commando VM e Virtualização",
+        "uc_a": "COD1",
+        "note_b": "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "ferramentas"
         ]
       },
       {
@@ -449,7 +458,25 @@
       {
         "note_a": "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
         "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
+        "uc_a": "ASSI",
         "note_b": "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
+        "uc_a": "ASSI",
+        "note_b": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
         "uc_b": "AFD1",
         "shared_tags": [
           "registry"
@@ -503,7 +530,52 @@
       {
         "note_a": "Artefacto Forense ShellBags",
         "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefacto Forense ShellBags",
+        "uc_a": "ASSI",
         "note_b": "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefacto Forense ShellBags",
+        "uc_a": "ASSI",
+        "note_b": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefacto Forense UserAssist",
+        "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefacto Forense UserAssist",
+        "uc_a": "ASSI",
+        "note_b": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefactos Forenses de Dispositivos USB",
+        "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
         "uc_b": "AFD1",
         "shared_tags": [
           "registry"
@@ -513,6 +585,51 @@
         "note_a": "Artefactos Forenses de Dispositivos USB",
         "uc_a": "ASSI",
         "note_b": "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefactos Forenses de Dispositivos USB",
+        "uc_a": "ASSI",
+        "note_b": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefactos Forenses de Execução e Persistência no Registry",
+        "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefactos Forenses de Execução e Persistência no Registry",
+        "uc_a": "ASSI",
+        "note_b": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
+        "uc_a": "ASSI",
+        "note_b": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "registry"
+        ]
+      },
+      {
+        "note_a": "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
+        "uc_a": "ASSI",
+        "note_b": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
         "uc_b": "AFD1",
         "shared_tags": [
           "registry"
@@ -550,123 +667,6 @@
         "uc_a": "COMUM",
         "note_b": "TBL 2 - Fundamentos de Criptografia",
         "uc_b": "SRC",
-        "shared_tags": [
-          "criptografia"
-        ]
-      },
-      {
-        "note_a": "Ataques ao DNS e Abuso por Malware",
-        "uc_a": "ASSI",
-        "note_b": "Cheat Sheet - Enumeração de Serviços e Portos",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "dns"
-        ]
-      },
-      {
-        "note_a": "Ataques ao DNS e Abuso por Malware",
-        "uc_a": "ASSI",
-        "note_b": "Enumeração SMTP, DNS, FTP, IPsec e VoIP (SIP)",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "dns"
-        ]
-      },
-      {
-        "note_a": "Ataques ao DNS e Abuso por Malware",
-        "uc_a": "ASSI",
-        "note_b": "Governação da Internet - IXPs, Infraestrutura Submarina, DNS e RFCs",
-        "uc_b": "SRC",
-        "shared_tags": [
-          "dns"
-        ]
-      },
-      {
-        "note_a": "Ataques ao DNS e Abuso por Malware",
-        "uc_a": "ASSI",
-        "note_b": "WHOIS, DNS, Networking Footprinting e Engenharia Social",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "dns"
-        ]
-      },
-      {
-        "note_a": "Ataques e Contramedidas por Camada em IoT (Sharma)",
-        "uc_a": "SRC",
-        "note_b": "Contramedidas de Enumeração e Metodologia Pentest",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "contramedidas"
-        ]
-      },
-      {
-        "note_a": "Ataques e Contramedidas por Camada em IoT (Sharma)",
-        "uc_a": "SRC",
-        "note_b": "Footprinting Pentest e Contramedidas (Metodologia Prática)",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "contramedidas"
-        ]
-      },
-      {
-        "note_a": "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
-        "uc_a": "SRC",
-        "note_b": "Preservação do Sistema e Integridade de Dados",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "assinatura-digital"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
-        "uc_a": "ASSI",
-        "note_b": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
-        "uc_a": "ASSI",
-        "note_b": "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
-        "uc_a": "ASSI",
-        "note_b": "Contramedidas de Enumeração e Metodologia Pentest",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "hardening"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
-        "uc_a": "ASSI",
-        "note_b": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
-        "uc_a": "ASSI",
-        "note_b": "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "resumo"
-        ]
-      },
-      {
-        "note_a": "Cheat Sheet - Criptografia, Hash, PKI e VPNs",
-        "uc_a": "SRC",
-        "note_b": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
-        "uc_b": "COMUM",
         "shared_tags": [
           "criptografia"
         ]
@@ -941,9 +941,18 @@
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Capítulo 3 - Organização de Dados",
         "Capítulo 4 - Dispositivos de Armazenamento",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Capítulo 7 - Partições e Volumes",
+        "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+        "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
         "Cheat Sheet - Dispositivos de Armazenamento (HDD, ATA-SCSI, SSD e M.2)",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
+        "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
         "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
@@ -952,7 +961,9 @@
       "in_links": [
         "00 Comum",
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
         "Alternate Data Streams (ADS) no NTFS - Arquitetura, Manipulação em CMD e PowerShell",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Aquisição em Linha de Comandos no Linux - dcfldd e Derivados do dd",
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
@@ -963,17 +974,31 @@
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Capítulo 3 - Organização de Dados",
         "Capítulo 4 - Dispositivos de Armazenamento",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Capítulo 7 - Partições e Volumes",
+        "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+        "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
         "Cheat Sheet - Dispositivos de Armazenamento (HDD, ATA-SCSI, SSD e M.2)",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
+        "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
         "Conceito de Strings e Comando strings em Unix-Linux",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Endianness e Ordem de Armazenamento",
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
         "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
@@ -981,15 +1006,23 @@
         "Fases da Investigação Forense Digital",
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Home",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
         "Investigação Digital e Evidência Digital",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
         "Números em Vírgula Flutuante (IEEE 754)",
         "Organização de Estruturas de Dados em Binário",
+        "Partições Apple (APM) e Suportes Removíveis",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
@@ -999,6 +1032,7 @@
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
         "Sistemas de Numeração e Conversão entre Bases",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
       ],
@@ -1070,7 +1104,8 @@
         "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Taxonomia dos Artefactos de Execução no Windows"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Investigação Forense Digital - Análise Live vs Post-Mortem",
@@ -1140,7 +1175,8 @@
         "Processos e linha de comandos no Windows",
         "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Exercícios Práticos - Integridade de Dados e Hashes",
@@ -1258,7 +1294,8 @@
         "Estrutura e Hives do Windows Registry",
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Pesquisa de Evidências e Reconstrução de Eventos",
@@ -1317,6 +1354,7 @@
       ],
       "in_links": [
         "Abuso e Vetores de Ataque com Ficheiros LNK",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
         "Application Compatibility e ShimCache (AppCompatCache)",
         "Artefacto Forense ShellBags",
         "Artefacto Forense UserAssist",
@@ -1331,6 +1369,7 @@
         "Fases da Investigação Forense Digital",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Jump Lists - Arquitetura, AppIDs e Carving",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Preservação do Sistema e Integridade de Dados",
@@ -1364,7 +1403,8 @@
         "Windows Search",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Preservação do Sistema e Integridade de Dados",
@@ -1456,7 +1496,8 @@
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "PKfail - Vulnerabilidade do UEFI Secure Boot",
         "UEFI Secure Boot"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
@@ -1554,7 +1595,8 @@
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Search"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Princípios e Rota do Manuseamento de Evidência Digital",
@@ -1614,7 +1656,8 @@
         "Análise Forense do SRUM e Ferramentas Nativas (powercfg)",
         "Análise Forense e Criação a Pedido do Prefetch",
         "LastActivityView e Reconstituição Temporal Live"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
@@ -1662,9 +1705,11 @@
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
         "Artefactos Forenses de Dispositivos USB",
         "Capítulo 1 - Método de Investigação",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
         "Certificação de Sanitização, Audit Trail e Guia NCSC para Dispositivos Usados",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
@@ -1685,7 +1730,8 @@
         "Jump Lists - Arquitetura, AppIDs e Carving",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
         "Windows Activity Timeline - Arquitetura e Base SQLite"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Código de Ética na Investigação Forense Digital (ISFCE)",
@@ -1727,7 +1773,9 @@
         "Artefacto Forense UserAssist",
         "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
         "Capítulo 1 - Método de Investigação",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
         "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
@@ -1740,7 +1788,8 @@
         "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Taxonomia dos Artefactos de Execução no Windows"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
@@ -1903,8 +1952,10 @@
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Ataques Físicos em Viagens - Evil Maid (FlowCloud) e Burner Phones",
         "Capítulo 2 - Arranque e Aquisição Forense",
+        "Capítulo 7 - Partições e Volumes",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
         "UEFI Secure Boot"
       ],
@@ -1917,7 +1968,8 @@
         "UEFI Secure Boot",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
         "Windows Search"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
@@ -1964,8 +2016,10 @@
       "in_links": [
         "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
         "Capítulo 2 - Arranque e Aquisição Forense",
+        "Capítulo 7 - Partições e Volumes",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
         "UEFI Secure Boot"
       ],
@@ -1976,7 +2030,8 @@
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
         "UEFI Secure Boot",
         "svchost.exe"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
@@ -2044,7 +2099,8 @@
         "Estrutura e Hives do Windows Registry",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Ferramentas de Análise e Extração do Registry"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
@@ -2138,7 +2194,8 @@
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Windows Search",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
-      ]
+      ],
+      "relevancia_exame": 1
     },
     {
       "id": "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
@@ -2184,12 +2241,16 @@
       ],
       "in_links": [
         "Capítulo 2 - Arranque e Aquisição Forense",
+        "Capítulo 5 - Análise Forense com Autopsy",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Estrutura e Hives do Windows Registry",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
-        "Ferramentas de Análise e Extração do Registry"
+        "Ferramentas de Análise e Extração do Registry",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2200,7 +2261,8 @@
         "Estrutura e Hives do Windows Registry",
         "Ferramentas de Análise e Extração do Registry",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
@@ -2255,6 +2317,7 @@
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
         "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
         "Preservação do Sistema e Integridade de Dados",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
@@ -2266,7 +2329,8 @@
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Search"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
@@ -2332,7 +2396,8 @@
         "Jump Lists - Arquitetura, AppIDs e Carving",
         "Processos e linha de comandos no Windows",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
@@ -2379,6 +2444,7 @@
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração"
       ],
       "in_links": [
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
         "Aquisição em Linha de Comandos no Linux - dcfldd e Derivados do dd",
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
@@ -2386,6 +2452,7 @@
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Capítulo 4 - Dispositivos de Armazenamento",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
         "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
@@ -2395,7 +2462,8 @@
       "cross_uc_links": [
         "00 ASSI",
         "PKfail - Vulnerabilidade do UEFI Secure Boot"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
@@ -2458,7 +2526,8 @@
         "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
-        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)"
+        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2474,7 +2543,8 @@
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Aquisição em Linha de Comandos no Linux - dcfldd e Derivados do dd",
@@ -2526,7 +2596,8 @@
         "Preservação do Sistema e Integridade de Dados",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
@@ -2617,15 +2688,19 @@
         "Aquisição em Linha de Comandos no Linux - dcfldd e Derivados do dd",
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Capítulo 2 - Arranque e Aquisição Forense",
+        "Capítulo 5 - Análise Forense com Autopsy",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
         "Extração da AmCache e Comparação Forense com a ShimCache",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 3
     },
     {
       "id": "Capítulo 2 - Arranque e Aquisição Forense",
@@ -2805,7 +2880,9 @@
         "Acesso Forense e Montagem de Shadow Copies",
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
         "Capítulo 3 - Organização de Dados",
+        "Capítulo 7 - Partições e Volumes",
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
         "Estrutura e Hives do Windows Registry",
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Jump Lists - Arquitetura, AppIDs e Carving",
@@ -2832,7 +2909,8 @@
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Search"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Endianness e Ordem de Armazenamento",
@@ -2883,6 +2961,7 @@
         "Artefacto Forense do Bloco de Notas (Notepad Windows 11)",
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Capítulo 3 - Organização de Dados",
+        "Capítulo 7 - Partições e Volumes",
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
         "Cheat Sheet - Registry e Forense",
         "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
@@ -2890,6 +2969,7 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Números em Vírgula Flutuante (IEEE 754)",
         "Organização de Estruturas de Dados em Binário",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
         "Sistemas de Numeração e Conversão entre Bases",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Tipos de Dados e Associação de Ficheiros no Registry",
@@ -2906,7 +2986,8 @@
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Tipos de Dados e Associação de Ficheiros no Registry",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
-      ]
+      ],
+      "relevancia_exame": 5
     },
     {
       "id": "Números em Vírgula Flutuante (IEEE 754)",
@@ -2943,7 +3024,8 @@
         "Organização de Estruturas de Dados em Binário",
         "Sistemas de Numeração e Conversão entre Bases"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 4
     },
     {
       "id": "Sistemas de Numeração e Conversão entre Bases",
@@ -3011,7 +3093,8 @@
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Jump Lists - Arquitetura, AppIDs e Carving",
         "Windows Search"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
@@ -3072,6 +3155,7 @@
         "Estrutura Interna e Algoritmo de Hashing do Prefetch",
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Organização de Estruturas de Dados em Binário",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
@@ -3092,7 +3176,8 @@
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Tipos de Dados e Associação de Ficheiros no Registry",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Organização de Estruturas de Dados em Binário",
@@ -3157,7 +3242,8 @@
         "Codificação uLEB128 em Estruturas de Dados do Windows",
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
-      ]
+      ],
+      "relevancia_exame": 4
     },
     {
       "id": "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
@@ -3223,7 +3309,8 @@
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Capítulo 3 - Organização de Dados",
@@ -3367,10 +3454,14 @@
       "in_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Capítulo 4 - Dispositivos de Armazenamento",
+        "Capítulo 7 - Partições e Volumes",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
-        "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)"
+        "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Interface SCSI, SAS e Comparação SCSI vs ATA",
@@ -3405,7 +3496,8 @@
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
-      ]
+      ],
+      "relevancia_exame": 2
     },
     {
       "id": "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
@@ -3437,9 +3529,11 @@
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
         "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
         "Capítulo 4 - Dispositivos de Armazenamento",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
         "Interface SCSI, SAS e Comparação SCSI vs ATA"
       ],
-      "cross_uc_links": []
+      "cross_uc_links": [],
+      "relevancia_exame": 5
     },
     {
       "id": "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
@@ -3471,11 +3565,13 @@
       "in_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Capítulo 4 - Dispositivos de Armazenamento",
-        "Interface SCSI, SAS e Comparação SCSI vs ATA"
+        "Interface SCSI, SAS e Comparação SCSI vs ATA",
+        "Partições Apple (APM) e Suportes Removíveis"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
-      ]
+      ],
+      "relevancia_exame": 3
     },
     {
       "id": "Capítulo 4 - Dispositivos de Armazenamento",
@@ -3507,6 +3603,7 @@
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
         "Capítulo 3 - Organização de Dados",
+        "Capítulo 5 - Análise Forense com Autopsy",
         "Cheat Sheet - Dispositivos de Armazenamento (HDD, ATA-SCSI, SSD e M.2)",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
@@ -3516,6 +3613,7 @@
         "00 AFD1",
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
         "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
+        "Capítulo 5 - Análise Forense com Autopsy",
         "Cheat Sheet - Dispositivos de Armazenamento (HDD, ATA-SCSI, SSD e M.2)",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)"
@@ -3552,6 +3650,1056 @@
         "00 AFD1",
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Capítulo 4 - Dispositivos de Armazenamento"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+      "title": "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/01 - Fundamentos, Instalação e Fluxo de Trabalho/Introdução ao Autopsy, Arquitetura e Workflow de Caso.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 1,
+      "tipo": "ferramenta",
+      "tags": [
+        "afd1",
+        "forense",
+        "autopsy",
+        "sleuthkit",
+        "workflow",
+        "solr",
+        "timezone"
+      ],
+      "aliases": [
+        "Autopsy Workflow",
+        "Instalação Autopsy",
+        "Autopsy JVM Solr"
+      ],
+      "summary": "O Autopsy (`http://www.sleuthkit.org/autopsy/`) é uma ferramenta gráfica de código aberto destinada à investigação digital de imagens de suportes de armazenamento, construída sobre The Sleuth Kit (TSK).",
+      "out_links": [
+        "00 AFD1",
+        "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ],
+      "in_links": [
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF"
+      ],
+      "cross_uc_links": [
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ],
+      "relevancia_exame": 4
+    },
+    {
+      "id": "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+      "title": "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/02 - Processamento Automatizado e Ingest Modules/Ingest Modules - Extração, Pesquisa, Email, Carving e VMs.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 2,
+      "tipo": "ferramenta",
+      "tags": [
+        "afd1",
+        "forense",
+        "autopsy",
+        "ingest-modules",
+        "keyword-search",
+        "solr",
+        "photorec",
+        "carving",
+        "vm-extractor"
+      ],
+      "aliases": [
+        "Autopsy Ingest Modules Parte 2",
+        "Keyword Search Autopsy",
+        "PhotoRec Carver Autopsy"
+      ],
+      "summary": "Segunda família de Ingest Modules do Autopsy, focada na descompressão recursiva de ficheiros, indexação textual via Solr, análise de caixas de correio, alertas por regras, recuperação em espaço não alocado (carving)...",
+      "out_links": [
+        "00 AFD1",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF"
+      ],
+      "in_links": [
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 4
+    },
+    {
+      "id": "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+      "title": "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/02 - Processamento Automatizado e Ingest Modules/Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 2,
+      "tipo": "ferramenta",
+      "tags": [
+        "afd1",
+        "forense",
+        "autopsy",
+        "ingest-modules",
+        "hash-lookup",
+        "nsrl",
+        "exif",
+        "tika"
+      ],
+      "aliases": [
+        "Autopsy Ingest Modules Parte 1",
+        "Hash Lookup Autopsy",
+        "File Type Identification Autopsy"
+      ],
+      "summary": "Os Ingest Modules são os módulos de processamento automatizado do Autopsy que analisam em paralelo (multi-thread) os ficheiros e estruturas de uma fonte de dados para extrair artefactos, verificar integridade e...",
+      "out_links": [
+        "00 AFD1",
+        "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
+        "Artefactos Forenses de Dispositivos USB",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso"
+      ],
+      "in_links": [
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso"
+      ],
+      "cross_uc_links": [
+        "Artefactos Forenses de Dispositivos USB",
+        "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)"
+      ],
+      "relevancia_exame": 5
+    },
+    {
+      "id": "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+      "title": "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/03 - Análise Manual, Timeline, Etiquetagem e Relatórios/Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 3,
+      "tipo": "procedimento",
+      "tags": [
+        "afd1",
+        "forense",
+        "autopsy",
+        "tree-viewer",
+        "image-gallery",
+        "file-search"
+      ],
+      "aliases": [
+        "Autopsy Tree Viewer",
+        "Autopsy Image Gallery",
+        "Autopsy File Search"
+      ],
+      "summary": "Após o processamento automatizado pelos Ingest Modules, a investigação prossegue na interface gráfica do Autopsy através da navegação estruturada no Tree Viewer e de ferramentas dedicadas como o Image Gallery e o...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
+        "Pesquisa de Evidências e Reconstrução de Eventos"
+      ],
+      "in_links": [
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 2
+    },
+    {
+      "id": "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+      "title": "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/03 - Análise Manual, Timeline, Etiquetagem e Relatórios/Etiquetagem, Relatórios, STIX e Exportação de Evidências.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 3,
+      "tipo": "procedimento",
+      "tags": [
+        "afd1",
+        "forense",
+        "autopsy",
+        "tags",
+        "relatorios",
+        "stix",
+        "kml",
+        "tsk"
+      ],
+      "aliases": [
+        "Autopsy Reports",
+        "STIX Autopsy",
+        "Exportação de Evidências Autopsy"
+      ],
+      "summary": "Na fase final do fluxo de trabalho no Autopsy, o perito marca artefactos relevantes com etiquetas (tags), gera relatórios estruturados (incluindo correlação com indicadores de ameaça em formato STIX) e exporta...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy"
+      ],
+      "in_links": [
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 3
+    },
+    {
+      "id": "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
+      "title": "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/03 - Análise Manual, Timeline, Etiquetagem e Relatórios/Linha Temporal (Timeline) e Correlação de Eventos no Autopsy.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 3,
+      "tipo": "analise",
+      "tags": [
+        "afd1",
+        "forense",
+        "autopsy",
+        "timeline",
+        "macb",
+        "correlacao"
+      ],
+      "aliases": [
+        "Autopsy Timeline",
+        "Linha Temporal Autopsy"
+      ],
+      "summary": "Após a indexação de eventos, o Autopsy permite construir e explorar linhas temporais (Timelines) baseadas nas datas em que cada evento ocorreu, facilitando a reconstrução cronológica de incidentes.",
+      "out_links": [
+        "00 AFD1",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ],
+      "in_links": [
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências"
+      ],
+      "cross_uc_links": [
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ],
+      "relevancia_exame": 3
+    },
+    {
+      "id": "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+      "title": "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/04 - Laboratório Prático/Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy).md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 4,
+      "tipo": "exercicio",
+      "tags": [
+        "afd1",
+        "forense",
+        "exercicio",
+        "autopsy",
+        "ftk-imager",
+        "registryreport",
+        "cfreds"
+      ],
+      "aliases": [
+        "05-Lab01 AFD1",
+        "Case 1 Hacking CFReDS",
+        "DellLatitudeCPi Lab"
+      ],
+      "summary": "Guião estruturado do exercício prático oficial do Capítulo 5 baseado no conjunto de referência *CFReDS (Computer Forensic Reference Data Sets) — NIST, caso Lost PC / Hacking (`DellLatitudeCPi.E01` / `.E02`)*.",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+        "Estrutura e Hives do Windows Registry",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências"
+      ],
+      "cross_uc_links": [
+        "Estrutura e Hives do Windows Registry"
+      ]
+    },
+    {
+      "id": "Capítulo 5 - Análise Forense com Autopsy",
+      "title": "Capítulo 5 - Análise Forense com Autopsy",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/Capítulo 5 - Análise Forense com Autopsy.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": null,
+      "tipo": "indice",
+      "tags": [
+        "moc",
+        "afd1",
+        "forense",
+        "autopsy",
+        "sleuthkit",
+        "ingest-modules",
+        "timeline",
+        "stix"
+      ],
+      "aliases": [
+        "Capítulo 5 AFD1",
+        "Autopsy",
+        "Análise Forense com Autopsy"
+      ],
+      "summary": "Mapa de estudo do Capítulo 5 de AFD1 (Docentes Miguel Frade e Baltazar Rodrigues; slides originais de António Pinto, traduzidos e adaptados por Miguel Frade), cobrindo o módulo Autopsy (49 slides / 91 páginas) e o...",
+      "out_links": [
+        "00 AFD1",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Capítulo 4 - Dispositivos de Armazenamento",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Capítulo 4 - Dispositivos de Armazenamento",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy"
+      ],
+      "cross_uc_links": [
+        "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ]
+    },
+    {
+      "id": "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+      "title": "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+      "path": "AFD1/Capítulo 05 - Análise Forense com Autopsy/Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação.md",
+      "uc": "AFD1",
+      "capitulo": 5,
+      "bloco": 4,
+      "tipo": "cheatsheet",
+      "tags": [
+        "afd1",
+        "forense",
+        "cheatsheet",
+        "autopsy",
+        "ingest-modules",
+        "stix",
+        "timeline"
+      ],
+      "aliases": [
+        "Cheat Sheet Autopsy",
+        "Resumo Capítulo 5 AFD1"
+      ],
+      "summary": "Guia de consulta rápida do Capítulo 5 - Análise Forense com Autopsy (AFD1).",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+      "title": "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/01 - Diretrizes Gerais de Exame Forense/Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento.md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": 1,
+      "tipo": "procedimento",
+      "tags": [
+        "afd1",
+        "forense",
+        "guidelines",
+        "exame-fisico",
+        "bios",
+        "write-blocker",
+        "relatorios"
+      ],
+      "aliases": [
+        "Diretrizes de Exame Forense",
+        "Exame Físico e BIOS AFD1"
+      ],
+      "summary": "Conjunto de diretrizes gerais que orientam a inspeção física de equipamentos, a verificação de relógio/BIOS, a análise de suportes de armazenamento em ambiente forense controlado e os elementos técnicos a documentar...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
+        "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
+        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
+      ],
+      "in_links": [
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Partições Apple (APM) e Suportes Removíveis"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 4
+    },
+    {
+      "id": "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+      "title": "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/02 - Artefactos Base do Windows no Exame Forense/Diretórios Forenses do Windows - Users, Recycle Bin e AppData.md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": 2,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "windows",
+        "recycle-bin",
+        "sid",
+        "rid",
+        "appdata",
+        "users"
+      ],
+      "aliases": [
+        "Recycle Bin Forensics",
+        "AppData Local LocalLow Roaming",
+        "Diretórios Windows AFD1"
+      ],
+      "summary": "Em sistemas Microsoft Windows, três estruturas de diretórios concentram grande parte da atividade do utilizador e das aplicações relevantes para um relatório forense: o perfil de utilizador (`Users`), a Reciclagem...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Estrutura e Hives do Windows Registry",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "in_links": [
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "cross_uc_links": [
+        "Estrutura e Hives do Windows Registry"
+      ],
+      "relevancia_exame": 5
+    },
+    {
+      "id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+      "title": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/02 - Artefactos Base do Windows no Exame Forense/Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas).md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": 2,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "windows",
+        "registry",
+        "hives",
+        "regedit",
+        "regripper",
+        "registryreport"
+      ],
+      "aliases": [
+        "Windows Registry AFD1",
+        "Hives Windows 95 vs NT"
+      ],
+      "summary": "O Windows Registry é a base de dados hierárquica central que armazena informação necessária para configurar o sistema para um ou mais utilizadores, aplicações e dispositivos de hardware, constituindo uma das fontes...",
+      "out_links": [
+        "00 AFD1",
+        "00 ASSI",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Cheat Sheet - Registry e Forense",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Estrutura e Hives do Windows Registry",
+        "Ferramentas de Análise e Extração do Registry",
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)"
+      ],
+      "in_links": [
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial"
+      ],
+      "cross_uc_links": [
+        "00 ASSI",
+        "Cheat Sheet - Registry e Forense",
+        "Estrutura e Hives do Windows Registry",
+        "Ferramentas de Análise e Extração do Registry"
+      ],
+      "relevancia_exame": 3
+    },
+    {
+      "id": "Estrutura e Boas Práticas do Relatório Forense Pericial",
+      "title": "Estrutura e Boas Práticas do Relatório Forense Pericial",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/03 - Estrutura do Relatório Forense e Laboratório/Estrutura e Boas Práticas do Relatório Forense Pericial.md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": 3,
+      "tipo": "procedimento",
+      "tags": [
+        "afd1",
+        "forense",
+        "relatorios",
+        "pericia",
+        "estrutura",
+        "nuipc",
+        "bibliografia",
+        "glossario"
+      ],
+      "aliases": [
+        "Forensic Report Structure",
+        "Relatório Forense Pericial"
+      ],
+      "summary": "O relatório forense pericial é o documento formal que apresenta os procedimentos executados, as evidências recolhidas e as conclusões técnicas a destinatários judiciais e não técnicos (magistrados, advogados, órgãos...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Código de Ética na Investigação Forense Digital (ISFCE)",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "in_links": [
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 4
+    },
+    {
+      "id": "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+      "title": "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/03 - Estrutura do Relatório Forense e Laboratório/Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01).md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": 3,
+      "tipo": "exercicio",
+      "tags": [
+        "afd1",
+        "forense",
+        "exercicio",
+        "data-hiding",
+        "esteganografia",
+        "truecrypt",
+        "veracrypt",
+        "virustotal"
+      ],
+      "aliases": [
+        "06-Lab01 AFD1",
+        "Lab Data Hiding e Esteganografia"
+      ],
+      "summary": "Guião estruturado do laboratório prático do Capítulo 6 (`06-Lab01-v4.txt`), focado na deteção de canais encobertos (covert channels), técnicas de ocultação de dados, ficheiros cifrados e análise de malware num...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+      "title": "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/Capítulo 6 - Diretrizes de Exame e Relatórios Forenses.md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": null,
+      "tipo": "indice",
+      "tags": [
+        "moc",
+        "afd1",
+        "forense",
+        "relatorios",
+        "guidelines",
+        "windows",
+        "recycle-bin",
+        "appdata",
+        "registry"
+      ],
+      "aliases": [
+        "Capítulo 6 AFD1",
+        "Reports AFD1",
+        "Diretrizes de Exame e Relatórios Forenses"
+      ],
+      "summary": "Mapa de estudo do Capítulo 6 de AFD1 (Docentes Miguel Frade e Baltazar Rodrigues), cobrindo o módulo *06 (Reports, 31 slides / 40 páginas) e o laboratório prático de investigação de data hiding* (`06-Lab01-v4.txt`)...",
+      "out_links": [
+        "00 AFD1",
+        "00 ASSI",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Capítulo 7 - Partições e Volumes",
+        "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "Código de Ética na Investigação Forense Digital (ISFCE)",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Estrutura e Hives do Windows Registry",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Ferramentas de Análise e Extração do Registry",
+        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 5 - Análise Forense com Autopsy",
+        "Capítulo 7 - Partições e Volumes",
+        "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
+        "Estrutura e Boas Práticas do Relatório Forense Pericial",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "cross_uc_links": [
+        "00 ASSI",
+        "Estrutura e Hives do Windows Registry",
+        "Ferramentas de Análise e Extração do Registry"
+      ]
+    },
+    {
+      "id": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+      "title": "Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense",
+      "path": "AFD1/Capítulo 06 - Diretrizes de Exame e Relatórios Forenses/Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense.md",
+      "uc": "AFD1",
+      "capitulo": 6,
+      "bloco": 3,
+      "tipo": "cheatsheet",
+      "tags": [
+        "afd1",
+        "forense",
+        "cheatsheet",
+        "relatorios",
+        "windows",
+        "recycle-bin",
+        "appdata",
+        "registry"
+      ],
+      "aliases": [
+        "Cheat Sheet Relatórios AFD1",
+        "Resumo Capítulo 6 AFD1"
+      ],
+      "summary": "Guia de consulta rápida do Capítulo 6 - Diretrizes de Exame e Relatórios Forenses (AFD1).",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+      "title": "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/01 - Fundamentos de Partições, Volumes e Endereçamento/Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes.md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 1,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "particoes",
+        "volumes",
+        "lba",
+        "volume-analysis",
+        "gpart",
+        "testdisk"
+      ],
+      "aliases": [
+        "Volume Analysis",
+        "Partições vs Volumes",
+        "Recuperação de Partições"
+      ],
+      "summary": "Na análise forense de suportes de armazenamento, os volumes e as partições definem o espaço ocupado pelos sistemas de ficheiros; compreender as camadas de endereçamento e as verificações de consistência é...",
+      "out_links": [
+        "00 AFD1",
+        "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
+        "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
+        "Capítulo 7 - Partições e Volumes",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque"
+      ],
+      "in_links": [
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Capítulo 7 - Partições e Volumes",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 4
+    },
+    {
+      "id": "Partições Apple (APM) e Suportes Removíveis",
+      "title": "Partições Apple (APM) e Suportes Removíveis",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/02 - Tabelas de Partições em PCs e Suportes Removíveis/Partições Apple (APM) e Suportes Removíveis.md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 2,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "apple-partition-map",
+        "dmg",
+        "diskutil",
+        "removable-storage",
+        "fat32",
+        "exfat",
+        "iso9660"
+      ],
+      "aliases": [
+        "Apple Partition Map",
+        "Partições em Suportes Removíveis",
+        "Discos Óticos ISO 9660"
+      ],
+      "summary": "Além do `MBR`, o particionamento em computadores pessoais abrange o esquema *Apple (Apple Partition Map) — presente em sistemas Apple antigos e contentores `.dmg` — bem como as especificidades de suportes removíveis*...",
+      "out_links": [
+        "00 AFD1",
+        "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
+        "Capítulo 7 - Partições e Volumes",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)"
+      ],
+      "in_links": [
+        "Capítulo 7 - Partições e Volumes",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 3
+    },
+    {
+      "id": "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+      "title": "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/02 - Tabelas de Partições em PCs e Suportes Removíveis/Partições DOS (MBR), Partições Estendidas e Código de Arranque.md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 2,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "mbr",
+        "dos-partitions",
+        "extended-partition",
+        "boot-code",
+        "mmls",
+        "dd",
+        "xxd"
+      ],
+      "aliases": [
+        "Master Boot Record",
+        "DOS Partitions",
+        "Partições Estendidas MBR"
+      ],
+      "summary": "As partições DOS, conhecidas como Master Boot Record (`MBR`) (designadas pela Microsoft desde o Windows 2000 como basic disks), constituem o esquema de particionamento mais difundido em sistemas PC (MS-DOS, Windows,...",
+      "out_links": [
+        "00 AFD1",
+        "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
+        "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
+        "Capítulo 7 - Partições e Volumes",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Endianness e Ordem de Armazenamento",
+        "Partições Apple (APM) e Suportes Removíveis"
+      ],
+      "in_links": [
+        "Capítulo 7 - Partições e Volumes",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições Apple (APM) e Suportes Removíveis"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 5
+    },
+    {
+      "id": "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+      "title": "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/03 - Partições em Servidores e Agregação de Volumes/Agregação de Volumes - Níveis de RAID (Hardware vs Software).md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 3,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "raid",
+        "spanning",
+        "ldm",
+        "lvm",
+        "aquisicao"
+      ],
+      "aliases": [
+        "RAID Hardware vs Software",
+        "Níveis de RAID",
+        "Agregação de Volumes"
+      ],
+      "summary": "A agregação de volumes combina múltiplos discos físicos num único volume lógico para melhorar o desempenho, adicionar redundância contra falhas ou reunir espaço livre de vários discos — recorrendo principalmente a...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 7 - Partições e Volumes",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
+        "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers"
+      ],
+      "in_links": [
+        "Capítulo 7 - Partições e Volumes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 5
+    },
+    {
+      "id": "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
+      "title": "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/03 - Partições em Servidores e Agregação de Volumes/Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD).md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 3,
+      "tipo": "conceito",
+      "tags": [
+        "afd1",
+        "forense",
+        "gpt",
+        "uefi",
+        "guid",
+        "bsd",
+        "freebsd",
+        "openbsd",
+        "netbsd"
+      ],
+      "aliases": [
+        "GUID Partition Table",
+        "Partições GPT",
+        "Partições BSD"
+      ],
+      "summary": "Nos ambientes de servidores (e hoje universalmente em PCs com `UEFI`), destacam-se a tabela `GPT` — que ultrapassa as limitações estruturais do `MBR` com endereçamento de 64 bits e redundância — e o esquema de...",
+      "out_links": [
+        "00 AFD1",
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Capítulo 7 - Partições e Volumes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições Apple (APM) e Suportes Removíveis",
+        "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows"
+      ],
+      "in_links": [
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Capítulo 7 - Partições e Volumes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições Apple (APM) e Suportes Removíveis"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 5
+    },
+    {
+      "id": "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+      "title": "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/04 - Ferramentas, LVM e Laboratório Prático/Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01).md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 4,
+      "tipo": "exercicio",
+      "tags": [
+        "afd1",
+        "forense",
+        "exercicio",
+        "mmls",
+        "fdisk",
+        "disktype",
+        "particoes"
+      ],
+      "aliases": [
+        "07-Lab01 AFD1",
+        "Lab Identificação de Partições"
+      ],
+      "summary": "Guião estruturado do exercício prático oficial do Capítulo 7 (`07-Lab01.txt`), concebido para Linux (com algumas ferramentas também disponíveis em Windows), cujo objetivo é testar e comparar utilitários de linha de...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 7 - Partições e Volumes",
+        "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 7 - Partições e Volumes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+      "title": "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/04 - Ferramentas, LVM e Laboratório Prático/Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM).md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 4,
+      "tipo": "ferramenta",
+      "tags": [
+        "afd1",
+        "forense",
+        "disktype",
+        "fdisk",
+        "mmls",
+        "lvm",
+        "lvm2",
+        "ferramentas"
+      ],
+      "aliases": [
+        "Ferramentas de Partições AFD1",
+        "disktype",
+        "Linux LVM"
+      ],
+      "summary": "A análise prática de tabelas de partições e volumes lógicos recorre a utilitários de linha de comandos especializados — destacando-se `disktype`, `mmls` (The Sleuth Kit) e `fdisk` — bem como às ferramentas de gestão...",
+      "out_links": [
+        "00 AFD1",
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Capítulo 7 - Partições e Volumes",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)"
+      ],
+      "in_links": [
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Capítulo 7 - Partições e Volumes",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)"
+      ],
+      "cross_uc_links": [],
+      "relevancia_exame": 3
+    },
+    {
+      "id": "Capítulo 7 - Partições e Volumes",
+      "title": "Capítulo 7 - Partições e Volumes",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/Capítulo 7 - Partições e Volumes.md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": null,
+      "tipo": "indice",
+      "tags": [
+        "moc",
+        "afd1",
+        "forense",
+        "particoes",
+        "volumes",
+        "mbr",
+        "gpt",
+        "bsd",
+        "raid",
+        "lvm"
+      ],
+      "aliases": [
+        "Capítulo 7 AFD1",
+        "Partições e Volumes",
+        "Volume Analysis AFD1"
+      ],
+      "summary": "Mapa de estudo do Capítulo 7 de AFD1 (Docentes Miguel Frade e Baltazar Rodrigues), cobrindo o módulo *07 (Partições e Volumes, 49 slides / 76 páginas) e o laboratório prático comparativo de ferramentas...",
+      "out_links": [
+        "00 AFD1",
+        "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Arranque Forense e Processo de Boot (BIOS e Código Máquina)",
+        "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Endianness e Ordem de Armazenamento",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições Apple (APM) e Suportes Removíveis",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
+        "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
+        "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Partições Apple (APM) e Suportes Removíveis",
+        "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+      "title": "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
+      "path": "AFD1/Capítulo 07 - Partições e Volumes/Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI.md",
+      "uc": "AFD1",
+      "capitulo": 7,
+      "bloco": 4,
+      "tipo": "cheatsheet",
+      "tags": [
+        "afd1",
+        "forense",
+        "cheatsheet",
+        "particoes",
+        "mbr",
+        "gpt",
+        "bsd",
+        "raid",
+        "lvm"
+      ],
+      "aliases": [
+        "Cheat Sheet Partições e Volumes",
+        "Resumo Capítulo 7 AFD1"
+      ],
+      "summary": "Guia de consulta rápida do Capítulo 7 - Partições e Volumes (AFD1). Para treino interativo (descodificador de entradas MBR, calculadora RAID e quiz), abre...",
+      "out_links": [
+        "00 AFD1",
+        "Capítulo 7 - Partições e Volumes"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Capítulo 7 - Partições e Volumes",
+        "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)"
       ],
       "cross_uc_links": []
     },
@@ -3599,7 +4747,11 @@
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "in_links": [
         "00 Comum",
@@ -3635,6 +4787,7 @@
         "Capítulo 3 - YARA - MOTW - Strings",
         "Capítulo 4 - Logs",
         "Capítulo 5 - DNS e Certificados Digitais",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
         "Caso de Estudo Coldcard (1800 BTC) - Falha de Entropia e Reconstrução de Seeds",
         "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Certificação de Sanitização, Audit Trail e Guia NCSC para Dispositivos Usados",
@@ -3725,6 +4878,10 @@
         "Serviços Windows",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
@@ -3740,6 +4897,7 @@
         "WHOIS vs RDAP e Domain Squatting (Typosquatting, Bitsquatting e dnstwist)",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
         "Windows Search",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
@@ -3791,6 +4949,7 @@
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
         "Processos e linha de comandos no Windows",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
         "UEFI Secure Boot"
       ],
@@ -3926,6 +5085,7 @@
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "PKfail - Vulnerabilidade do UEFI Secure Boot",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "svchost.exe"
       ],
       "cross_uc_links": [
@@ -4010,6 +5170,7 @@
         "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
         "Serviço Delivery Optimization",
         "Serviços Windows",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
         "Windows Search",
         "svchost.exe"
       ],
@@ -4161,6 +5322,7 @@
         "Serviço Delivery Optimization",
         "Serviços Windows",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
@@ -4211,7 +5373,8 @@
         "Processos e linha de comandos no Windows",
         "Serviço BITS",
         "Serviço Delivery Optimization",
-        "Serviços Windows"
+        "Serviços Windows",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -4251,6 +5414,7 @@
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Processos e linha de comandos no Windows",
         "Registry em Aplicações Modernas (MSIX e Helium)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "UWP - Artefactos Forenses e Estrutura de Dados"
       ],
       "cross_uc_links": [],
@@ -4297,6 +5461,7 @@
         "Estrutura e Hives do Windows Registry",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Registry em Aplicações Modernas (MSIX e Helium)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
       "cross_uc_links": [
@@ -4350,6 +5515,7 @@
         "Ferramentas de Análise e Extração do Registry",
         "Ficha Prática e Questionário - Windows Registry e Artefactos Forenses",
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases"
       ],
       "cross_uc_links": [
@@ -4409,7 +5575,8 @@
         "Cheat Sheet - Artefactos de Execução e Sistema no Windows",
         "Cheat Sheet - YARA, MOTW e Extração de Strings",
         "Estrutura e Hives do Windows Registry",
-        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)"
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
       ],
       "cross_uc_links": [
         "Endianness e Ordem de Armazenamento",
@@ -4464,12 +5631,15 @@
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
         "Certificate Stores, Revogação (OCSP, CRL, Bloom-CRLite) e Certificate Transparency",
         "Cheat Sheet - Registry e Forense",
         "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
+        "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
         "Fases da Investigação Forense Digital",
         "Ferramentas de Análise e Extração do Registry",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
@@ -4477,9 +5647,12 @@
         "Registry em Aplicações Modernas (MSIX e Helium)",
         "Salvaguarda e Monitorização do Registry",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Tipos de Dados e Associação de Ficheiros no Registry",
-        "UWP - Artefactos Forenses e Estrutura de Dados"
+        "UWP - Artefactos Forenses e Estrutura de Dados",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
       ],
       "cross_uc_links": [
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
@@ -4535,6 +5708,7 @@
         "Artefacto Forense UserAssist",
         "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
+        "Capítulo 6 - Diretrizes de Exame e Relatórios Forenses",
         "Cheat Sheet - Registry e Forense",
         "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Correção - Prova Teórica 2023.11.22 (Diurno)",
@@ -4545,7 +5719,9 @@
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Registry em Aplicações Modernas (MSIX e Helium)",
         "Salvaguarda e Monitorização do Registry",
-        "Tipos de Dados e Associação de Ficheiros no Registry"
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Tipos de Dados e Associação de Ficheiros no Registry",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
       ],
       "cross_uc_links": [
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
@@ -4631,6 +5807,7 @@
         "Estrutura e Hives do Windows Registry",
         "Ferramentas de Análise e Extração do Registry",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
       ],
       "cross_uc_links": [
@@ -4785,7 +5962,8 @@
         "Estrutura e Hives do Windows Registry",
         "Investigação Digital e Evidência Digital",
         "Pesquisa de Evidências e Reconstrução de Eventos",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Investigação Digital e Evidência Digital",
@@ -4853,6 +6031,8 @@
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
@@ -4913,6 +6093,7 @@
         "Ferramentas de Análise e Extração do Registry",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Salvaguarda e Monitorização do Registry",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Tipos de Dados e Associação de Ficheiros no Registry"
       ],
@@ -4971,6 +6152,8 @@
         "Endianness e Ordem de Armazenamento",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -5030,10 +6213,13 @@
         "Fases da Investigação Forense Digital",
         "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
         "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
         "LastActivityView e Reconstituição Temporal Live",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Salvaguarda e Monitorização do Registry",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -5141,6 +6327,7 @@
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "LastActivityView e Reconstituição Temporal Live",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento"
       ],
       "cross_uc_links": [],
@@ -5242,7 +6429,8 @@
         "Gestão e Manipulação de VSS (CLI, PowerShell e Permissões)",
         "LastActivityView e Reconstituição Temporal Live",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
-        "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração"
+        "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
@@ -5417,6 +6605,7 @@
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -5483,6 +6672,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE"
       ],
       "cross_uc_links": [
@@ -5683,7 +6874,9 @@
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados",
-        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
+        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Código de Ética na Investigação Forense Digital (ISFCE)",
@@ -5909,6 +7102,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
@@ -5981,6 +7176,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Taxonomia dos Artefactos de Execução no Windows"
       ],
@@ -6043,6 +7240,8 @@
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
@@ -6100,6 +7299,7 @@
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Princípios e Rota do Manuseamento de Evidência Digital",
         "Recuperação de Clipboard e Sincronização na Timeline",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Windows Activity Timeline - Arquitetura e Base SQLite"
       ],
@@ -6151,6 +7351,7 @@
         "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
         "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Windows Activity Timeline - Arquitetura e Base SQLite"
       ],
@@ -6220,6 +7421,7 @@
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Recuperação de Clipboard e Sincronização na Timeline",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
         "Windows Activity Timeline - Arquitetura e Base SQLite"
@@ -6285,6 +7487,7 @@
         "Recuperação de Clipboard e Sincronização na Timeline",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
@@ -6346,6 +7549,8 @@
         "Organização de Estruturas de Dados em Binário",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
@@ -6465,6 +7670,7 @@
         "Ficha Prática e Questionário - Shell, Atividade e Matriz Forense",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Organização de Estruturas de Dados em Binário",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
         "Sistemas de Numeração e Conversão entre Bases"
       ],
       "cross_uc_links": [
@@ -6583,6 +7789,7 @@
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Mecanismos de Compatibilidade no Windows (WOW64, Shims, PCA, ShimCache e AmCache)",
         "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
       ],
       "cross_uc_links": [
@@ -6785,6 +7992,7 @@
         "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
         "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)"
       ],
@@ -6890,7 +8098,9 @@
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
@@ -6948,7 +8158,9 @@
         "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
@@ -7051,6 +8263,8 @@
         "Cheat Sheet - Administração de Sistemas e Controlo de Acessos",
         "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
@@ -7110,7 +8324,9 @@
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Gestão de Ativos (Asset Management) e Políticas de Armazenamento Amovível (VeraCrypt)",
         "Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)",
-        "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)"
+        "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB"
@@ -7369,7 +8585,8 @@
         "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Educação de Utilizadores, Phishing, Spear-Phishing e Reforço Positivo",
         "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
-        "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos"
+        "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -7507,7 +8724,9 @@
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
-        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -7557,7 +8776,9 @@
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
         "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
-        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)"
+        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -7651,7 +8872,11 @@
         "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
-        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 2
@@ -7703,7 +8928,8 @@
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
-        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 3
@@ -7765,7 +8991,9 @@
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Exercícios Práticos - Integridade de Dados e Hashes",
@@ -7828,6 +9056,7 @@
         "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
       "cross_uc_links": [
@@ -7880,7 +9109,8 @@
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
-        "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos"
+        "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Exercícios Práticos - Integridade de Dados e Hashes",
@@ -7937,6 +9167,7 @@
         "Contingência de Credenciais (Cantor Fitzgerald) e Perguntas de Segurança (Sarah Palin)",
         "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)"
       ],
       "cross_uc_links": [],
@@ -8210,6 +9441,7 @@
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
@@ -8323,6 +9555,7 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
       ],
@@ -8384,6 +9617,7 @@
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
@@ -8445,6 +9679,8 @@
         "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
       ],
@@ -8497,6 +9733,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
       ],
@@ -8551,7 +9789,9 @@
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "00 AFD1",
@@ -8609,7 +9849,9 @@
         "Ferramentas Gráficas de Análise de ADS e Caso de Estudo WastedLocker",
         "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
         "Pesquisa de Evidências e Reconstrução de Eventos",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -8709,7 +9951,9 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Pesquisa de Evidências e Reconstrução de Eventos"
@@ -8763,7 +10007,9 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Licenciamento de Software, Fugas em Partilha de Dados (SAS Tokens) e Falhas de Redação",
         "Questionário de Consolidação - YARA, MOTW e Strings",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "00 AFD1",
@@ -8823,6 +10069,8 @@
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Questionário de Consolidação - YARA, MOTW e Strings",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
       ],
       "cross_uc_links": [
@@ -9102,6 +10350,9 @@
         "Capítulo 4 - Logs",
         "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa"
       ],
       "cross_uc_links": [],
@@ -9149,6 +10400,7 @@
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos"
       ],
       "cross_uc_links": [],
@@ -9192,7 +10444,11 @@
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
         "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -9278,7 +10534,9 @@
         "Ataques ao DNS e Abuso por Malware",
         "Capítulo 4 - Logs",
         "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
-        "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)"
+        "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -9321,6 +10579,7 @@
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
         "Salvaguarda e Monitorização do Registry",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa"
       ],
@@ -9371,7 +10630,11 @@
         "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
         "Monitorização Avançada com Sysmon (Sysinternals)",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -9410,7 +10673,8 @@
       ],
       "in_links": [
         "Capítulo 4 - Logs",
-        "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)"
+        "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 2
@@ -9451,7 +10715,8 @@
         "Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)",
         "Capítulo 4 - Logs",
         "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
-        "Serviço Delivery Optimization"
+        "Serviço Delivery Optimization",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 2
@@ -9499,7 +10764,8 @@
         "Correção - Exame Normal 2024.01.12 (D+PL)",
         "Correção - Prova Teórica 2024.11.25 (Diurno)",
         "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
-        "Monitorização Avançada com Sysmon (Sysinternals)"
+        "Monitorização Avançada com Sysmon (Sysinternals)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -10324,7 +11590,9 @@
       ],
       "in_links": [
         "00 ASSI",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
@@ -10380,7 +11648,237 @@
       ],
       "in_links": [
         "00 ASSI",
-        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)"
+      ],
+      "cross_uc_links": [
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
+      ]
+    },
+    {
+      "id": "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+      "title": "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+      "path": "ASSI/Exames Anteriores/Simulado 3 - Prova Teórica ASSI (Capítulos 1-4).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 3 ASSI",
+        "Prova Modelo 3 ASSI"
+      ],
+      "summary": "Duração sugerida: 60 min · Âmbito: Capítulos 1 a 4 (1.ª Prova Teórica — Foco Forense & Armadilhas)",
+      "out_links": [
+        "00 ASSI",
+        "Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Artefacto Forense UserAssist",
+        "Artefacto Forense do Bloco de Notas (Notepad Windows 11)",
+        "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
+        "Codificação uLEB128 em Estruturas de Dados do Windows",
+        "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
+        "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
+        "Logs ETL e Caso de Estudo Delivery Optimization (IP Externo)",
+        "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
+        "PKfail - Vulnerabilidade do UEFI Secure Boot",
+        "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
+        "Serviço BITS",
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Smishing, Estações SMS Blaster (Downgrade 2G) e Quishing (Códigos QR)",
+        "Taxonomia dos Artefactos de Execução no Windows",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex",
+        "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+      "title": "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+      "path": "ASSI/Exames Anteriores/Simulado 4 - Prova Teórica ASSI (Capítulos 1-4).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 4 ASSI",
+        "Prova Modelo 4 ASSI"
+      ],
+      "summary": "Duração sugerida: 60 min · Âmbito: Capítulos 1 a 4 (1.ª Prova Teórica — Rasteiras, Correlação & Comandos CLI)",
+      "out_links": [
+        "00 ASSI",
+        "Alternate Data Streams (ADS) no NTFS - Arquitetura, Manipulação em CMD e PowerShell",
+        "Análise Forense do SRUM e Ferramentas Nativas (powercfg)",
+        "Artefactos Forenses de Dispositivos USB",
+        "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
+        "Ataques Físicos em Viagens - Evil Maid (FlowCloud) e Burner Phones",
+        "Conceito de Strings e Comando strings em Unix-Linux",
+        "Cracking e Auditoria de Passwords com Hashcat (Hashcat 101 e Máscaras)",
+        "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
+        "Deteção Forense de PowerShell e Persistência (Task Scheduler) em EVTX",
+        "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
+        "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
+        "Extração da AmCache e Comparação Forense com a ShimCache",
+        "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
+        "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
+        "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
+        "Gestão e Manipulação de VSS (CLI, PowerShell e Permissões)",
+        "Jump Lists - Arquitetura, AppIDs e Carving",
+        "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
+        "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
+        "Monitorização Avançada com Sysmon (Sysinternals)",
+        "Segurança de Passwords, Paradigma xkcd e Diretrizes NIST (2003 vs SP 800-63-4)",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
+        "Taxonomia dos Artefactos de Execução no Windows",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Volume Shadow Service (VSS) - Arquitetura e Funcionamento",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+      "title": "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+      "path": "ASSI/Exames Anteriores/Simulado 5 - Prova Teórica ASSI (Capítulos 1-4).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 5 ASSI",
+        "Prova Modelo 5 ASSI"
+      ],
+      "summary": "Duração sugerida: 60 min · Âmbito: Capítulos 1 a 4 (1.ª Prova Teórica — Revisão Integral com Rasteiras)",
+      "out_links": [
+        "00 ASSI",
+        "Aplicações UWP (Universal Windows Platform) - Visão Geral",
+        "Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)",
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
+        "Artefactos Forenses de Execução e Persistência no Registry",
+        "Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 - WebAuthn e CTAP)",
+        "Estrutura e Hives do Windows Registry",
+        "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
+        "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
+        "Falhas de Autenticação por SMS - Protocolo SS7, SIM-Jacking, Vishing e StingRay",
+        "Ferramentas Nativas e CLI para EVTX (WEVTUtil, psloglist e PowerShell)",
+        "Ficheiros LNK (Shell Links) - Metadados e Formato Binário",
+        "Gestores de Passwords (Cloud vs KeePassXC), KeeShare e Copy-Paste Hijacking",
+        "Jump Lists - Arquitetura, AppIDs e Carving",
+        "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
+        "Mark of the Web (MOTW) e Zone.Identifier - Formato, Zonas URLZONE e Verbosidade dos Browsers",
+        "Memory Dumps (.dmp) e Windows Error Reporting (WER)",
+        "Recuperação de Clipboard e Sincronização na Timeline",
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "UWP - Artefactos Forenses e Estrutura de Dados",
+        "Windows Activity Timeline - Arquitetura e Base SQLite",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "Windows Search",
+        "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
+      ],
+      "cross_uc_links": [
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
+      ]
+    },
+    {
+      "id": "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
+      "title": "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
+      "path": "ASSI/Exames Anteriores/Simulado 6 - Prova Teórica ASSI (Capítulos 1-4).md",
+      "uc": "ASSI",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "assi",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 6 ASSI",
+        "Prova Modelo 6 ASSI"
+      ],
+      "summary": "Duração sugerida: 60 min · Âmbito: Capítulos 1 a 4 (1.ª Prova Teórica — Simulação Final Pré-Exame)",
+      "out_links": [
+        "00 ASSI",
+        "Alternate Data Streams (ADS) no NTFS - Arquitetura, Manipulação em CMD e PowerShell",
+        "Armazenamento Seguro de Passwords (Salting e Key Stretching) e Casos RockYou e LastPass",
+        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
+        "Artefacto Forense ShellBags",
+        "Artefacto Forense UserAssist",
+        "Artefacto Forense do Bloco de Notas (Notepad Windows 11)",
+        "Artefactos Forenses de Dispositivos USB",
+        "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
+        "Caches de Ícones e Miniaturas (IconCache e Thumbcache)",
+        "Conceito de Strings e Comando strings em Unix-Linux",
+        "Decommissioning de Equipamentos, Destruição de Papel (P-1 a P-7) e Enquadramento Legal UE",
+        "Entropia de Passwords e Entropia de Ficheiros (ent e Detect It Easy)",
+        "Eric Zimmerman bstrings - Parâmetros, Expressões Regulares e Exercícios",
+        "Estrutura e Hives do Windows Registry",
+        "Exceções à MOTW (Ficheiros Compactados, 7-Zip, certutil LOLBin) e Microsoft Defender SmartScreen",
+        "Execução e Compilação no YARA (yara e yarac), Casos Reais (UPX, WannaCry) e LLMs",
+        "Extração da AmCache e Comparação Forense com a ShimCache",
+        "Extração e Análise Offline de EVTX (evtx_dump, jq, FullEventLogView e EvtxECmd)",
+        "Ferramentas de Análise e Extração do Registry",
+        "Limite do bcrypt (Okta Bypass), Credential Stuffing e Caso FortiBleed",
+        "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
+        "Processos e linha de comandos no Windows",
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Threat Hunting em EVTX - Regras SIGMA, APT-Hunter, Chainsaw e Hayabusa",
+        "Tipos de Dados e Associação de Ficheiros no Registry",
+        "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)",
+        "Windows Event Log - Arquitetura, Retenção e Event IDs Críticos",
+        "YARA-X (Reimplementação em Rust) e Ferramenta CLI yr",
+        "svchost.exe"
+      ],
+      "in_links": [
+        "00 ASSI",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
@@ -11670,7 +13168,9 @@
         "Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)",
         "Questionário de Consolidação - Administração de Sistemas e Controlo de Acessos",
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
-        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)"
+        "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
       "cross_uc_links": [
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
@@ -11686,7 +13186,8 @@
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)"
       ],
       "relevancia_por_uc": {
-        "ASSI": 4
+        "ASSI": 4,
+        "AFD1": 5
       }
     },
     {
@@ -11754,7 +13255,8 @@
         "UEFI Secure Boot"
       ],
       "relevancia_por_uc": {
-        "ASSI": 3
+        "ASSI": 3,
+        "AFD1": 3
       }
     },
     {
@@ -11854,7 +13356,9 @@
         "00 Comum",
         "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
         "Capítulo 2 - Criptografia Aplicada",
+        "Capítulo 5 - Análise Forense com Autopsy",
         "Criptografia Assimétrica - Princípios, Diffie-Hellman, ECC e Algoritmo RSA",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
         "Preservação do Sistema e Integridade de Dados",
         "TBL 2 - Fundamentos de Criptografia"
       ],
@@ -11867,7 +13371,10 @@
         "Preservação do Sistema e Integridade de Dados",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
         "TBL 2 - Fundamentos de Criptografia"
-      ]
+      ],
+      "relevancia_por_uc": {
+        "AFD1": 5
+      }
     },
     {
       "id": "Gestão de Vulnerabilidades, CVE e Sistemas de Pontuação (CVSS e CWE)",
@@ -11997,6 +13504,7 @@
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses",
         "Capítulo 3 - Organização de Dados",
+        "Capítulo 5 - Análise Forense com Autopsy",
         "Cheat Sheet - Organização de Dados, Codificações e Timestamps",
         "Cheat Sheet - Registry e Forense",
         "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
@@ -12007,10 +13515,13 @@
         "Estrutura Interna e Algoritmo de Hashing do Prefetch",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
         "Organização de Estruturas de Dados em Binário",
         "Registry em Aplicações Modernas (MSIX e Helium)",
         "Salvaguarda e Monitorização do Registry",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "UWP - Artefactos Forenses e Estrutura de Dados",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "Windows Search"
@@ -12034,7 +13545,8 @@
         "Windows Search"
       ],
       "relevancia_por_uc": {
-        "ASSI": 5
+        "ASSI": 5,
+        "AFD1": 5
       }
     },
     {

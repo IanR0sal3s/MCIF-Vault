@@ -6,6 +6,7 @@ uc: Análise Forense Digital I
 sigla_uc: AFD1
 capitulo: 1
 bloco: 2
+relevancia_exame: 5
 fonte_aula: MCIF – Digital Forensic Analysis 1 - Investigation Method.pdf; Extras Moodle (Matriz Operacional)
 tags:
   - afd1
@@ -20,6 +21,7 @@ aliases:
   - Digital Crime Scene Investigation Methodology
   - Matriz Operacional Forense
 atualizado: 2026-11-29
+custom-width: 66
 ---
 
 # Fases da Investigação Forense Digital

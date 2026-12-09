@@ -1,6 +1,7 @@
 ---
 title: Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)
 tipo: conceito
+relevancia_exame_afd1: 5
 mestrado: Cibersegurança e Informática Forense
 sigla_uc: COMUM
 ucs_relacionadas:

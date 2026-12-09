@@ -62,4 +62,5 @@ flowchart LR
 
 ## Ligações Transversais
 - **Anterior:** [[Capítulo 3 - Organização de Dados]]
+- **Seguinte:** [[Capítulo 5 - Análise Forense com Autopsy]]
 - **Relacionado (Cap. 2):** [[Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers]]

@@ -6,6 +6,7 @@ uc: Análise Forense Digital I
 sigla_uc: AFD1
 capitulo: 4
 bloco: 1
+relevancia_exame: 5
 tags:
   - afd1
   - forense

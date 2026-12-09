@@ -2,6 +2,7 @@
 title: Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)
 tipo: conceito
 relevancia_exame_assi: 4
+relevancia_exame_afd1: 5
 mestrado: Cibersegurança e Informática Forense
 uc: Transversal (AFD1 e ASSI)
 sigla_uc: COMUM

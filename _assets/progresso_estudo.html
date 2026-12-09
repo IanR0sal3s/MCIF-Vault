@@ -92,6 +92,21 @@
     }
     .rel-star { color: #d97706; }
     @media (prefers-color-scheme: dark) { .rel-star { color: #fbbf24; opacity: 0.85; } }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 1000; }
+    .modal-backdrop.open { display: flex; }
+    .modal-box { background: var(--card); border: 1px solid var(--border); border-radius: 14px; max-width: 520px; width: 100%; padding: 18px 20px; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25); }
+    .modal-box h2 { margin: 0 0 6px; font-size: 16px; }
+    .modal-box .sub { margin-bottom: 12px; }
+    .merge-opt { display: flex; align-items: flex-start; gap: 10px; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; cursor: pointer; background: var(--bg); }
+    .merge-opt:hover { border-color: var(--primary); }
+    .merge-opt input[type="radio"] { margin-top: 3px; flex-shrink: 0; }
+    .merge-opt-title { font-weight: 600; font-size: 13px; }
+    .merge-opt-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .merge-summary { font-size: 12px; background: var(--chip); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; margin: 10px 0 14px; color: var(--muted); }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
+    .btn-primary { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    .toast { position: fixed; bottom: 18px; right: 18px; background: var(--card); color: var(--text); border: 1px solid var(--primary); border-radius: 10px; padding: 10px 14px; font-size: 13px; box-shadow: 0 10px 25px rgba(0,0,0,0.18); display: none; z-index: 1100; }
+    .toast.show { display: block; }
   </style>
 </head>
 <body>
@@ -157,16 +172,51 @@
     </div>
   </div>
 
+  <div id="importModal" class="modal-backdrop" onclick="if(event.target===this) closeImportModal()">
+    <div class="modal-box">
+      <h2>Importar Progresso de Estudo</h2>
+      <p class="sub" id="importModalSub">Já existe progresso guardado nesta máquina. Escolhe como combinar com o ficheiro importado:</p>
+      <div id="importSummary" class="merge-summary"></div>
+      <label class="merge-opt">
+        <input type="radio" name="mergeMode" value="MERGE_MAX" checked onchange="updateImportPreview()" />
+        <div>
+          <div class="merge-opt-title">Fundir — Manter o maior progresso (Recomendado)</div>
+          <div class="merge-opt-desc">Nunca regride notas já marcadas nesta máquina nem no ficheiro (<code>Dominado &gt; Mais ou menos &gt; Por estudar</code>) e une os materiais de apoio vistos.</div>
+        </div>
+      </label>
+      <label class="merge-opt">
+        <input type="radio" name="mergeMode" value="MERGE_NEWEST" onchange="updateImportPreview()" />
+        <div>
+          <div class="merge-opt-title">Fundir — Preferir alteração mais recente</div>
+          <div class="merge-opt-desc">Usa a data da última edição de cada nota quando disponível (ficheiros v3); se faltar data, mantém o maior progresso.</div>
+        </div>
+      </label>
+      <label class="merge-opt">
+        <input type="radio" name="mergeMode" value="REPLACE" onchange="updateImportPreview()" />
+        <div>
+          <div class="merge-opt-title">Substituir tudo (Sobrescrever progresso local)</div>
+          <div class="merge-opt-desc">Apaga o estado desta máquina e adota exatamente o conteúdo do ficheiro JSON importado.</div>
+        </div>
+      </label>
+      <div class="modal-actions">
+        <button onclick="closeImportModal()">Cancelar</button>
+        <button class="btn-primary" onclick="confirmImport()">Aplicar Importação</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+
   <script src="../_index/vault_catalog.js"></script>
   <script>
     const STORAGE_KEY = 'mcif_study_progress_v1';
     const VISITED_KEY = 'mcif_study_visited_v1';
+    const UPDATED_KEY = 'mcif_study_updated_v1';
     const VAULT_NAME = 'MCIF-Vault';
     const SUPPORT_TYPES = new Set(['exercicio', 'cheatsheet']);
     const REL_TITLES = {
-      5: 'Relevância 5/5 · Crítica (recorrente em provas anteriores)',
-      4: 'Relevância 4/5 · Alta (evidência direta em prova)',
-      3: 'Relevância 3/5 · Média (apoio / educated guess)',
+      5: 'Relevância 5/5 · Crítica (tema central / recorrente em exame)',
+      4: 'Relevância 4/5 · Alta (evidência direta ou elevada probabilidade em exame)',
+      3: 'Relevância 3/5 · Média (apoio / complementar)',
       2: 'Relevância 2/5 · Baixa',
       1: 'Relevância 1/5 · Residual'
     };
@@ -236,11 +286,14 @@
 
     let progress = {};
     let visited = {};
+    let updatedAt = {};
     try {
       progress = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
       visited = JSON.parse(localStorage.getItem(VISITED_KEY) || '{}');
+      updatedAt = JSON.parse(localStorage.getItem(UPDATED_KEY) || '{}');
       let pChanged = migrateProgressPaths(progress);
       let vChanged = migrateProgressPaths(visited);
+      let uChanged = migrateProgressPaths(updatedAt);
       // Migrar eventuais estados antigos de material de apoio para visited
       for (const n of rawNotes) {
         if (isSupportMaterial(n) && progress[n.path] !== undefined) {
@@ -251,7 +304,8 @@
       }
       if (pChanged) localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
       if (vChanged) localStorage.setItem(VISITED_KEY, JSON.stringify(visited));
-    } catch (_) { progress = {}; visited = {}; }
+      if (uChanged) localStorage.setItem(UPDATED_KEY, JSON.stringify(updatedAt));
+    } catch (_) { progress = {}; visited = {}; updatedAt = {}; }
 
     // Caminho atual selecionado na árvore: [] = raiz, ['AFD1'], ['AFD1', 'Capítulo 01...'], etc.
     let currentPath = [];
@@ -323,14 +377,18 @@
     function setState(path, val) {
       if (val === 0) delete progress[path];
       else progress[path] = val;
+      updatedAt[path] = Date.now();
       localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+      localStorage.setItem(UPDATED_KEY, JSON.stringify(updatedAt));
       renderAll();
     }
 
     function toggleVisited(path) {
       if (visited[path]) delete visited[path];
       else visited[path] = 1;
+      updatedAt[path] = Date.now();
       localStorage.setItem(VISITED_KEY, JSON.stringify(visited));
+      localStorage.setItem(UPDATED_KEY, JSON.stringify(updatedAt));
       renderAll();
     }
 
@@ -588,13 +646,138 @@
       renderMain();
     }
 
+    let pendingImport = null;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove('show'), 4200);
+    }
+
     function exportProgress() {
-      const payload = { version: 2, progress, visited };
+      const payload = { version: 3, exportedAt: new Date().toISOString(), progress, visited, updatedAt };
       const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
       a.download = 'mcif_progresso_estudo.json';
       a.click();
+    }
+
+    function computeMergedState(mode, incoming) {
+      const nextP = {};
+      const nextV = {};
+      const nextU = {};
+      const allPKeys = new Set([...Object.keys(progress), ...Object.keys(incoming.progress)]);
+      const allVKeys = new Set([...Object.keys(visited), ...Object.keys(incoming.visited)]);
+      let addedOrPromoted = 0, keptLocal = 0, downgraded = 0, supportAdded = 0;
+
+      if (mode === 'REPLACE') {
+        for (const [k, v] of Object.entries(incoming.progress)) { if (v > 0) nextP[k] = v; }
+        for (const [k, v] of Object.entries(incoming.visited)) { if (v) nextV[k] = 1; }
+        for (const [k, v] of Object.entries(incoming.updatedAt)) { nextU[k] = v; }
+        for (const k of allPKeys) {
+          const lv = progress[k] || 0, iv = incoming.progress[k] || 0;
+          if (iv > lv) addedOrPromoted++;
+          else if (iv < lv) downgraded++;
+        }
+        return { nextP, nextV, nextU, addedOrPromoted, keptLocal, downgraded, supportAdded: Object.keys(nextV).length };
+      }
+
+      for (const k of allPKeys) {
+        const lv = progress[k] || 0;
+        const iv = incoming.progress[k] || 0;
+        const lu = updatedAt[k] || 0;
+        const iu = incoming.updatedAt[k] || 0;
+        let chosen = lv;
+        let chosenU = Math.max(lu, iu);
+
+        if (mode === 'MERGE_NEWEST' && lu > 0 && iu > 0) {
+          if (iu > lu) {
+            chosen = iv;
+            chosenU = iu;
+            if (iv > lv) addedOrPromoted++;
+            else if (iv < lv) downgraded++;
+          } else {
+            chosen = lv;
+            chosenU = lu;
+            if (lv !== iv) keptLocal++;
+          }
+        } else {
+          // MERGE_MAX (ou fallback quando falta timestamp)
+          chosen = Math.max(lv, iv);
+          if (iv > lv) addedOrPromoted++;
+          else if (lv > iv) keptLocal++;
+        }
+
+        if (chosen > 0) nextP[k] = chosen;
+        if (chosenU > 0) nextU[k] = chosenU;
+      }
+
+      for (const k of allVKeys) {
+        const lv = visited[k] ? 1 : 0;
+        const iv = incoming.visited[k] ? 1 : 0;
+        const lu = updatedAt[k] || 0;
+        const iu = incoming.updatedAt[k] || 0;
+        let chosen = (lv || iv) ? 1 : 0;
+        if (mode === 'MERGE_NEWEST' && lu > 0 && iu > 0) {
+          chosen = iu > lu ? iv : lv;
+        }
+        if (chosen) {
+          nextV[k] = 1;
+          if (!lv && iv) supportAdded++;
+        }
+        const mu = Math.max(lu, iu);
+        if (mu > 0) nextU[k] = mu;
+      }
+
+      return { nextP, nextV, nextU, addedOrPromoted, keptLocal, downgraded, supportAdded };
+    }
+
+    function updateImportPreview() {
+      if (!pendingImport) return;
+      const mode = document.querySelector('input[name="mergeMode"]:checked').value;
+      const res = computeMergedState(mode, pendingImport);
+      const localCount = Object.keys(progress).length;
+      const impCount = Object.keys(pendingImport.progress).length;
+      const parts = [
+        `Local: <strong>${localCount}</strong> notas · Ficheiro: <strong>${impCount}</strong> notas`,
+        `Resultado: <strong>${Object.keys(res.nextP).length}</strong> notas marcadas`
+      ];
+      const details = [];
+      if (res.addedOrPromoted) details.push(`+${res.addedOrPromoted} novas/promovidas do ficheiro`);
+      if (res.keptLocal) details.push(`${res.keptLocal} preservadas desta máquina`);
+      if (res.downgraded) details.push(`${res.downgraded} alteradas para estado inferior`);
+      if (res.supportAdded && mode !== 'REPLACE') details.push(`+${res.supportAdded} apoios vistos`);
+      document.getElementById('importSummary').innerHTML =
+        parts.join(' &rarr; ') + (details.length ? `<br/>${details.join(' · ')}` : '<br/>Sem diferenças entre o progresso local e o ficheiro.');
+    }
+
+    function closeImportModal() {
+      pendingImport = null;
+      document.getElementById('importModal').classList.remove('open');
+    }
+
+    function applyImportedData(mode, incoming) {
+      const res = computeMergedState(mode, incoming);
+      progress = res.nextP;
+      visited = res.nextV;
+      updatedAt = res.nextU;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+      localStorage.setItem(VISITED_KEY, JSON.stringify(visited));
+      localStorage.setItem(UPDATED_KEY, JSON.stringify(updatedAt));
+      renderAll();
+      const label = mode === 'REPLACE' ? 'Progresso substituído' : 'Progresso fundido sem perdas';
+      showToast(`${label}: ${Object.keys(progress).length} notas marcadas (${res.addedOrPromoted} novas/promovidas, ${res.keptLocal} locais mantidas).`);
+    }
+
+    function confirmImport() {
+      if (!pendingImport) return;
+      const mode = document.querySelector('input[name="mergeMode"]:checked').value;
+      const incoming = pendingImport;
+      closeImportModal();
+      applyImportedData(mode, incoming);
     }
 
     function importProgress(ev) {
@@ -604,20 +787,39 @@
       reader.onload = () => {
         try {
           const parsed = JSON.parse(reader.result);
-          if (parsed && parsed.version === 2 && typeof parsed.progress === 'object') {
-            progress = parsed.progress || {};
-            visited = parsed.visited || {};
+          let impP = {}, impV = {}, impU = {};
+          if (parsed && (parsed.version === 2 || parsed.version === 3) && typeof parsed.progress === 'object') {
+            impP = { ...(parsed.progress || {}) };
+            impV = { ...(parsed.visited || {}) };
+            impU = { ...(parsed.updatedAt || {}) };
+          } else if (parsed && typeof parsed === 'object') {
+            impP = { ...parsed };
           } else {
-            progress = parsed || {};
-            visited = {};
+            throw new Error('Formato inválido');
           }
-          migrateProgressPaths(progress);
-          migrateProgressPaths(visited);
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
-          localStorage.setItem(VISITED_KEY, JSON.stringify(visited));
-          renderAll();
+          migrateProgressPaths(impP);
+          migrateProgressPaths(impV);
+          migrateProgressPaths(impU);
+          // Limpar eventuais entradas de material de apoio no progress importado
+          for (const n of rawNotes) {
+            if (isSupportMaterial(n) && impP[n.path] !== undefined) {
+              if (impP[n.path] > 0) impV[n.path] = 1;
+              delete impP[n.path];
+            }
+          }
+          const incoming = { progress: impP, visited: impV, updatedAt: impU };
+          const hasLocal = Object.keys(progress).length > 0 || Object.keys(visited).length > 0;
+          if (!hasLocal) {
+            applyImportedData('MERGE_MAX', incoming);
+          } else {
+            pendingImport = incoming;
+            document.querySelector('input[name="mergeMode"][value="MERGE_MAX"]').checked = true;
+            updateImportPreview();
+            document.getElementById('importModal').classList.add('open');
+          }
         }
         catch (e) { alert('Ficheiro JSON inválido.'); }
+        finally { ev.target.value = ''; }
       };
       reader.readAsText(file);
     }
@@ -626,8 +828,10 @@
       if (confirm('Tens a certeza que queres reiniciar todo o teu progresso local?')) {
         progress = {};
         visited = {};
+        updatedAt = {};
         localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
         localStorage.setItem(VISITED_KEY, JSON.stringify(visited));
+        localStorage.setItem(UPDATED_KEY, JSON.stringify(updatedAt));
         renderAll();
       }
     }
