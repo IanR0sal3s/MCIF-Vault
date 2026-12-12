@@ -25,6 +25,7 @@ aliases:
   - Pasta Recent
   - LECmd
 atualizado: 2026-10-07
+custom-width: 100
 ---
 
 # Ficheiros LNK (Shell Links) — Metadados e Formato Binário

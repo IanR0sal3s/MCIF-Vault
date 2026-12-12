@@ -20,6 +20,7 @@ aliases:
   - Post-Mortem Analysis
   - Análise Live vs Post-Mortem
 atualizado: 2026-11-11
+custom-width: 100
 ---
 
 # Investigação Forense Digital — Análise Live vs. Post-Mortem

@@ -16,6 +16,7 @@ tags:
   - lba
   - bios
 atualizado: 2026-11-16
+custom-width: 100
 ---
 
 # Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)

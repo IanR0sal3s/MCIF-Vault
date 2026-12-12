@@ -20,6 +20,7 @@ aliases:
   - Digital Investigation
   - Digital Evidence
 atualizado: 2026-11-11
+custom-width: 100
 ---
 
 # Investigação Digital e Evidência Digital

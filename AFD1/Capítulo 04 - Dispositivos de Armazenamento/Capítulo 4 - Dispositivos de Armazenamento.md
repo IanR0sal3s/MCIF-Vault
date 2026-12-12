@@ -5,7 +5,7 @@ mestrado: Cibersegurança e Informática Forense
 uc: Análise Forense Digital I
 sigla_uc: AFD1
 capitulo: 4
-fonte_aula: "Module 04.1 – Hard Drive Technology.pdf; Module 04.2 – Solid State Drive Technology.pdf"
+fonte_aula: Module 04.1 – Hard Drive Technology.pdf; Module 04.2 – Solid State Drive Technology.pdf
 tags:
   - moc
   - afd1
@@ -20,6 +20,7 @@ aliases:
   - Storage Devices
   - Dispositivos de Armazenamento
 atualizado: 2026-11-16
+custom-width: 100
 ---
 
 # Capítulo 4 — Dispositivos de Armazenamento (*Storage Devices*)

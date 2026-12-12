@@ -25,6 +25,7 @@ aliases:
   - Information Analysis Layers
   - Block Size vs Sector Size
 atualizado: 2026-11-11
+custom-width: 100
 ---
 
 # Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração

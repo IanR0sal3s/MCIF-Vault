@@ -57,11 +57,12 @@ custom-width: 100
 
 #### Coluna Direita
 **Codificação de Caracteres:**
+
 | Padrão | Largura | Endian? | Notas / Ex. (`"Olá"`) |
 | :--- | :---: | :---: | :--- |
 | **ASCII** | 7 b (128) | Não | 1 B; `0x20`=' ', `0x30`=0, `0x41`=A |
 | **Latin-1** | 8 b (256) | Não | 1 B; `'á'` = **`E1`** |
-| **UTF-8** | **1–4 B** | **Não** | Compat. ASCII; *nix/Web; `'á'` = **`C3 A1`** |
+| **UTF-8** | **1–4 B** | **Não** | Compat. ASCII; Unix/Linux/Web; `'á'` = **`C3 A1`** |
 | **UTF-16** | **2 ou 4 B** | **Sim** | Win/Java; LE: `4F 00 6C 00 E1 00` |
 | **UTF-32** | 4 B fixos | Sim | 32 bits fixos por char |
 
@@ -88,12 +89,16 @@ custom-width: 100
 * **Chrome (`History`):** `SELECT datetime((visit_time/1000000)-11644473600,'unixepoch'), urls.url, urls.title FROM urls, visits WHERE urls.id=visits.url;`
 
 **Fuso Horário Windows / Autopsy:**
+
 $$\text{UTC} = \text{Hora Local} + \text{ActiveTimeBias}$$
+
 *Ex.:* `Bias = +360 min` (6h): `14:30 local` = **`20:30 UTC`** -> configurar **`UTC-6`**.
 
 #### Coluna Direita
 **Conversão `CHS -> LBA`:**
+
 $$\text{LBA} = (C \times \max_H + H) \times \max_S + (S - 1)$$
+
 *(Porquê `S - 1`? **$C$ e $H$ começam em `0`**, mas **$S$ começa em `1`**).*
 
 **Mapa de 1 Entrada `MBR` (`16 B`, ex. 1.ª em `0x1BE`):**
@@ -309,6 +314,7 @@ $$\text{LBA} = (C \times \max_H + H) \times \max_S + (S - 1)$$
 
 #### Coluna Esquerda
 **Fluxo de Arranque do Windows:**
+
 ```text
 BIOS/MBR ou UEFI/ESP
   -> Bootmgr.exe -> BCD
@@ -421,6 +427,7 @@ BIOS/MBR ou UEFI/ESP
 
 #### Coluna Direita
 **Comparativo Ferramentas GUI de Aquisição:**
+
 | Ferramenta | SO | Lógica SSD | Notas Críticas de Exame |
 | :--- | :---: | :---: | :--- |
 | **Guymager** | Lin (OS) | **Não** | **Recomendada Linux** (+ rápida); `RAW/EWF/AFF`. Editar **só `/etc/guymager/local.cfg`** (NUNCA `guymager.cfg`!). |
@@ -441,6 +448,7 @@ BIOS/MBR ou UEFI/ESP
 
 #### Coluna Esquerda
 **1. Hashes & Integridade:**
+
 ```bash
 sha256sum * > SHA256.txt      # gerar manifestos
 sha256sum -c SHA256.txt       # verificar integridade
@@ -448,6 +456,7 @@ echo -n "Miguel" | sha256sum  # -n obrigatório (sem \n)!
 ```
 
 **2. Aquisição `dcfldd`:**
+
 ```bash
 dcfldd if=/dev/sdb of=img.dd bs=512 \
   hash=md5,sha256 hashwindow=1G \
@@ -465,6 +474,7 @@ dcfldd if=/dev/sdb of=img.dd bs=512 \
 * `ewfexport -f raw img.E??` (converte) · `ewfrecover` (recupera)
 
 **4. Montar EWF (2 Opções):**
+
 ```bash
 # Opção A (sudo — expõe $MFT e ADS no NTFS)
 sudo ewfmount img.E?? /mnt/raw
@@ -480,6 +490,7 @@ udisksctl mount -b /dev/loop0p1
 
 #### Coluna Direita
 **5. Áreas Ocultas `HPA` / `DCO` (`hdparm`) & Saúde:**
+
 ```bash
 # Ver HPA (ou nos logs de arranque)
 sudo hdparm -N /dev/sdX
@@ -497,6 +508,7 @@ smartctl -a /dev/sdX
 ```
 
 **6. Inspeção & Recuperação de Partições / Volumes:**
+
 ```bash
 # Extrair setor 0 (MBR) em hexadecimal
 dd if=disco.dd bs=512 skip=0 count=1 | xxd
@@ -513,6 +525,7 @@ testdisk
 ```
 
 **7. Linux `LVM` (`lvm2` — 3 Fases + Expandir):**
+
 ```bash
 pvcreate / pvscan / pvdisplay    # Fase 1: Physical Volumes
 vgcreate / vgdisplay             # Fase 2: Volume Group
@@ -521,6 +534,7 @@ lvextend                         # Expandir Logical Volume
 ```
 
 **8. Autopsy (Ubuntu Snap):**
+
 ```bash
 sudo snap install autopsy
 # Local: sudo snap install --dangerous autopsy.snap

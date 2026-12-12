@@ -7,7 +7,7 @@ sigla_uc: AFD1
 capitulo: 7
 bloco: 2
 relevancia_exame: 5
-fonte_aula: "07-particoes-MCIF.pdf (slides 15–21)"
+fonte_aula: 07-particoes-MCIF.pdf (slides 15–21)
 tags:
   - afd1
   - forense
@@ -23,6 +23,7 @@ aliases:
   - DOS Partitions
   - Partições Estendidas MBR
 atualizado: 2026-12-09
+custom-width: 100
 ---
 
 # Partições DOS (`MBR`), Partições Estendidas e Código de Arranque

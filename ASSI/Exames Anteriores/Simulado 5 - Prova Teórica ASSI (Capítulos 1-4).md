@@ -14,6 +14,7 @@ aliases:
   - Prova Modelo 5 ASSI
 fonte_aula: Padrão Provas Teóricas ASSI 2023-24 e 2024-25 (Capítulos 1 a 4)
 atualizado: 2026-12-06
+custom-width: 95
 ---
 
 # Simulado 5 — Prova Escrita (sem consulta) — Enunciado Modelo E

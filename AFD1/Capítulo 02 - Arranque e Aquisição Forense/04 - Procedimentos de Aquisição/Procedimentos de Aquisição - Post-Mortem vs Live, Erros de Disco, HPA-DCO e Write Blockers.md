@@ -29,6 +29,7 @@ aliases:
   - DCO
   - Hardware vs Software Write Blockers
 atualizado: 2026-11-11
+custom-width: 100
 ---
 
 # Procedimentos de Aquisição — Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers

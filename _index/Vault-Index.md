@@ -3,7 +3,7 @@ title: Índice Semântico e Mapa de Contexto do Vault
 tipo: indice
 tags:
   - indice-sistema
-atualizado: 2026-12-09
+atualizado: 2026-12-11
 ---
 
 # Índice Semântico e Mapa de Contexto do Vault (MCIF)
@@ -18,15 +18,15 @@ atualizado: 2026-12-09
 
 | Métrica | Valor |
 | :--- | :---: |
-| **Total de Notas Mapeadas** | `261` |
-| Notas em **AFD1** | `67` |
+| **Total de Notas Mapeadas** | `264` |
+| Notas em **AFD1** | `70` |
 | Notas em **ASSI** | `127` |
 | Notas em **COD1** | `29` |
 | Notas em **COMUM** | `7` |
 | Notas em **GERAL** | `1` |
 | Notas em **SRC** | `30` |
-| **Total de Ligações Internas (Wikilinks Únicos)** | `2604` |
-| **Ligações Cruzadas entre UCs Diferentes** | `563` |
+| **Total de Ligações Internas (Wikilinks Únicos)** | `2675` |
+| **Ligações Cruzadas entre UCs Diferentes** | `567` |
 | **Links Quebrados (*Broken Links*)** | `0` |
 | **Notas Órfãs (Sem Ligações de Entrada)** | `0` |
 | **Avisos de YAML Frontmatter** | `0` |
@@ -36,11 +36,14 @@ atualizado: 2026-12-09
 
 ## 2. Catálogo Compacto de Notas por Unidade Curricular
 
-### Unidade Curricular: `AFD1` (67 notas)
+### Unidade Curricular: `AFD1` (70 notas)
 
 | Cap.Bloco | Nota (`ID` de Wikilink) | Tipo | Rel. | Tags & Aliases | Resumo Central e Pontes Inter-UCs |
 | :---: | :--- | :---: | :---: | :--- | :--- |
 | `-` | **`00 AFD1`**<br/><small>`AFD1/00 AFD1.md`</small> | `indice` | — | `#moc`, `#afd1`, `#forense`<br/>Aliases: *AFD1*, *00 AFD1*, *Análise Forense Digital I*, *Digital Forensic Analysis 1* | Unidade curricular do Mestrado em Cibersegurança e Informática Forense (MCIF) da Escola Superior de Tecnologia e Gestão (ESTG) do Politécnico de Leiria. |
+| `-` | **`Simulado 1 - Exame AFD1 (Capítulos 1-7)`**<br/><small>`AFD1/Simulados/Simulado 1 - Exame AFD1 (Capítulos 1-7).md`</small> | `exercicio` | — | `#afd1`, `#exame`, `#simulado`, `#revisao`<br/>Aliases: *Simulado 1 AFD1*, *Prova Modelo 1 AFD1* | Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Dissecação Hexadecimal de `MBR` |
+| `-` | **`Simulado 2 - Exame AFD1 (Capítulos 1-7)`**<br/><small>`AFD1/Simulados/Simulado 2 - Exame AFD1 (Capítulos 1-7).md`</small> | `exercicio` | — | `#afd1`, `#exame`, `#simulado`, `#revisao`<br/>Aliases: *Simulado 2 AFD1*, *Prova Modelo 2 AFD1* | Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): `ActiveTimeBias` (Autopsy) + `RAID-5`/`RAID-6`<br/>**Pontes Inter-UCs (3)**: `Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)`, `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)`, `Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)` |
+| `-` | **`Simulado 3 - Exame AFD1 (Capítulos 1-7)`**<br/><small>`AFD1/Simulados/Simulado 3 - Exame AFD1 (Capítulos 1-7).md`</small> | `exercicio` | — | `#afd1`, `#exame`, `#simulado`, `#revisao`<br/>Aliases: *Simulado 3 AFD1*, *Prova Modelo 3 AFD1* | Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Caso Integrado SSD + `$Recycle.Bin` + Relatório Forense<br/>**Pontes Inter-UCs (1)**: `Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)` |
 | `1` | **`Capítulo 1 - Método de Investigação`**<br/><small>`AFD1/Capítulo 01 - Método de Investigação/Capítulo 1 - Método de Investigação.md`</small> | `indice` | — | `#moc`, `#afd1`, `#forense`, `#metodologia`, `#evidencia-digital`, `#labcif`<br/>Aliases: *Capítulo 1 AFD1*, *Investigation Method*, *Método de Investigação Forense* | Índice temático e encadeamento pedagógico do *Capítulo 1 (Investigation Method) da unidade curricular de Análise Forense Digital I (AFD1), lecionada pelos docentes Miguel Frade e Baltazar Rodrigues* (LabCIF).<br/>**Pontes Inter-UCs (1)**: `Capítulo 1 - Sistemas Operativos, Serviços e Artefactos Forenses` |
 | `1.1` | **`Investigação Digital e Evidência Digital`**<br/><small>`AFD1/Capítulo 01 - Método de Investigação/01 - Introdução e Conceitos Forenses/Investigação Digital e Evidência Digital.md`</small> | `conceito` | `★3` | `#afd1`, `#forense`, `#investigacao-digital`, `#evidencia-digital`, `#metodo-cientifico`<br/>Aliases: *Investigação Digital*, *Evidência Digital*, *Digital Investigation*, *Digital Evidence* | A investigação digital aplica o método científico à formulação e refutação de hipóteses sobre incidentes, apoiando-se em evidência digital fidedigna, admissível, autêntica, precisa e completa.<br/>**Pontes Inter-UCs (12)**: `00 ASSI`, `AmCache - Arquitetura, Hives e Evolução para SQLite`, `Application Compatibility e ShimCache (AppCompatCache)`, `Artefacto Forense ShellBags`, `Artefacto Forense UserAssist` (+7) |
 | `1.1` | **`Investigação Forense Digital - Análise Live vs Post-Mortem`**<br/><small>`AFD1/Capítulo 01 - Método de Investigação/01 - Introdução e Conceitos Forenses/Investigação Forense Digital - Análise Live vs Post-Mortem.md`</small> | `conceito` | `★4` | `#afd1`, `#forense`, `#live-analysis`, `#post-mortem`, `#brian-carrier`<br/>Aliases: *Investigação Forense Digital*, *Live Analysis*, *Post-Mortem Analysis*, *Análise Live vs Post-Mortem* | A investigação forense digital impõe requisitos legais para aceitação em tribunal, dividindo-se entre análise live (sobre o sistema ativo e a RAM) e análise post-mortem (em laboratório isolado).<br/>**Pontes Inter-UCs (10)**: `00 ASSI`, `Acesso Forense e Montagem de Shadow Copies`, `Application Compatibility e ShimCache (AppCompatCache)`, `Estrutura e Hives do Windows Registry`, `Ferramentas de Análise e Extração do Registry` (+5) |
@@ -347,7 +350,7 @@ atualizado: 2026-12-09
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `RegRipper` | `Ferramentas de Análise e Extração do Registry` | `ASSI` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `Prefetch` | `Serviço Prefetch e SysMain - Arquitetura e Funcionamento` | `ASSI` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `GnuPG` | `Assinaturas Digitais, PKI e GnuPG` | `COMUM` |
-| `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `SHA-3` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` |
+| `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `SHA-1` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` |
 | `Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |
 | `Processo de Arranque UEFI, Secure Boot e Fluxo do Windows` | `AFD1` | `Assinatura Digital` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` |
 | `Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB` | `AFD1` | `Arranque do Windows` | `UEFI Secure Boot` | `ASSI` |
@@ -365,31 +368,31 @@ atualizado: 2026-12-09
 
 | Nota A | UC | Nota B | UC | Tags Técnicas em Comum |
 | :--- | :---: | :--- | :---: | :--- |
+| `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
+| `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)` | `ASSI` | `#exame`, `#revisao`, `#simulado` |
 | `Assinaturas Digitais, PKI e GnuPG` | `COMUM` | `Cheat Sheet - Criptografia, Hash, PKI e VPNs` | `SRC` | `#criptografia`, `#openssl` |
 | `Cheat Sheet - DNS e Certificados Digitais` | `ASSI` | `WHOIS, DNS, Networking Footprinting e Engenharia Social` | `COD1` | `#dns`, `#whois` |
 | `Cheat Sheet - Organização de Dados, Codificações e Timestamps` | `AFD1` | `Cheat Sheet - Registry e Forense` | `ASSI` | `#resumo`, `#timestamps` |
 | `Cheat Sheet - Organização de Dados, Codificações e Timestamps` | `AFD1` | `YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex` | `ASSI` | `#base64`, `#unicode` |
-| `Abuso e Vetores de Ataque com Ficheiros LNK` | `ASSI` | `WHOIS, DNS, Networking Footprinting e Engenharia Social` | `COD1` | `#engenharia-social` |
-| `AmCache - Arquitetura, Hives e Evolução para SQLite` | `ASSI` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` | `#sha1` |
-| `Ambiente de Hacking - Kali Linux, Commando VM e Virtualização` | `COD1` | `Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)` | `AFD1` | `#ferramentas` |
-| `Ambiente de Hacking - Kali Linux, Commando VM e Virtualização` | `COD1` | `Ferramentas de Análise e Extração do Registry` | `ASSI` | `#ferramentas` |
-| `Anonimização - MAC, Proxy, VPN, kali-anonsurf e Whonix` | `COD1` | `Cheat Sheet - Criptografia, Hash, PKI e VPNs` | `SRC` | `#vpn` |
-| `Análise Forense de Logs do OneDrive (ODL, SQLite e OneDriveExplorer)` | `ASSI` | `Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)` | `COMUM` | `#sqlite` |
-| `Análise Forense de USB e Crashes nos Logs EVTX` | `ASSI` | `Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD` | `AFD1` | `#usb` |
-| `Análise Forense e Criação a Pedido do Prefetch` | `ASSI` | `Laboratório Scapy - Envio e Resposta de Pacotes ICMP` | `SRC` | `#python` |
-| `Aquisição em Linha de Comandos no Linux - dcfldd e Derivados do dd` | `AFD1` | `Conceito de Strings e Comando strings em Unix-Linux` | `ASSI` | `#linux` |
-| `Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes` | `AFD1` | `Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais` | `SRC` | `#assinatura-digital` |
-| `Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes` | `AFD1` | `Estrutura Interna e Algoritmo de Hashing do Prefetch` | `ASSI` | `#hash` |
-| `Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes` | `AFD1` | `Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)` | `COMUM` | `#hash` |
-| `Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)` | `ASSI` | `Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense` | `AFD1` | `#registry` |
-| `Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)` | `ASSI` | `Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)` | `AFD1` | `#registry` |
-| `Arquitetura 32 vs 64 bits no Registry e Executáveis (WOW6432Node)` | `ASSI` | `Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)` | `AFD1` | `#registry` |
-| `Arquitetura DNS, Root Servers, Registos e Domínio Invertido` | `ASSI` | `Cheat Sheet - Enumeração de Serviços e Portos` | `COD1` | `#dns` |
-| `Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD` | `AFD1` | `Artefactos Forenses de Dispositivos USB` | `ASSI` | `#usb` |
-| `Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD` | `AFD1` | `Cheat Sheet - Registry e Forense` | `ASSI` | `#usb` |
-| `Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD` | `AFD1` | `Pen Drives USB Falsas e Verificação com ValiDrive (Ficha 11)` | `ASSI` | `#usb` |
-| `Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD` | `AFD1` | `Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)` | `ASSI` | `#usb` |
-| `Artefacto Forense ShellBags` | `ASSI` | `Cheat Sheet - Diretrizes de Exame, Artefactos Windows e Relatório Forense` | `AFD1` | `#registry` |
+| `Correção - Exame Normal 2024.01.12 (D+PL)` | `ASSI` | `Simulado 1 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `#exame`, `#revisao` |
+| `Correção - Exame Normal 2024.01.12 (D+PL)` | `ASSI` | `Simulado 2 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `#exame`, `#revisao` |
+| `Correção - Exame Normal 2024.01.12 (D+PL)` | `ASSI` | `Simulado 3 - Exame AFD1 (Capítulos 1-7)` | `AFD1` | `#exame`, `#revisao` |
 
 ### 3.3. Ligações Inter-UCs Unidirecionais (Oportunidades de Reciprocidade)
 

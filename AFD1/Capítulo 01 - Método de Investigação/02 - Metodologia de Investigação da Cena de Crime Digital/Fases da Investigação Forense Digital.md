@@ -21,7 +21,7 @@ aliases:
   - Digital Crime Scene Investigation Methodology
   - Matriz Operacional Forense
 atualizado: 2026-11-29
-custom-width: 66
+custom-width: 100
 ---
 
 # Fases da Investigação Forense Digital

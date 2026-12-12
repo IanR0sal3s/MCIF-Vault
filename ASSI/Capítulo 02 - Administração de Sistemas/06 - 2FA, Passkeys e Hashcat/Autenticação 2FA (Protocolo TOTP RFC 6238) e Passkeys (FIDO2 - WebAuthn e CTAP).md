@@ -28,6 +28,7 @@ aliases:
   - WebAuthn e CTAP
   - Ficha 11 2FA PassKey
 atualizado: 2026-11-11
+custom-width: 100
 ---
 
 # Autenticação 2FA (Protocolo TOTP RFC 6238) e Passkeys (FIDO2 — WebAuthn e CTAP)

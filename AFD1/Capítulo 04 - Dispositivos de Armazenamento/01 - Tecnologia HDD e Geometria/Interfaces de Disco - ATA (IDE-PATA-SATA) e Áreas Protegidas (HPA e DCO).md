@@ -16,6 +16,7 @@ tags:
   - dco
   - hdparm
 atualizado: 2026-11-16
+custom-width: 100
 ---
 
 # Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)

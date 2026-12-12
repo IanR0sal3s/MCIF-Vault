@@ -7,7 +7,7 @@ sigla_uc: AFD1
 capitulo: 5
 bloco: 2
 relevancia_exame: 5
-fonte_aula: "autopsy-MCIF.pdf (slides 10–19, 23–24)"
+fonte_aula: autopsy-MCIF.pdf (slides 10–19, 23–24)
 tags:
   - afd1
   - forense
@@ -22,6 +22,7 @@ aliases:
   - Hash Lookup Autopsy
   - File Type Identification Autopsy
 atualizado: 2026-12-09
+custom-width: 100
 ---
 
 # Ingest Modules — Triagem, Hashes, Tipos de Ficheiro e EXIF
