@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-14",
   "stats": {
-    "total_notes": 264,
+    "total_notes": 267,
     "notes_by_uc": {
-      "AFD1": 70,
+      "AFD1": 73,
       "ASSI": 127,
       "COD1": 29,
       "COMUM": 7,
       "GERAL": 1,
       "SRC": 30
     },
-    "total_internal_links": 2675,
+    "total_internal_links": 2733,
     "total_cross_uc_links": 567,
     "broken_links_count": 0,
     "orphan_notes_count": 0,
@@ -26,11 +26,67 @@
   "suggestions": {
     "unlinked_mentions": [
       {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "UEFI Secure Boot",
+        "target_uc": "ASSI",
+        "matched_term": "Arranque do Windows"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Estrutura e Hives do Windows Registry",
+        "target_uc": "ASSI",
+        "matched_term": "Windows Registry"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Ferramentas de Análise e Extração do Registry",
+        "target_uc": "ASSI",
+        "matched_term": "RegRipper"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Serviço Prefetch e SysMain - Arquitetura e Funcionamento",
+        "target_uc": "ASSI",
+        "matched_term": "Prefetch"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Assinaturas Digitais, PKI e GnuPG",
+        "target_uc": "COMUM",
+        "matched_term": "GnuPG"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
+        "target_uc": "COMUM",
+        "matched_term": "SHA-3"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "target_uc": "COMUM",
+        "matched_term": "FILETIME"
+      },
+      {
+        "source_id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+        "source_uc": "AFD1",
+        "target_id": "Autenticação de Mensagens (MAC, HMAC) e Assinaturas Digitais",
+        "target_uc": "SRC",
+        "matched_term": "Assinatura Digital"
+      },
+      {
         "source_id": "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "source_uc": "AFD1",
         "target_id": "AmCache - Arquitetura, Hives e Evolução para SQLite",
         "target_uc": "ASSI",
-        "matched_term": "AmCache"
+        "matched_term": "Amcache.hve"
       },
       {
         "source_id": "Pesquisa de Evidências e Reconstrução de Eventos",
@@ -114,7 +170,7 @@
         "source_uc": "AFD1",
         "target_id": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "target_uc": "COMUM",
-        "matched_term": "SHA-1"
+        "matched_term": "SHA-3"
       },
       {
         "source_id": "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
@@ -248,62 +304,6 @@
         "target_id": "Ferramentas de Análise e Extração do Registry",
         "target_uc": "ASSI",
         "matched_term": "RegRipper"
-      },
-      {
-        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
-        "source_uc": "AFD1",
-        "target_id": "Tipos de Dados e Associação de Ficheiros no Registry",
-        "target_uc": "ASSI",
-        "matched_term": "File Associations"
-      },
-      {
-        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
-        "source_uc": "AFD1",
-        "target_id": "Artefacto Forense ShellBags",
-        "target_uc": "ASSI",
-        "matched_term": "ShellBags"
-      },
-      {
-        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
-        "source_uc": "AFD1",
-        "target_id": "Artefacto Forense UserAssist",
-        "target_uc": "ASSI",
-        "matched_term": "UserAssist"
-      },
-      {
-        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
-        "source_uc": "AFD1",
-        "target_id": "Artefactos Forenses de Interação do Utilizador (MRU e TypedPaths)",
-        "target_uc": "ASSI",
-        "matched_term": "Most Recently Used"
-      },
-      {
-        "source_id": "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
-        "source_uc": "AFD1",
-        "target_id": "Artefactos Forenses de Dispositivos USB",
-        "target_uc": "ASSI",
-        "matched_term": "USBSTOR"
-      },
-      {
-        "source_id": "Cheat Sheet - Partições (MBR, GPT, BSD), RAID e Ferramentas CLI",
-        "source_uc": "AFD1",
-        "target_id": "UEFI Secure Boot",
-        "target_uc": "ASSI",
-        "matched_term": "UEFI Secure Boot"
-      },
-      {
-        "source_id": "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
-        "source_uc": "AFD1",
-        "target_id": "UEFI Secure Boot",
-        "target_uc": "ASSI",
-        "matched_term": "UEFI Secure Boot"
-      },
-      {
-        "source_id": "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
-        "source_uc": "AFD1",
-        "target_id": "UEFI Secure Boot",
-        "target_uc": "ASSI",
-        "matched_term": "Arranque do Windows"
       }
     ],
     "shared_tag_bridges": [
@@ -396,6 +396,28 @@
         ]
       },
       {
+        "note_a": "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
         "note_a": "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
         "uc_a": "AFD1",
         "note_b": "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
@@ -462,6 +484,28 @@
         ]
       },
       {
+        "note_a": "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
         "note_a": "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
         "uc_a": "AFD1",
         "note_b": "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
@@ -496,6 +540,94 @@
       },
       {
         "note_a": "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "uc_a": "AFD1",
+        "note_b": "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_b": "ASSI",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 3 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_a": "AFD1",
+        "note_b": "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_b": "ASSI",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_a": "AFD1",
+        "note_b": "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_b": "ASSI",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_a": "AFD1",
+        "note_b": "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_b": "ASSI",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 4 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+        "uc_a": "AFD1",
+        "note_b": "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
+        "uc_b": "ASSI",
+        "shared_tags": [
+          "exame",
+          "revisao",
+          "simulado"
+        ]
+      },
+      {
+        "note_a": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "uc_a": "AFD1",
         "note_b": "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)",
         "uc_b": "ASSI",
@@ -576,9 +708,19 @@
         ]
       },
       {
-        "note_a": "Correção - Prova Teórica 2023.11.22 (Diurno)",
+        "note_a": "Correção - Exame Normal 2024.01.12 (D+PL)",
         "uc_a": "ASSI",
-        "note_b": "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "note_b": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "uc_b": "AFD1",
+        "shared_tags": [
+          "exame",
+          "revisao"
+        ]
+      },
+      {
+        "note_a": "Correção - Exame Normal 2024.01.12 (D+PL)",
+        "uc_a": "ASSI",
+        "note_b": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "uc_b": "AFD1",
         "shared_tags": [
           "exame",
@@ -588,138 +730,11 @@
       {
         "note_a": "Correção - Prova Teórica 2023.11.22 (Diurno)",
         "uc_a": "ASSI",
-        "note_b": "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2023.11.22 (Diurno)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
-        "uc_a": "ASSI",
         "note_b": "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
         "uc_b": "AFD1",
         "shared_tags": [
           "exame",
           "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2023.12.15 (Pós-Laboral)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2024.11.25 (Diurno)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2024.11.25 (Diurno)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2024.11.25 (Diurno)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Correção - Prova Teórica 2024.12.14 (Pós-Laboral)",
-        "uc_a": "ASSI",
-        "note_b": "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "exame",
-          "revisao"
-        ]
-      },
-      {
-        "note_a": "Abuso e Vetores de Ataque com Ficheiros LNK",
-        "uc_a": "ASSI",
-        "note_b": "WHOIS, DNS, Networking Footprinting e Engenharia Social",
-        "uc_b": "COD1",
-        "shared_tags": [
-          "engenharia-social"
-        ]
-      },
-      {
-        "note_a": "AmCache - Arquitetura, Hives e Evolução para SQLite",
-        "uc_a": "ASSI",
-        "note_b": "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
-        "uc_b": "COMUM",
-        "shared_tags": [
-          "sha1"
-        ]
-      },
-      {
-        "note_a": "Ambiente de Hacking - Kali Linux, Commando VM e Virtualização",
-        "uc_a": "COD1",
-        "note_b": "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
-        "uc_b": "AFD1",
-        "shared_tags": [
-          "ferramentas"
         ]
       }
     ],
@@ -1007,10 +1022,13 @@
         "Exercício de Projeto - Catalogação e Etiquetagem de Dispositivos e Serviços",
         "Exercícios Práticos - Integridade de Dados e Hashes",
         "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
+        "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
         "Home",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "in_links": [
         "00 Comum",
@@ -1088,6 +1106,8 @@
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições",
@@ -1146,6 +1166,7 @@
         "Fases da Investigação Forense Digital",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Taxonomia dos Artefactos de Execução no Windows"
       ],
       "cross_uc_links": [
@@ -1285,7 +1306,8 @@
         "PKfail - Vulnerabilidade do UEFI Secure Boot",
         "Pesquisa de Evidências e Reconstrução de Eventos",
         "Preservação do Sistema e Integridade de Dados",
-        "Princípios e Rota do Manuseamento de Evidência Digital"
+        "Princípios e Rota do Manuseamento de Evidência Digital",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Análise Forense e Criação a Pedido do Prefetch",
@@ -1433,6 +1455,7 @@
         "Matriz de Correlação Forense e Cronologia de Ativação dos Artefactos",
         "Preservação do Sistema e Integridade de Dados",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Taxonomia dos Artefactos de Execução no Windows",
         "Windows Search",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
@@ -1542,6 +1565,7 @@
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
         "Scanner de IOCs LOKI (Versão Python) - Métodos de Deteção e Configuração",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "UEFI Secure Boot",
         "YARA - Introdução, Estrutura de Regras, Metadados e Condições"
       ],
@@ -1632,6 +1656,8 @@
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Salvaguarda e Monitorização do Registry",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "UWP - Artefactos Forenses e Estrutura de Dados",
         "Volume Shadow Service (VSS) - Arquitetura e Funcionamento"
@@ -1709,7 +1735,9 @@
         "Investigação Digital e Evidência Digital",
         "LastActivityView e Reconstituição Temporal Live",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
-        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)"
+        "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2085,6 +2113,7 @@
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
         "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "System e OS Hardening e Vulnerabilidade BitLocker YellowKey (CVE-2026-45585)",
         "UEFI Secure Boot"
       ],
@@ -2158,6 +2187,7 @@
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
         "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Vetores de Ataque USB (BadUSB, Rubber Ducky, LNK, USB-Killer) e Defesas (GPO, Pad Jack, ESD Dogs)"
       ],
       "cross_uc_links": [
@@ -2240,7 +2270,8 @@
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
         "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Loki-RS (Versão Rust) - Compilação, Atualização e Parâmetros CLI",
-        "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração"
+        "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2316,6 +2347,8 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ferramentas de Análise e Extração do Registry",
         "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
       ],
       "cross_uc_links": [
@@ -2388,7 +2421,8 @@
         "Preservação do Sistema e Integridade de Dados",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
-        "Simulado 1 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Acesso Forense e Montagem de Shadow Copies",
@@ -2454,7 +2488,8 @@
         "Fases da Investigação Forense Digital",
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Preservação do Sistema e Integridade de Dados",
-        "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers"
+        "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2526,7 +2561,9 @@
         "Preservação do Sistema e Integridade de Dados",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2597,7 +2634,8 @@
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
         "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -2665,7 +2703,8 @@
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "Preservação do Sistema e Integridade de Dados",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
-        "Simulado 1 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -2710,7 +2749,8 @@
         "Capítulo 2 - Arranque e Aquisição Forense",
         "Cheat Sheet - Método de Investigação, Arranque e Aquisição Forense",
         "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
-        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)"
+        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": []
     },
@@ -2768,7 +2808,8 @@
         "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
         "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
-        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física"
+        "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 3
@@ -2960,6 +3001,7 @@
         "Organização de Estruturas de Dados em Binário",
         "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
         "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "Sistemas de Numeração e Conversão entre Bases",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
@@ -3044,6 +3086,7 @@
         "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
         "Tipos de Dados e Associação de Ficheiros no Registry",
@@ -3097,6 +3140,7 @@
         "Endianness e Ordem de Armazenamento",
         "Organização de Estruturas de Dados em Binário",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "Sistemas de Numeração e Conversão entre Bases"
       ],
       "cross_uc_links": [],
@@ -3234,6 +3278,7 @@
         "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Organização de Estruturas de Dados em Binário",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "System Resource Usage Monitor (SRUM) - Arquitetura e Base ESE",
         "TLDs, Punycode (IDN), Ataques Homográficos e TLDs Comerciais",
         "Tipos de Dados e Associação de Ficheiros no Registry",
@@ -3309,6 +3354,7 @@
         "Números em Vírgula Flutuante (IEEE 754)",
         "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
         "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "Sistemas de Numeração e Conversão entre Bases",
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ],
@@ -3375,6 +3421,7 @@
         "Higiene de Credenciais - Clean Desk, Google Dorks, PINs e Shoulder Surfing",
         "Recuperação de Clipboard e Sincronização na Timeline",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Windows Activity Timeline - Arquitetura e Base SQLite",
         "YARA - Tipos de Strings, Modificadores, Formato Hexadecimal, Base64 e Regex"
       ],
@@ -3574,7 +3621,8 @@
         "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
         "Capítulo 4 - Dispositivos de Armazenamento",
         "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
@@ -3614,7 +3662,8 @@
         "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -3651,7 +3700,8 @@
         "Capítulo 4 - Dispositivos de Armazenamento",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Partições Apple (APM) e Suportes Removíveis",
-        "Simulado 2 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
@@ -3734,7 +3784,8 @@
       "in_links": [
         "00 AFD1",
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
-        "Capítulo 4 - Dispositivos de Armazenamento"
+        "Capítulo 4 - Dispositivos de Armazenamento",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": []
     },
@@ -3773,7 +3824,7 @@
         "Capítulo 5 - Análise Forense com Autopsy",
         "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 2 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
@@ -3817,7 +3868,8 @@
         "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
         "Capítulo 5 - Análise Forense com Autopsy",
         "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
-        "Simulado 2 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -3861,7 +3913,8 @@
         "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 2 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Artefactos Forenses de Dispositivos USB",
@@ -3902,7 +3955,8 @@
         "Capítulo 5 - Análise Forense com Autopsy",
         "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 2
@@ -3981,7 +4035,8 @@
         "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
         "Capítulo 5 - Análise Forense com Autopsy",
         "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
@@ -4118,7 +4173,8 @@
       "in_links": [
         "00 AFD1",
         "Capítulo 5 - Análise Forense com Autopsy",
-        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)"
+        "Exercício Prático - Investigação do Caso Hacking (FTK Imager, RegistryReport e Autopsy)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": []
     },
@@ -4158,7 +4214,8 @@
         "Exercício Prático - Data Hiding, Esteganografia e Volumes TrueCrypt (Lab 01)",
         "Partições Apple (APM) e Suportes Removíveis",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -4247,7 +4304,8 @@
         "Diretórios Forenses do Windows - Users, Recycle Bin e AppData",
         "Estrutura e Boas Práticas do Relatório Forense Pericial",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "00 ASSI",
@@ -4465,7 +4523,8 @@
         "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
         "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 4
@@ -4508,7 +4567,8 @@
         "Partições DOS (MBR), Partições Estendidas e Código de Arranque",
         "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 3
@@ -4595,7 +4655,8 @@
         "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
         "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -4638,7 +4699,8 @@
         "Capítulo 7 - Partições e Volumes",
         "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
         "Partições Apple (APM) e Suportes Removíveis",
-        "Simulado 1 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 5
@@ -4718,7 +4780,8 @@
         "Exercício Prático - Identificação e Comparação de Tabelas de Partições (Lab 01)",
         "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [],
       "relevancia_exame": 3
@@ -4816,6 +4879,28 @@
       "cross_uc_links": []
     },
     {
+      "id": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+      "title": "Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1",
+      "path": "AFD1/Guia de Consulta Manuscrita (5 Folhas A4) - Exame AFD1.md",
+      "uc": "AFD1",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "cheatsheet",
+      "tags": [
+        "afd1",
+        "exame",
+        "consulta",
+        "resumo"
+      ],
+      "aliases": [],
+      "summary": "Bases (`1 B = 8 bits = 2 hex`): `0:0000 1:0001 2:0010 3:0011 4:0100 5:0101 6:0110 7:0111` `8:1000 9:1001 A:1010 B:1011 C:1100 D:1101 E:1110 F:1111`",
+      "out_links": [],
+      "in_links": [
+        "00 AFD1"
+      ],
+      "cross_uc_links": []
+    },
+    {
       "id": "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
       "title": "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
       "path": "AFD1/Simulados/Simulado 1 - Exame AFD1 (Capítulos 1-7).md",
@@ -4861,7 +4946,9 @@
       "in_links": [
         "00 AFD1",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": []
     },
@@ -4883,7 +4970,7 @@
         "Simulado 2 AFD1",
         "Prova Modelo 2 AFD1"
       ],
-      "summary": "Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): `ActiveTimeBias` (Autopsy) + `RAID-5`/`RAID-6`",
+      "summary": "Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Análise Prática de `RAID-5`/`RAID-6`, `LDM`/`LVM` e Aquisição",
       "out_links": [
         "00 AFD1",
         "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
@@ -4896,7 +4983,6 @@
         "Funções de Hash Criptográficas e Integridade (MD5, SHA-1, SHA-2 e SHA-3)",
         "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
         "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
-        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
         "Investigação Forense Digital - Análise Live vs Post-Mortem",
         "Números em Vírgula Flutuante (IEEE 754)",
         "Partições Apple (APM) e Suportes Removíveis",
@@ -4910,7 +4996,9 @@
       "in_links": [
         "00 AFD1",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
         "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
@@ -4936,14 +5024,13 @@
         "Simulado 3 AFD1",
         "Prova Modelo 3 AFD1"
       ],
-      "summary": "Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Caso Integrado SSD + `$Recycle.Bin` + Relatório Forense",
+      "summary": "Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Análise Forense de `$Recycle.Bin`, `SID`/`RID` e `SAM`",
       "out_links": [
         "00 AFD1",
         "Acesso a Discos (BIOS vs Direto) e Geometria de Discos Rígidos (CHS vs LBA)",
         "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
         "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
         "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
-        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)",
         "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
         "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
         "Código de Ética na Investigação Forense Digital (ISFCE)",
@@ -4953,6 +5040,7 @@
         "Estrutura e Boas Práticas do Relatório Forense Pericial",
         "Etiquetagem, Relatórios, STIX e Exportação de Evidências",
         "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
         "Interface SCSI, SAS e Comparação SCSI vs ATA",
         "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
         "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
@@ -4962,16 +5050,130 @@
         "Registo, Etiquetagem e Fotografia Pericial (Regras LabCIF)",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
         "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
       ],
       "in_links": [
         "00 AFD1",
         "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
-        "Simulado 2 - Exame AFD1 (Capítulos 1-7)"
+        "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
+      ],
+      "cross_uc_links": []
+    },
+    {
+      "id": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+      "title": "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
+      "path": "AFD1/Simulados/Simulado 4 - Exame AFD1 (Capítulos 1-7).md",
+      "uc": "AFD1",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "afd1",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 4 AFD1",
+        "Prova Modelo 4 AFD1"
+      ],
+      "summary": "Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Dissecação de `struct` Binária em Hexadecimal (Endianness + IEEE 754)",
+      "out_links": [
+        "00 AFD1",
+        "Arquitetura SSD vs Pen USB, Conetores M.2, PCIe e Apple SSD",
+        "Camadas de Organização de Dados e Análise de Sistemas de Ficheiros",
+        "Conceitos de Partições, Volumes, Endereçamento LBA e Análise de Volumes",
+        "Diretrizes de Exame Físico, Computadores e Suportes de Armazenamento",
+        "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
+        "Endianness e Ordem de Armazenamento",
+        "Exercícios Práticos - Integridade de Dados e Hashes",
+        "Ferramentas de Análise de Volumes e Partições (disktype, fdisk, mmls e LVM)",
+        "Ingest Modules - Extração, Pesquisa, Email, Carving e VMs",
+        "Interfaces de Disco - ATA (IDE-PATA-SATA) e Áreas Protegidas (HPA e DCO)",
+        "Introdução ao Autopsy, Arquitetura e Workflow de Caso",
+        "Números em Vírgula Flutuante (IEEE 754)",
+        "Organização de Estruturas de Dados em Binário",
+        "Partições Apple (APM) e Suportes Removíveis",
+        "Preservação do Sistema e Integridade de Dados",
+        "Princípios de Aquisição Forense, Resposta Inicial e Camadas de Abstração",
+        "Princípios e Rota do Manuseamento de Evidência Digital",
+        "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
+        "Processo de Arranque UEFI, Secure Boot e Fluxo do Windows",
+        "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)",
+        "Windows Registry na Perspetiva de AFD1 (Estrutura, Contas e Ferramentas)"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 5 - Exame AFD1 (Capítulos 1-7)"
       ],
       "cross_uc_links": [
-        "Arquitetura SSD e Memória NAND (Wear Leveling e Garbage Collection)"
+        "Timestamps e Épocas Temporais (UNIX Epoch vs. Windows FILETIME)"
       ]
+    },
+    {
+      "id": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+      "title": "Simulado 5 - Exame AFD1 (Capítulos 1-7)",
+      "path": "AFD1/Simulados/Simulado 5 - Exame AFD1 (Capítulos 1-7).md",
+      "uc": "AFD1",
+      "capitulo": null,
+      "bloco": null,
+      "tipo": "exercicio",
+      "tags": [
+        "afd1",
+        "exame",
+        "simulado",
+        "revisao"
+      ],
+      "aliases": [
+        "Simulado 5 AFD1",
+        "Prova Modelo 5 AFD1"
+      ],
+      "summary": "Duração sugerida: 90–120 min · Âmbito: Capítulos 1 a 7 · Foco da Q9 (10%): Pipeline Linux de Aquisição (`dcfldd`) e Montagem Segura de `EWF` (`ewfmount` vs. `xmount`)",
+      "out_links": [
+        "00 AFD1",
+        "Agregação de Volumes - Níveis de RAID (Hardware vs Software)",
+        "Análise Manual no Autopsy - Tree Viewer, Image Gallery e File Search",
+        "Aquisição e Montagem em Linux - Formato EWF (ewf-tools, ewfmount e xmount)",
+        "Aquisição em Linha de Comandos no Linux - dcfldd e Derivados do dd",
+        "Armazenamento da Aquisição - Clonagem vs Imagem, Formatos, Aquisição Remota e Assinatura de Hashes",
+        "Cheat Sheet - Autopsy, Ingest Modules e Fluxo de Investigação",
+        "Cheat Sheet - Dispositivos de Armazenamento (HDD, ATA-SCSI, SSD e M.2)",
+        "Codificação Binário-para-Texto (Base16, Base64 e Base58)",
+        "Codificação de Caracteres - ASCII, Latin-1 e Unicode",
+        "Diretrizes de Manuseamento - Identificação, Preservação, Isolamento e Correlação",
+        "Dispositivos de Arranque Forense - Disquetes DOS, Live CDs Linux, WinFE e USB",
+        "Exercícios Práticos e de Projeto - WinFE e Aquisição Forense com FTK Imager",
+        "Ferramentas Gráficas de Aquisição Forense (Guymager, Paladin Toolbox, Tableau Imager e FTK Imager)",
+        "Ferramentas Portáteis de Triagem, Pesquisa e FTK Imager Lite",
+        "Ferramentas de Triagem Forense no Windows Registry (RegistryReport, ForensicUserInfo e WRR)",
+        "Ingest Modules - Triagem, Hashes, Tipos de Ficheiro e EXIF",
+        "Interface SCSI, SAS e Comparação SCSI vs ATA",
+        "Investigação Digital e Evidência Digital",
+        "Linha Temporal (Timeline) e Correlação de Eventos no Autopsy",
+        "Partições GPT (GUID Partition Table) e Partições BSD (FreeBSD, OpenBSD e NetBSD)",
+        "Pesquisa de Evidências e Reconstrução de Eventos",
+        "Princípios e Rota do Manuseamento de Evidência Digital",
+        "Procedimentos de Aquisição - Post-Mortem vs Live, Erros de Disco, HPA-DCO e Write Blockers",
+        "Simulado 1 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
+      ],
+      "in_links": [
+        "00 AFD1",
+        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)"
+      ],
+      "cross_uc_links": []
     },
     {
       "id": "00 ASSI",
@@ -13440,7 +13642,6 @@
         "Sanitização e Destruição de Discos Magnéticos (HDDs) - Wiping, Degaussing e Destruição Física",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 2 - Prova Teórica ASSI (Capítulos 1-4)",
-        "Simulado 3 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "Simulado 6 - Prova Teórica ASSI (Capítulos 1-4)"
       ],
@@ -13795,6 +13996,7 @@
         "Salvaguarda e Monitorização do Registry",
         "Simulado 1 - Prova Teórica ASSI (Capítulos 1-4)",
         "Simulado 2 - Exame AFD1 (Capítulos 1-7)",
+        "Simulado 4 - Exame AFD1 (Capítulos 1-7)",
         "Simulado 5 - Prova Teórica ASSI (Capítulos 1-4)",
         "UWP - Artefactos Forenses e Estrutura de Dados",
         "Windows Activity Timeline - Arquitetura e Base SQLite",

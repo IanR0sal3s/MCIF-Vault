@@ -24,6 +24,7 @@ aliases:
   - Cheat Sheet Forense do Registry
 fonte_aula: 01_FA_services+WSearch+Registry---2026-27_ULO_v2.pdf
 atualizado: 2026-10-16
+custom-width: 100
 ---
 
 # Cheat Sheet — Windows Registry e Artefactos Forenses
